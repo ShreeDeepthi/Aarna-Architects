@@ -1,16 +1,39 @@
-// Phase 1 placeholder. The real Home (spec 8.1) arrives in Phase 3.
-export default function Home() {
+import type { Metadata } from "next";
+import AwardsBand from "@/components/home/AwardsBand";
+import ClosingCall from "@/components/home/ClosingCall";
+import HeroCarousel from "@/components/home/HeroCarousel";
+import Portals from "@/components/home/Portals";
+import SelectedWorks from "@/components/home/SelectedWorks";
+import Statement from "@/components/home/Statement";
+import TestimonialsCarousel from "@/components/home/TestimonialsCarousel";
+import WhyUs from "@/components/home/WhyUs";
+import { getAwardNames, getHeroSlides, getSelectedProjects, getTestimonials } from "@/lib/content";
+
+export const metadata: Metadata = {
+  title: { absolute: "Aarna Architects | Architecture and Interior Design, Hyderabad" },
+  description:
+    "Divine through Design. Aarna Architects is an architecture and interior design studio in Hyderabad creating residential and commercial spaces with conceptual elegance and sensorial depth.",
+  alternates: { canonical: "/" },
+};
+
+export default async function Home() {
+  const [slides, selected, names, testimonials] = await Promise.all([
+    getHeroSlides(),
+    getSelectedProjects(),
+    getAwardNames(),
+    getTestimonials(),
+  ]);
+
   return (
-    <section className="surface-dark relative flex min-h-svh items-end">
-      <div className="container-x pb-24 pt-[var(--header-h)]">
-        <p className="label text-brass-400">Hyderabad · Architecture &amp; Interiors</p>
-        <h1 className="mt-6 max-w-[14ch]">
-          Divine through <em className="font-light italic">Design</em>
-        </h1>
-        <p className="mt-8 max-w-[62ch] text-sage-300">
-          Aarna Architects was founded in 2018 by Ar. Manasa Devabhaktuni. This is the Phase 1 foundation shell.
-        </p>
-      </div>
-    </section>
+    <>
+      <HeroCarousel slides={slides} />
+      <Statement />
+      <Portals />
+      <WhyUs />
+      <SelectedWorks items={selected} />
+      <AwardsBand names={names} />
+      <TestimonialsCarousel items={testimonials} />
+      <ClosingCall />
+    </>
   );
 }
