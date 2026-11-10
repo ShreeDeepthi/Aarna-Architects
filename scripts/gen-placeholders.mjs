@@ -15,7 +15,6 @@ const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 const r = (a, b) => a + rnd() * (b - a);
 const f = (n) => Math.round(n * 10) / 10;
 
-const C = { f950: "#0b1a14", f900: "#10261c", f800: "#163527", f700: "#1f4a36", moss: "#5b7f57", sage: "#a9bfa3", mist: "#e6ece2", bone: "#f4f1e8", clay: "#b5683c", brass: "#c2a15f" };
 
 // Shared finish: soft bloom, film grain, vignette, and a cinematic darkening so white captions stay legible.
 const finish = (id) => `
