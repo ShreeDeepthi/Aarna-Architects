@@ -1,0 +1,82 @@
+{
+  "_note": "Verbatim from client. Do not fix typos or spacing without client approval. 6 of 10 available.",
+  "testimonials": [
+    {
+      "id": "tellapur",
+      "order": 1,
+      "project": "Villa at Tellapur",
+      "author": "S K and family",
+      "paragraphs": [
+        "Ar. Manasa is a thorough professional. She designed and executed our villa with top-quality finishes and premium materials, managing time efficiently and cost-effectively. Work is top-notch.",
+        "Saying this after years of completion, itself talks about the quality. The program was well managed and coordinated despite the site being remotely located.",
+        "I would recommend this team to anyone for any project- big or small."
+      ],
+      "hidden": false
+    },
+    {
+      "id": "the-peak",
+      "order": 2,
+      "project": "Apartment at The Peak",
+      "author": "Sri Dasarath",
+      "paragraphs": [
+        "Ar. Manasa is a thorough professional. She designed and executed our villa with top-quality finishes and premium materials, managing time efficiently and cost-effectively. Work is top-notch.",
+        "Saying this after years of completion, itself talks about the quality. The program was well managed and coordinated despite the site being remotely located.",
+        "I would recommend this team to anyone for any project- big or small."
+      ],
+      "hidden": true,
+      "flag": "Duplicate of Tellapur text (and says 'villa' for an apartment). Hidden until the real testimonial arrives."
+    },
+    {
+      "id": "kurage",
+      "order": 3,
+      "project": "Kurage – Advertising and Media House, Bengaluru",
+      "author": "Sri Vikas",
+      "paragraphs": [
+        "Aarna has done an excellent job in doing our creative agency KURAGE, a  corporate office in Bangalore. With minimal briefing about how we want the space, Aarna exceeded our expectations in design and delivery.",
+        "We are very happy about the way Manasa and Ravi handled the whole project and managed the creative process of making up our space. Our company has been growing well since we moved into the space and I attribute the success partly to the great design Aarna gave us for the space, which gave us an excellent work environment.",
+        "Our whole team, thanks team Aarna for their effort in creating a great office space for us."
+      ],
+      "hidden": false
+    },
+    {
+      "id": "elegance",
+      "order": 4,
+      "project": "Elegance",
+      "author": "Smt Shilpa",
+      "paragraphs": [
+        "The best decision that I took for my house was Aarna Architects, they did an amazing work.",
+        "Not only did they create a stylish and contemporary environment but they also gave us the best functional spaces too. Their detailing was outstanding.",
+        "They understood our vision and made a beautiful cozy living space. Without any doubt, one can go with Aarna Architects  to make their dream home come to reality."
+      ],
+      "hidden": false,
+      "flag": "No matching project in any project list. Render unlinked; ask client which project this is."
+    },
+    {
+      "id": "elemmentz",
+      "order": 5,
+      "project": "Elemmentz, Hyderabad",
+      "author": "Sri Manidhar Yalamanchi & Sri Siva Prakash Alluri",
+      "authorTitle": "Directors, Elemmentz Living Private Limited",
+      "paragraphs": [
+        "Our journey with ‘AARNA’ started as a preferred partner for Modular Furniture and we have a long-standing relationship with them. We realized very early that their Lead Architects personally invest a lot of time in each of their projects and treat them as their own home projects, which is rare in the industry. Every element in their projects is carefully hand-picked by Architect Manasa. She has diverse creativity which brings in freshness in the designs. Architect Ravi is the guiding force of their entire team and he takes really good care of every small detail of their projects.",
+        "Team ‘AARNA’ helped us with designing the ‘Elemmentz’ experience center in Jubilee Hills, Hyderabad and we would like to proudly highlight that our experience center has become not just the best in Hyderabad, but one of the best in India. Their creativity made it an awarded winning showroom. We are thankful to team ‘AARNA’ and especially Architect Manasa for her dedication, creativity and complete involvement in our Project. We are sure team ‘AARNA’ will be known as “the best of the best” in times to come."
+      ],
+      "signOff": "With best wishes,",
+      "hidden": false
+    },
+    {
+      "id": "aikyam",
+      "order": 6,
+      "project": "Aikyam, My Home Ankura, Hyderabad",
+      "author": "Mr. & Mrs. Uma Maheshwar Rao",
+      "paragraphs": [
+        "Had never manifested a dream house in my entire life. I believed in convenience and simple living.",
+        "When I entered my finished house, I was speechless. Even now, I can’t believe that I am in a place with pleasant colours and exclusive furnishings, (not to forget the rocking chairs everywhere) it yet being a simple Home.",
+        "Love the green elements in the house, my Plants.",
+        "Curtains were as such that the natural light poured in. When anyone looks at our house it not only tells them, who we are but also states the collection of what we love. Hope this home inspires us everyday to live the life we dream and aspire t to be off. Can’t thank Manasa ma’am enough.",
+        "1000% satisfied."
+      ],
+      "hidden": false
+    }
+  ]
+}
