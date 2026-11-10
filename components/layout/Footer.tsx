@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/motion/TransitionLink";
 import { nav, site } from "@/lib/site";
 
 export default function Footer() {
@@ -20,7 +20,7 @@ export default function Footer() {
               </span>
             ))}
             {/* CONFIRM: address to be verified by the client (spec 8.8) */}
-            {site.addressNeedsConfirm && <span className="label mt-2 block text-sage-300">Address to be confirmed</span>}
+            {site.addressNeedsConfirm && site.showConfirm && <span className="label mt-2 block text-sage-300">Address to be confirmed</span>}
           </address>
         </div>
         <div className="md:col-span-3">

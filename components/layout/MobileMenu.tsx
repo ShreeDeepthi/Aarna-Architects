@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/motion/TransitionLink";
 import { useEffect, useRef } from "react";
 import { nav, site } from "@/lib/site";
 

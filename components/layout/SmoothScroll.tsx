@@ -1,23 +1,14 @@
 "use client";
 
 import { useEffect } from "react";
-import { usePathname } from "next/navigation";
+import { getLenis, setLenis } from "@/lib/lenis-ref";
 
 /**
  * One Lenis instance, wired to GSAP's ticker + ScrollTrigger (docs/DECISIONS.md D-002).
  * Lenis and GSAP are dynamically imported so they stay out of the initial bundle.
  * Disabled entirely under prefers-reduced-motion and on touch (native scrolling).
  */
-type LenisInstance = import("lenis").default;
-let lenisRef: LenisInstance | null = null;
-
-export function getLenis() {
-  return lenisRef;
-}
-
 export default function SmoothScroll() {
-  const pathname = usePathname();
-
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
     const touch = window.matchMedia("(pointer: coarse)");
@@ -25,17 +16,17 @@ export default function SmoothScroll() {
     let cancelled = false;
 
     const start = async () => {
-      if (reduce.matches || touch.matches || lenisRef) return;
+      if (reduce.matches || touch.matches || getLenis()) return;
       const [{ default: Lenis }, { gsap }, { ScrollTrigger }] = await Promise.all([
         import("lenis"),
         import("gsap"),
         import("gsap/ScrollTrigger"),
       ]);
-      if (cancelled || lenisRef) return;
+      if (cancelled || getLenis()) return;
       gsap.registerPlugin(ScrollTrigger);
 
       const lenis = new Lenis({ lerp: 0.08, wheelMultiplier: 0.85, smoothWheel: true });
-      lenisRef = lenis;
+      setLenis(lenis);
       lenis.on("scroll", ScrollTrigger.update);
       const tick = (time: number) => lenis.raf(time * 1000);
       gsap.ticker.add(tick);
@@ -44,7 +35,7 @@ export default function SmoothScroll() {
       cleanup = () => {
         gsap.ticker.remove(tick);
         lenis.destroy();
-        lenisRef = null;
+        setLenis(null);
       };
     };
 
@@ -67,13 +58,6 @@ export default function SmoothScroll() {
       stop();
     };
   }, []);
-
-  // Route change: reset scroll. Phase 2's TransitionProvider takes over the timing; ScrollTrigger
-  // instances are scoped with useGSAP/gsap.context in each component and revert on unmount.
-  useEffect(() => {
-    if (lenisRef) lenisRef.scrollTo(0, { immediate: true });
-    else window.scrollTo(0, 0);
-  }, [pathname]);
 
   return null;
 }

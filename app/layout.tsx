@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import "./motion.css";
 
 // Self-hosted variable fonts (Latin subset), see docs/DECISIONS.md D-011.
 const display = localFont({
@@ -30,7 +31,18 @@ export const viewport: Viewport = { themeColor: "#0b1a14", colorScheme: "dark" }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable}`}>
+    <html lang="en" className={`${display.variable} ${sans.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Runs before first paint: first-visit preloader flag, motion flag (hides [data-reveal] until
+            GSAP has split/armed it; removed by Motion, or after a 6s safety net). */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{var d=document.documentElement,r=matchMedia('(prefers-reduced-motion: reduce)').matches;" +
+              "if(!r){d.dataset.motion='1';if(!sessionStorage.getItem('aarna-seen')){d.dataset.preload='1';d.dataset.veil='covered'}}}catch(e){}",
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
