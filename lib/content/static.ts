@@ -1,0 +1,164 @@
+import testimonialData from "@/content/testimonials.json";
+import type { Award, Detail, MediaData, Publication, TeamMember, Testimonial } from "./types";
+import { projects } from "./projects";
+
+// ---- Testimonials: verbatim from content/testimonials.json ----
+// Which testimonials have a project page. Tellapur and Elegance have none in the project lists.
+const slugFor: Record<string, string | undefined> = {
+  kurage: "kurage",
+  elemmentz: "elemmentz",
+  aikyam: "aikyam",
+  "the-peak": "apartment-at-the-peak",
+};
+
+export const testimonials: Testimonial[] = (testimonialData.testimonials as Array<Record<string, unknown>>)
+  .map((t) => ({
+    id: t.id as string,
+    order: t.order as number,
+    project: t.project as string,
+    projectSlug: slugFor[t.id as string],
+    author: t.author as string,
+    authorTitle: t.authorTitle as string | undefined,
+    paragraphs: t.paragraphs as string[],
+    signOff: t.signOff as string | undefined,
+    hidden: Boolean(t.hidden),
+  }))
+  .sort((a, b) => a.order - b.order);
+
+/** Visible testimonials; the featured one is client-chosen, defaulting to the first by order. */
+export const visibleTestimonials = () => {
+  const list = testimonials.filter((t) => !t.hidden);
+  return list.map((t, i) => ({ ...t, featured: i === 0 }));
+};
+
+// ---- Awards & honours (old site; the full list comes with the content spec) ----
+export const awards: Award[] = [
+  {
+    year: 2022,
+    person: "Manasa Devabhaktuni",
+    body: "Begin up research intelligence private Limited presents: Architecture & Interior Design Excellence Awards 2022 Global Edition",
+    detail: "40 under 40 best and trendsetter Architect and Designer India.",
+  },
+  {
+    year: 2022,
+    person: "Manasa Devabhaktuni",
+    body: "ELDROK: India Architecture Awards 2022",
+    detail: "Best in class office turn key interiors.",
+  },
+  {
+    year: 2022,
+    person: "Manasa Devabhaktuni",
+    body: "THE NEPTUNE GLITZ: Design honour 2022 for creative exellence",
+    detail: "Finalist Entry in Interiors Retail Category.",
+  },
+  {
+    year: 2022,
+    person: "Aarna Architects",
+    body: "Begin up research intelligence private Limited presents: Architecture & Interior Design Excellence Awards 2022 Global Edition",
+    detail: "Most futuristic and innovative Architecture and Interior firm in Telangana.",
+  },
+  {
+    year: 2023,
+    person: "Manasa Devabhaktuni",
+    body: "IGEN",
+    detail: "Top 50 Under 40 Architects and Interiors, India.",
+  },
+  {
+    year: 2023,
+    person: "Manasa Devabhaktuni",
+    body: "FOAID geevees 2023",
+    detail: "Finalist, Small work spaces: “Atelier”.",
+  },
+  {
+    year: 2023,
+    person: "Manasa Devabhaktuni",
+    body: "CREDAI – MCHI SPACIUX Design Awards 2023",
+    detail: "Shopping Spaces.",
+  },
+];
+
+/** Names for the home-page marquee (spec 8.1.6). */
+export const awardNames = [
+  "40 Under 40",
+  "Top 50 Under 40",
+  "India Architecture Awards",
+  "Excellence Awards 2022 Global Edition",
+  "FOAID Finalist",
+  "CREDAI-MCHI SPACIUX",
+];
+
+// ---- Publications ----
+export const publications: Publication[] = [
+  { title: "ELEMMENTZ", outlet: "Arch-Int Publications Pvt. Ltd", date: "October 2022", type: "print" },
+  { title: "WOW! HYDERABAD", outlet: "WOW! Hyderabad", date: "January 2016", type: "print" },
+  { title: "YOU AND I Magazine", outlet: "You and I", date: "August 2021", type: "print" },
+  { title: "The Neptune Glitz", outlet: "The Neptune Glitz", date: "November 2022", issue: "Volume 10, Issue 109", type: "print" },
+  {
+    title: "The Neptune Glitz",
+    outlet: "The Neptune Glitz",
+    date: "December 2023",
+    issue: "Volume 11, Issue 112",
+    type: "print",
+    confirm: "Issue number to be confirmed (112 or 122).", // CONFIRM with client
+  },
+  { title: "ATELIER", outlet: "The Architects Diary", date: "", type: "online" },
+  { title: "ATELIER", outlet: "Architect and Interiors India", date: "", type: "online" },
+  { title: "ELEMMENTZ", outlet: "The Architects Diary", date: "", type: "online" },
+  { title: "AIKYAM", outlet: "Outlet to be confirmed", date: "", type: "online" },
+];
+
+// ---- Team (bios verbatim from the old site) ----
+export const team: TeamMember[] = [
+  {
+    name: "Ar. Manasa Devabhaktuni",
+    role: "Principal Architect",
+    featured: true,
+    bio: "Headed by founder and principal Architect Manasa Devabhaktuni with over a decade of experience in Architecture and Interior design. The studio is steadily but surely moving in the right direction. Paying and ensuring stringent attention to details has conferred upon us multiple national recognitions for our works from reputed design houses from across India. Her unique ability to visualize any space both during the day and under artificial illumination at the initial commencement of the project unto the last detail is something the rest of the team looks up to with high regard. Her passion for design and the final outcome is intense and out of the box allowing us to have unique output every time. To summarize, her works are a combination of simplicity, conceptual elegance, functionality, and beauty.",
+  },
+  {
+    name: "Ar. Ravi S.K",
+    role: "Senior Architect",
+    featured: true,
+    bio: "With over a decade of experience in spatial planning and handling a wide variety of projects. Holds master’s in planning from SPA Mysore, and multiple other qualifications from reputed universities of India. Served the Govt. of Karnataka and was a public servant appointed as Assistant director-town planning, in one of India’s largest corporations.\nHe is the in-house purchase manager cum contractor handling all the projects we take up on a turnkey basis. He brings to the table, the hand sketches, the multi-disciplinary approach, sustainability, and balances the benefits and necessities of modern living with the intrinsic values of our heritage.",
+  },
+  { name: "Achyuth", role: "Senior Designer" },
+  { name: "Anjani Varma", role: "Junior Architect" },
+  { name: "Priyan Raj", role: "Junior Architect" },
+  { name: "Sabarinathan Velu", role: "Junior Architect" },
+  { name: "Kodandaram", role: "Site Coordinator" },
+  { name: "Ramesh", role: "Site Coordinator" },
+  { name: "Pramod", role: "Site Engineer" },
+  { name: "Venkatesh K", role: "Site Supervisor" },
+];
+
+// ---- Details gallery: placeholder subjects from spec 1 and 6.3 (no project attribution yet) ----
+const d = (caption: string, aspect: Detail["aspect"], tone: number): Detail => ({
+  caption,
+  aspect,
+  media: { kind: "image", alt: `${caption} (placeholder)`, tone },
+});
+export const details: Detail[] = [
+  d("Rattan drawer front", "tall", 0),
+  d("Mandala partition", "square", 1),
+  d("Botanical wallpaper", "tall", 2),
+  d("Terracotta brick wall", "wide", 3),
+  d("Teak slat screen", "square", 4),
+  d("E=MC² shelf", "tall", 5),
+  d("Stepped window bench", "wide", 6),
+  d("Courtyard shadow pattern", "square", 7),
+  d("Cane and rattan", "tall", 1),
+];
+
+export const heroSlides: { caption: string; media: MediaData }[] = [
+  // CLIENT TO APPROVE: proposed captions (spec 8.1), drawn from Aarna's own ethos.
+  { caption: "Divine through Design.", media: { kind: "image", alt: "Placeholder forest light study", tone: 0 } },
+  {
+    caption: "Good design gives divinity to space and dignity to those who live in it.",
+    media: { kind: "image", alt: "Placeholder forest light study", tone: 1 },
+  },
+  { caption: "Usefulness. Beauty. Delight.", media: { kind: "image", alt: "Placeholder forest light study", tone: 2 } },
+  { caption: "We design the spaces that choose us.", media: { kind: "image", alt: "Placeholder forest light study", tone: 3 } },
+  { caption: "Small, steady steps build a lasting forest.", media: { kind: "image", alt: "Placeholder forest light study", tone: 4 } },
+];
+
+export const projectCount = projects.length;

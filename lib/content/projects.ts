@@ -1,0 +1,128 @@
+import type { Category, GalleryItem, MediaData, Project } from "./types";
+
+/**
+ * Project list from the old site (docs/old-site-copy.md). Titles keep the client's wording; only the
+ * small-word capitalisation ("At" -> "at") is normalised. Briefs, years, areas and imagery are not
+ * available yet: they come from docs/content-spec.* (see docs/CLIENT-TODO.md), so those projects are
+ * `placeholder: true`. Woxsen facts and credits are from spec 8.4.
+ */
+
+const still = (alt: string, tone: number): MediaData => ({ kind: "image", alt, tone });
+
+const gallery = (title: string, tone: number): GalleryItem[] => [
+  { media: still(`${title}: wide view (placeholder)`, tone), layout: "full" },
+  { media: still(`${title}: detail (placeholder)`, tone + 1), layout: "pair" },
+  { media: still(`${title}: detail (placeholder)`, tone + 2), layout: "pair" },
+  { media: still(`${title}: wide view (placeholder)`, tone + 3), layout: "wide-tall" },
+  { media: still(`${title}: tall view (placeholder)`, tone + 4), layout: "wide-tall" },
+];
+
+const p = (
+  slug: string,
+  title: string,
+  category: Category,
+  location: string,
+  tone: number,
+  extra: Partial<Project> = {},
+): Project => ({
+  slug,
+  title,
+  category,
+  location,
+  status: category === "ongoing" ? "Ongoing" : undefined,
+  hero: still(`${title}, ${location}`, tone),
+  gallery: gallery(title, tone),
+  placeholder: true,
+  ...extra,
+});
+
+export const projects: Project[] = [
+  // Residential
+  p("aikyam", "AIKYAM", "residential", "My Home Ankura, Hyderabad", 0),
+  p("villa-at-myspace-courtyard", "Villa at Myspace Courtyard", "residential", "Hyderabad", 1),
+  p("apartment-at-the-peak", "Apartment at The Peak", "residential", "Hyderabad", 2),
+  p("apartment-at-my-home-vihanga", "Apartment at My Home Vihanga", "residential", "Hyderabad", 3),
+  p("apartment-at-hitech-city", "Apartment at Hitech City", "residential", "Hyderabad", 4),
+  p("apartment-at-cosmos-madhapur", "Apartment at Cosmos, Madhapur", "residential", "Hyderabad", 5),
+  p("villa-at-sainikpuri", "Villa at Sainikpuri", "residential", "Secunderabad", 6),
+  p("villa-at-jubilee-hills", "Villa at Jubilee Hills", "residential", "Hyderabad", 7),
+  p("villa-at-madinaguda", "Villa at Madinaguda", "residential", "Hyderabad", 0),
+  p("farmhouse-at-hyderabad", "Farmhouse at Hyderabad", "residential", "Hyderabad", 1),
+  p("dream-ville", "Dream Ville", "residential", "Apartment at Hyderabad", 2),
+  // Commercial
+  p("kurage", "Kurage: Advertising and Media House", "commercial", "Bengaluru", 3),
+  p("the-atelier", "THE ATELIER: Architecture Design Studio", "commercial", "Hyderabad", 4),
+  p("elemmentz", "ELEMMENTZ", "commercial", "Hyderabad", 5),
+  p("tile-box", "TILE BOX", "commercial", "Hyderabad", 6),
+  p("biophilic-workspace", "Biophilic Workspace", "commercial", "Hyderabad", 7),
+  // Ongoing (the old site's "Upcoming")
+  p("guest-house-at-tirumala", "Guest House at Tirumala", "ongoing", "Andhra Pradesh", 0),
+  p("farmhouse-at-shankarpalli", "Farmhouse at Shankarpalli", "ongoing", "Hyderabad", 1),
+  p("villa-a-north-star-allura", "Villa A at North Star Allura", "ongoing", "Kokapet, Hyderabad", 2),
+  p("villa-b-north-star-allura", "Villa B at North Star Allura", "ongoing", "Kokapet, Hyderabad", 3),
+  p("atri-consultancy", "Atri Consultancy: Corporate Office", "ongoing", "Hyderabad", 4),
+  p("dsr-the-first", "DSR: The First", "ongoing", "Hyderabad", 5),
+  p("villa-residence-at-oorjita-istana", "Villa Residence at Oorjita Istana", "ongoing", "Hyderabad", 6),
+  // CLIENT TO CONFIRM: the old site spells it "Jabel Ali". Spelling kept until approved.
+  p("villa-at-jabel-ali", "Villa at Jabel Ali", "ongoing", "Dubai", 7),
+  p("e-thames-business-school", "E-THAMES Business School", "ongoing", "Hyderabad", 0),
+  p("woxsen-curated-dining", "Woxsen Fine Dining & Curated Dining Experience", "ongoing", "Hyderabad", 1, {
+    // Facts and credits: build spec 8.4. Implementation/Woxsen sections arrive with the content spec.
+    facts: [
+      { label: "Plot", value: "40,000 sft" },
+      { label: "Built-up", value: "15,000 sft" },
+      { label: "Green", value: "12,000 sft" },
+      { label: "Expansion", value: "13,000 sft" },
+      { label: "Duration", value: "6 months" },
+    ],
+    credits: [
+      { role: "Principal Architect", name: "Manasa Dev" },
+      { role: "Design credits", name: "Achyuth" },
+      { role: "Project manager", name: "Shankar" },
+      { role: "Quantity surveyors", name: "Siva Prakash and Manidhar" },
+    ],
+  }),
+  p("hillridge-springs-apartment", "Apartment at Hillridge Springs", "ongoing", "Hyderabad", 2),
+];
+
+export const projectBySlug = (slug: string) => projects.find((x) => x.slug === slug);
+
+/** The six "Selected works" on Home. CLIENT TO APPROVE the selection. */
+export const selectedSlugs = [
+  "aikyam",
+  "biophilic-workspace",
+  "dream-ville",
+  "woxsen-curated-dining",
+  "hillridge-springs-apartment",
+  "the-atelier",
+];
+
+export const categoryMeta: Record<Category, { title: string; quote?: string; quoteBy?: string; intro: string[] }> = {
+  // Category intros: the client's text with typos corrected and the French fragment left out.
+  // CLIENT TO APPROVE.
+  residential: {
+    title: "Residential",
+    quote: "We should attempt to bring nature, residences and human beings together in a higher unity.",
+    quoteBy: "Ludwig Mies van der Rohe",
+    intro: [
+      "We can all agree, broadly, that all spaces inhabited by us can be classified as workspaces or leisure spaces. Post-Covid, we have observed that this line of differentiation has become thinner, and most residences now need to be dynamic enough to cater to leisure, work and the health-care aspect.",
+      "At Aarna, designing a home is about bringing the dreams of our patrons to tangible reality: customised, equitable and unique, with holistic spatial and sensorial experiences for all users. To summarise, we believe that designing residences is about creating experiential spaces which have conceptual elegance and are sustainable, exclusive and functionally aesthetic.",
+    ],
+  },
+  commercial: {
+    title: "Commercial",
+    quote:
+      "Understanding and differentiating between the ends and the means to the ends, while ensuring space optimisation, economic viability and a sale-oriented focus in design intervention, defines our design approach.",
+    intro: [
+      "As the name suggests, a commercial space is one that works and lasts only when it is most productive and efficient.",
+      "At Aarna, our design interventions for commercial and retail spaces focus on the products and services, ensuring an immersive, educative, interactive, sensorial and holistic experience of what our patron is promoting. Our objective is that the customer's curiosity stays on the product or service while experiencing the ambience, while our patron or their staff make the sale. Adequate care is taken to ensure that the spaces breed positivity, maintaining and enhancing the energy and comfort of the team. Optimal spatial planning, efficient lighting design and an ambient indoor micro-climate, coupled with functionally aesthetic spaces, sum up our definition of a productive and appealing commercial project.",
+    ],
+  },
+  ongoing: {
+    title: "Ongoing",
+    quote: "The dream is seen first and later translated into reality.",
+    intro: [],
+  },
+};
+
+export const categoryLabel = (c: Category) => categoryMeta[c].title;
