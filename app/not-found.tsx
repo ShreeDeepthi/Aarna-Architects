@@ -1,18 +1,15 @@
-import Link from "next/link";
+import NotFoundContent from "@/components/layout/NotFoundContent";
+import SiteShell from "@/components/layout/SiteShell";
+import Motion from "@/components/motion/Motion";
 
-// Custom 404 (spec section 7). Copy is from the spec.
-export default function NotFound() {
+export const metadata = { title: "Page not found", robots: { index: false } };
+
+// Unmatched URLs render here (outside the (site) group), so it re-creates the site chrome itself.
+export default function RootNotFound() {
   return (
-    <section className="surface-dark flex min-h-svh items-center">
-      <div className="container-x">
-        <p className="label text-brass-400">404</p>
-        <h1 className="mt-6 max-w-[16ch]">This path leads nowhere.</h1>
-        <p className="mt-6">
-          <Link href="/" className="body-link font-display text-3xl italic">
-            Return to the grove.
-          </Link>
-        </p>
-      </div>
-    </section>
+    <SiteShell>
+      <NotFoundContent />
+      <Motion />
+    </SiteShell>
   );
 }
