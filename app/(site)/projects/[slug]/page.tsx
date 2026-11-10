@@ -84,7 +84,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         <div className="absolute inset-0" style={{ viewTransitionName: "project-hero" }}>
           <Media media={p.hero} className="h-full w-full" priority sizes="100vw" label={false} />
         </div>
-        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-forest-950/80 via-forest-950/10 to-forest-950/30" />
+        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-forest-950/85 via-forest-950/35 to-forest-950/35" />
         <div className="container-x absolute inset-x-0 bottom-0 flex items-end justify-between gap-8 pb-10 md:pb-14">
           <div>
             <p className="label text-brass-400" data-reveal="fade">

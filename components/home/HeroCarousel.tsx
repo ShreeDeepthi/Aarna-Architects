@@ -151,7 +151,7 @@ export default function HeroCarousel({ slides }: { slides: Slide[] }) {
       ))}
 
       {/* 30% dark scrim for caption legibility */}
-      <div aria-hidden="true" className="absolute inset-0 bg-forest-950/30" />
+      <div aria-hidden="true" className="absolute inset-0 bg-forest-950/40" />
       <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-forest-950/70 to-transparent" />
 
       <div className="container-x absolute inset-0 flex items-center justify-center text-center">
@@ -169,7 +169,7 @@ export default function HeroCarousel({ slides }: { slides: Slide[] }) {
                     captions.current[i] = el;
                   }}
                   data-hero-caption
-                  className="font-display text-[clamp(2rem,5.2vw,4.25rem)] font-light leading-[1.08] text-bone-50"
+                  className="font-display text-[clamp(2.25rem,5.8vw,5rem)] font-light leading-[1.06] text-bone-50 [text-shadow:0_2px_40px_rgba(11,26,20,0.55)]"
                 >
                   {s.caption}
                 </p>
