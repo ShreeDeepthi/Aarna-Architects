@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: false
+  sharp: false
+  unrs-resolver: false
+overrides:
+  rollup: npm:@rollup/wasm-node@4.65.1
