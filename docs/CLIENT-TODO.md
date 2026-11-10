@@ -1,39 +1,81 @@
-# Client to-do and content flags
+# Inputs needed (consolidated)
 
-Do not resolve any of these silently.
+The site is fully built and runs on placeholders. This is everything that has to come from the client or the owner to finish it. Nothing here is resolved silently: each item is either a fact to confirm, an asset to supply, or an account to approve.
 
-## Security
-- [ ] **Old site may be compromised.** The intro paragraph on aarna-architects.com contained an injected spam link ("https://fundlenceglobal.org Fundlence Global"). It has been stripped and is not migrated. Tell the client; they should rotate hosting, CMS and admin passwords, and check for other injected content. The public form-submissions log on the old site is also a data exposure (spec 10).
+Priority: **A** = blocks launch, **B** = needed for the real content to appear, **C** = nice to have / decision.
 
-## Content flags
-- [ ] **The Peak testimonial** duplicates Tellapur word for word and says "villa" for an apartment. It is hidden (`hidden: true`) until the real text arrives. Tellapur is shown.
-- [ ] **"Elegance" testimonial** has no matching project. Rendered unlinked. Ask which project it is.
-- [ ] **Testimonial count:** 6 of 10 available. Need the other 4.
-- [ ] **Featured testimonial:** client to choose. Default is the first by `order` (Tellapur).
-- [ ] **Neptune Glitz, Dec 2023:** the old site says Vol. 11, Issue 112 (spec says 112 or 122). Using 112, marked "confirm".
-- [ ] **"Jabel Ali, Dubai"** is probably "Jebel Ali". The client's spelling is kept until they approve the change.
-- [ ] **Address** is marked "confirm" (spec 8.8): #8-2-120/96/bZ, First Floor, Luxor Park, Road No. 2, Banjara Hills, Hyderabad 500034.
-- [ ] **Online publication "AIKYAM"** has no outlet or URL on the old site. Need outlet and link. Other online features also need working URLs (spec 8.6).
-- [ ] **"Residential Project 2" and Hillridge Springs** need approved project descriptions (spec 14).
-- [ ] The old Glimpses list says "Villa At Jabel Ali, Dubai — Ongoing", while it also appears under Upcoming. Confirm category.
+---
 
-## Proposed copy (`// CLIENT TO APPROVE`)
-- Hero captions (spec 8.1): "Divine through Design." / "Good design gives divinity to space and dignity to those who live in it." / "Usefulness. Beauty. Delight." / "We design the spaces that choose us." / "Small, steady steps build a lasting forest."
-- Why Us rewrite (Phase 3).
-- Category intros rewritten for typos (Phase 4).
-- 404 copy is from the spec: "This path leads nowhere. Return to the grove."
+## 1. Accounts and access (A) — nothing has been created without approval
+| Service | Used for | Variables (see `.env.example`) |
+|---|---|---|
+| Vercel | Hosting, deploy | project + domain |
+| Domain / DNS | keep `aarna-architects.com`? who controls DNS? | n/a |
+| Sanity | CMS the team edits | `NEXT_PUBLIC_SANITY_PROJECT_ID`, `NEXT_PUBLIC_SANITY_DATASET` |
+| Neon (Postgres) | private lead store | `DATABASE_URL`, `LEADS_IP_SALT` (apply `drizzle/0000_leads.sql` once) |
+| Resend | lead email | `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` (a verified sending domain), `CONTACT_TO_EMAIL` |
+| Cloudflare Turnstile | form bot protection | `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` |
+| Upstash Redis | shared rate limit (5/IP/hour) | `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` |
+| Plausible | analytics | `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` |
+| Mux | only if long project films are supplied | playback IDs go in the CMS |
+| (any) | password for the leads view | `LEADS_ADMIN_PASSWORD` |
 
-## Assets needed (spec 14)
-- [ ] Logo as SVG, light and dark, with the stroke path for the preloader (header and footer use a text wordmark placeholder)
-- [ ] 5 hero loops and any project films, or a decision to launch with Ken Burns stills
-- [ ] High-resolution project images (existing set plus the 3 new projects from the Drive folders)
-- [ ] Team portraits
-- [ ] Dappled-light clip, grain PNG, 5 to 8 botanical line-art SVGs (can be drawn in-house; client to approve style)
-- [ ] Social profile URLs (footer shows "Coming soon")
-- [ ] Optional ambient audio
+The contact form returns "temporarily unavailable" until at least the database **or** Resend is configured, and in production also needs Turnstile. That is deliberate: it never accepts a lead it cannot store.
 
-## Decisions and accounts needed
-- [ ] Approve the forest palette (spec 16.1), or request two options.
-- [ ] Hero captions, contact-image slot (map or office loop), Sanity as CMS and who edits, English only or also Telugu/Hindi, domain, hosting and DNS access.
-- [ ] **Approval to create external accounts**: Sanity, Vercel, Mux, Resend, Cloudflare Turnstile, Upstash, Neon, Plausible. Nothing has been created.
-- [ ] `docs/content-spec.*` (project briefs, full award list, remaining testimonials) is **not provided**. Needed before Phase 5.
+## 2. Security: tell the client (A)
+- [ ] **The old site may be compromised.** Its intro paragraph contained an injected spam link ("https://fundlenceglobal.org Fundlence Global"). It has been stripped and is not migrated. The client should rotate hosting, CMS and admin passwords and check for other injected content. The old site's public form-submissions log is also a data exposure; this build keeps leads private.
+
+## 3. Facts to confirm (A)
+- [ ] **Address** (shown with "[Address to be confirmed]" until `NEXT_PUBLIC_SHOW_CONFIRM=false`): #8-2-120/96/bZ, First Floor, Luxor Park, Road No. 2, Banjara Hills, Hyderabad 500034. The map link uses this address.
+- [ ] **Neptune Glitz, December 2023:** old site says Volume 11, Issue 112; spec says 112 or 122. Using 112, flagged.
+- [ ] **"Jabel Ali, Dubai"** is probably "Jebel Ali". Client's spelling kept until approved.
+- [ ] Villa at Jabel Ali appears as both "Ongoing" (old Glimpses) and "Upcoming": confirm its category.
+- [ ] Phone `+91 9949471810` and email `aarnarchitects002@gmail.com` (from spec 8.8): confirm still current.
+- [ ] Social profile URLs (footer and contact show "coming soon").
+- [ ] Online publication links: "ATELIER" (The Architects Diary), "ATELIER" (Architect and Interiors India), "ELEMMENTZ" (The Architects Diary), and "AIKYAM" (outlet unknown). They render as text until URLs arrive (spec 8.6 wants working links).
+
+## 4. Testimonials (B)
+- [ ] Only **6 of 10** were supplied. Need the other 4.
+- [ ] **The Peak:** the supplied text duplicates Tellapur word for word and says "villa". It is hidden (`hidden: true`) until the real text arrives. Tellapur is shown.
+- [ ] **"Elegance"** has no matching project: which project is it? Shown unlinked.
+- [ ] **"Villa at Tellapur"** is also not in any project list, so it is unlinked too. Is there a Tellapur project page to add?
+- [ ] **Featured testimonial:** client chooses; defaults to the first (Tellapur).
+- [ ] Testimonial text is verbatim, typos and double spaces included. Approve before any correction.
+
+## 5. Content from the content spec (B) — `docs/content-spec.*` was **not provided**
+- [ ] The file itself (project briefs, the full award list, remaining testimonials). The site currently uses the old site's copy and a 7-entry awards list.
+- [ ] For each of the 27 projects: brief, design intent, year, area, status, category confirmation, credits. (Only Woxsen has facts and credits, taken from the spec.)
+- [ ] **Woxsen** "Implementation" and "Woxsen" sections for the read-more expander.
+- [ ] Approved descriptions for **Residential Project 2** and **Hillridge Springs** (spec 14).
+- [ ] Team: bios for everyone except Manasa and Ravi (their bios are the client's, verbatim) and photos for all 10.
+
+## 6. Imagery and video (B)
+- [ ] High-resolution project images, including the 3 new projects from the Drive folders. The site shows generated forest-light placeholders with a "Photograph to come" label.
+- [ ] **Decision:** launch with Ken Burns stills first, or wait for footage? (Both work: stills are the default.)
+- [ ] If footage exists: 5 hero loops (10 to 12s, no audio, MP4 + WebM, 1080p / 720p / 720×1280 portrait, each under 4.5 MB, plus a poster), project films via Mux (30 to 90s) and 6s card previews.
+- [ ] Logo as **SVG, light and dark**, with the wordmark stroke path for the preloader. A text wordmark stands in everywhere.
+- [ ] Optional: dappled-light clip (12s), grain PNG, the client's own botanical illustrations, ambient audio (< 800 KB) for the sound toggle.
+- [ ] Details gallery: real close-ups with the project each belongs to.
+
+## 7. Copy to approve (`CLIENT TO APPROVE`)
+- [ ] **Hero captions** (spec 8.1): "Divine through Design." / "Good design gives divinity to space and dignity to those who live in it." / "Usefulness. Beauty. Delight." / "We design the spaces that choose us." / "Small, steady steps build a lasting forest."
+- [ ] **Why Us** rewrite (typos fixed, French fragment translated, no claims changed). Includes the claims "global exposure over the last two decades" and "four out of every five projects ... nominated": the client should confirm both are still true.
+- [ ] **Category intros** (Residential, Commercial) corrected for typos and spelling.
+- [ ] **Selected works** (Home): AIKYAM, Biophilic Workspace, Dream Ville, Woxsen, Hillridge Springs, The Atelier.
+- [ ] Short UI text I wrote: portal blurbs ("Homes shaped around the way you live." etc.), projects intro, Details intro, "For career enquiries, please write to the email address above.", the thank-you line.
+- [ ] 404 copy is from the spec ("This path leads nowhere. Return to the grove.").
+- [ ] "Ongoing" is used for the old site's "Upcoming" projects.
+
+## 8. Decisions (C)
+- [ ] Forest palette approved, or show two options (spec 16.1)?
+- [ ] Contact slot: styled map card (built) or a muted 10s dappled-light office loop (spec 16.4)?
+- [ ] English only, or also Telugu/Hindi (spec 16.6)?
+- [ ] Who edits the CMS (Sanity users and roles)?
+- [ ] Who receives lead emails, and who gets the password-protected leads view?
+
+## 9. At launch (A)
+- [ ] Set `NEXT_PUBLIC_SHOW_CONFIRM=false` once the address and issue number are confirmed.
+- [ ] Apply `drizzle/0000_leads.sql` to the Neon database.
+- [ ] Add `docs/build-spec.pdf` to the repo (it was supplied in chat only).
+- [ ] Final cross-browser pass on real Safari/iOS and Android devices (only Chromium was available during the build), and a screen-reader pass.
+- [ ] Re-run Lighthouse with real photography (see the LCP note in the phase report).

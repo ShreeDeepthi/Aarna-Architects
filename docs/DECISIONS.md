@@ -21,3 +21,51 @@ Technical choices not covered by CLAUDE.md or the spec. Format: ID, date, decisi
 - **D-011 Fonts use `next/font/local`, not `next/font/google`.** On this build, Google returns extension-less font URLs to Node's fetch, which crashes Next 15.5's Google loader (`loader.js:122`). The Latin-subset variable woff2 files (Cormorant Garamond roman and italic, Jost) are committed in `app/fonts/` (OFL). They are still self-hosted via next/font, and builds no longer depend on the network. Latin subset only (English-only site, spec 16.6 open).
 - **D-012 Rollup is overridden to `@rollup/wasm-node@4.65.1`** (`pnpm-workspace.yaml`). On the dev machine, Windows Application Control blocks Rollup's native `.node` binary, so `vitest` would not start. The WASM build needs no native file (slower, fine for a handful of unit tests). The policy itself is untouched. Remove the override if the client's CI or machines allow native modules.
 - **D-010 Source files.** `docs/build-spec.pdf` was provided in chat as rendered pages, not as a file. It has not been copied into the repo. Drop the PDF into `docs/` to keep it versioned.
+
+## Phases 2 to 6 (built in one pass on the client's instruction to "build the whole thing")
+
+Design choices not covered by the spec were decided here and are listed so they can be reviewed. Every one is easy to change.
+
+### Motion
+- **D-013 Reveals are data-attribute driven** (`data-reveal="lines|fade|image|list|words|count|draw"`, `data-parallax`). One client component (`components/motion/Motion.tsx`, mounted from `app/(site)/template.tsx`) scans the page after `document.fonts.ready`, builds everything inside one `gsap.context`, and reverts it on route change. Server components stay server components. This replaces calling `useGSAP` per component. It is the same scoping and cleanup, with GSAP/ScrollTrigger/SplitText dynamically imported. `@gsap/react` is installed but unused; remove it if you prefer, or adopt `useGSAP` for new interactive widgets.
+- **D-014 The canopy veil uses the Web Animations API**, not GSAP, so the transition code costs no bundle. Measured timeline: rise 900ms, mark and hairline 400ms, route swap, lift 1000ms. The old page dims and moves up 8% behind it. Reduced motion: plain 300ms fade. Back/forward: 600ms fade-in of the new `#main`, never blocking `popstate`. A failed transition falls back to a plain `router.push`.
+- **D-015 Prefetch:** `TransitionLink` wraps `next/link`, which already prefetches on viewport entry and hover/focus, so there is no hand-rolled prefetch.
+- **D-016 View Transitions** are used only for project card to project hero (`viewTransition` prop, `data-vt-image` / `project-hero`). If the API is missing, a 600ms cross-fade runs instead.
+- **D-017 Easing:** the spec's `--ease-out` cubic-bezier is approximated by GSAP's `power4.out` for reveals; CSS transitions use the exact curves.
+- **D-018 Preloader** is flagged before first paint by a tiny inline script in `app/layout.tsx` (`html[data-preload]`, session-scoped via `sessionStorage`), so there is no flash on repeat visits. On a first visit the page paints *under* the preloader, as a real poster would, so LCP is not gated by the reveal animations.
+- **D-019 Custom cursor** keeps the native cursor visible (the ring is additive) for accessibility.
+- **D-020 Pollen canvas** only mounts on `min-width: 1024px` + fine pointer + no reduced motion, and pauses when the tab is hidden or the section is off-screen. Used on Statement and the closing call.
+- **D-021 Botanical line art:** 5 hand-inked-looking kinds (fern, palm, olive, leaf, reed; spec asks for 5 to 8 in total) are generated from a seeded path generator (`components/ui/Sprig.tsx`), so no assets are needed. Replace with the client's illustrations if they commission any.
+- **D-022 Grain** is an inline SVG turbulence filter at 4% opacity (spec says a PNG), and **dappled light** is a CSS stand-in that drifts over 18s at 16% soft-light. Both are replaceable by the real PNG and 12s clip.
+
+### Content and CMS
+- **D-023 Placeholder imagery:** `scripts/gen-placeholders.mjs` generates 8 forest-light SVGs (`public/placeholders/`). They render as real `<img>`s with Ken Burns drift and a small "Photograph to come" label. Real photography replaces them through the CMS `media.poster` field with no code change.
+- **D-024 Content source:** pages call async getters in `lib/content/index.ts`. They use Sanity when `NEXT_PUBLIC_SANITY_PROJECT_ID` is set and the dataset has documents, and fall back to the static content (old-site copy and `content/testimonials.json`) otherwise, or if the CMS is unreachable. Revalidates every 60s. There is no draft preview or webhook revalidation yet (needs the Sanity project).
+- **D-025 Project list** is the old site's list (11 residential, 5 commercial, 11 "Upcoming" shown as "Ongoing"). Titles keep the client's wording, except "At" is lower-cased to "at" and `:`/`-` separators are normalised. No years, areas, briefs or imagery exist yet, so all but Woxsen (facts and credits from spec 8.4) are `placeholder: true` and show "will be added soon" text.
+- **D-026 Selected works** (Home) = AIKYAM, Biophilic Workspace, Dream Ville, Woxsen, Hillridge Springs, The Atelier. CLIENT TO APPROVE.
+- **D-027 Projects index** tabs filter in place with a 700ms cross-fade (350 out, 350 in); the URL does not change. `/projects/residential|commercial|ongoing` are separate pages that pre-select a tab and show that category's intro.
+- **D-028 Category intros and Why Us** are rewrites flagged `CLIENT TO APPROVE`. The French fragment "gouts et preferences" became "tastes and preferences"; no claims were added or removed.
+- **D-029 Details gallery** uses placeholder subjects from spec sections 1 and 6.3 with no project attribution.
+- **D-030 Contact image slot:** a styled map card linking to Google Maps directions (no embed, no third-party script).
+- **D-031 Project types in the form:** Residential, Commercial, Interior design only, Other.
+- **D-032 `NEXT_PUBLIC_SHOW_CONFIRM`** (default on) shows visible "to be confirmed" notes for the address and the Neptune Glitz issue number. Set it to `false` at launch.
+
+### Forms, leads, security
+- **D-033 Lead intake order:** body-size cap, rate limit, honeypot (answers 200 exactly like success), zod, Turnstile, then store and email. Turnstile fails closed in production if the secret is missing. If neither the database nor the email is configured it returns 503 and stores nothing. Lead contents are never logged; the error path logs fixed strings only.
+- **D-034 Rate limit** uses Upstash when configured and a per-instance in-memory window otherwise (best-effort on serverless). Honeypot hits count against the limit.
+- **D-035 Storage:** Neon Postgres via Drizzle (`lib/server/db.ts`). The raw IP is never stored, only `sha256(ip + LEADS_IP_SALT)`. The table is created by `drizzle/0000_leads.sql`, applied by hand. `drizzle-kit` is not installed (its esbuild binary hits the same Windows policy as D-012).
+- **D-036 Leads view:** `GET /admin/leads` (HTML) and `?format=csv`, HTTP Basic auth against `LEADS_ADMIN_PASSWORD` with timing-safe comparison, rate-limited, `noindex`, `no-store`, CSV formula-injection guarded. Returns 404 until both the password and the database are configured.
+- **D-037 zod runs jitless** (`z.config({ jitless: true })`): zod's JIT probes `eval`, which the CSP blocks and logs.
+
+### SEO and analytics
+- **D-038 JSON-LD:** `ProfessionalService` (a `LocalBusiness` subtype) for the studio on every page, `CreativeWork` per project. The spec's `ArchitecturalService` is not a schema.org type.
+- **D-039 Open Graph / Twitter image** is a generated default card (`app/opengraph-image.tsx`). Project pages switch to their own poster once real images exist.
+- **D-040 Plausible** loads only when `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` is set. Events (all six from spec 11): `form_submit`, `phone_click`, `email_click`, `project_view` (on project page mount, with the slug), `video_play`, `lightbox_open`.
+- **D-041 Mux Player** disables Mux Data tracking (`disableTracking`) so no extra third-party calls happen.
+- **D-042 `.github/dependabot.yml`** enables weekly security-minded dependency PRs (spec 10). It takes effect once the repo is on GitHub.
+
+### Not built (needs an input first)
+- **Sound toggle** (spec 6.1): no ambient audio file exists; autoplay audio is forbidden anyway. Add the toggle when the file arrives.
+- **Portal video previews** and **project card previews** are wired (`HoverVideo`), but no clips exist.
+- **Telugu/Hindi:** English only until the client decides (spec 16.6).
+- **Sanity preview link and draft toggle** need the Sanity project; the schema is ready.
