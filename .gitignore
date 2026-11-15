@@ -6,3 +6,6 @@ node_modules
 next-env.d.ts
 .vercel
 coverage
+
+# Large original photographs supplied by the client (web-sized copies live in public/projects)
+assets/

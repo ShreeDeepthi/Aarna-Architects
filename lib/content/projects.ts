@@ -78,8 +78,11 @@ export const projects: Project[] = [
     brief:
       "A handicraft and textile space (Hastakala) in Hyderabad, designed around carved teak columns, old timber doors and a timber-clad ceiling. Red display shelves and counters with white kolam-style inlay patterns hold pots, bags and sarees against white walls, and a clay-tiled front opens onto a courtyard floor painted with kolam designs.",
   }),
-  // No photographs or details received yet (the Drive link did not open).
-  p("sai-green-mobility-office", "Office of Sai Green Mobility", "commercial", "Hyderabad", 7),
+  p("sai-green-mobility-office", "Office of Sai Green Mobility", "commercial", "Hyderabad", 7, {
+    placeholder: false,
+    brief:
+      "An office in Hyderabad where timber, cane and planting soften a working interior. A sunlit lounge with tall windows, grey sofas and cane-backed chairs opens off corridors lined with a green mosaic wall; the cabins and the meeting room use warm timber and a row of V-shaped pendant lamps, while planted light-courts, painted folk-art plates and a small pooja niche with brass idols bring the garden and the home inside.",
+  }),
   // Ongoing (the old site's "Upcoming")
   p("guest-house-at-tirumala", "Guest House at Tirumala", "ongoing", "Andhra Pradesh", 0),
   p("farmhouse-at-shankarpalli", "Farmhouse at Shankarpalli", "ongoing", "Hyderabad", 1),

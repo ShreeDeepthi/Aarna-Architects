@@ -524,6 +524,150 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
    }
   ]
  },
+ "sai-green-mobility-office": {
+  "hero": {
+   "kind": "image",
+   "alt": "Sunlit lounge with tall windows, grey sofas, cane-backed chairs and a low timber table",
+   "poster": {
+    "src": "/projects/sai-green-mobility-office/01.jpg",
+    "width": 2200,
+    "height": 1469,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIEBf/EACEQAAIBBAICAwAAAAAAAAAAAAECAwAEESEFEiIxQYGR/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwDRnntLh4RNGXY6wDsD6pFgtF7SwKI86y2fzdCCNHtSGUESEdte6l5YmLjekZKqh8QPj3RhP//Z"
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Corridor with a green mosaic wall, glazed timber doors and a view into a cabin",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/03.jpg",
+      "width": 2200,
+      "height": 1468,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAP/xAAgEAADAAEEAgMAAAAAAAAAAAABAgMRAAQFEhMxI0Fh/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABURAQEAAAAAAAAAAAAAAAAAAAAx/9oADAMBAAIRAxEAPwCey2m3ZStlIPQ9R19nSU8K2abU+MopzjBOfrRuIvWlKu9GZhMgEn0NG5CjrRCrYLTQH90Dj//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Director's cabin with a long desk, leather chairs and two framed folk paintings",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/06.jpg",
+      "width": 2200,
+      "height": 1468,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAD/xAAhEAABAwQCAwEAAAAAAAAAAAACAQMEABIhMRETFHGhsf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8Aapx5TLTkq28x3r8qDxSAj60AdIXYufvqgTxRuA1Zi1E44XWadAYaOMNwIvIouaNOP//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Window corner with a cane armchair, a brass table lamp and a tall potted palm",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/02.jpg",
+      "width": 1467,
+      "height": 2200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQCAwUG/8QAIhAAAgICAQMFAAAAAAAAAAAAAQIDEQAEEiExQQUiUYGR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgED/8QAGhEAAgIDAAAAAAAAAAAAAAAAAAECERIhMf/aAAwDAQACEQMRAD8A6VytMzDsVs5VDJEQEAtuZND4s4tsbypDzDKVf6zL1NpoZi4S7aktr6eBgcnei4sVeZdeErua0vv6kcwVP52yXp7asqKQCXArgnVr8dxhhh4aXZ//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Waiting area with a green mosaic feature wall, a sofa, cane chairs and round copper tables",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/08.jpg",
+      "width": 1467,
+      "height": 2200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAD/xAAkEAACAQMDAwUAAAAAAAAAAAABAgMAERIEBSETIjEzQVFxcv/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAYEQACAwAAAAAAAAAAAAAAAAAAAQIxYf/aAAwDAQACEQMRAD8AI27Sp6kSsfdl4NI68kkYdUHIuCfIoUu36nkHAH9UxFboKAwsF+fAFEtGlg5dv08bG+eZXENl4oeo2uEL3S3sMe63P3VVRxsR0f/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Reception corner with a red chest of drawers, carved painted doors and a grey armchair",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/04.jpg",
+      "width": 1468,
+      "height": 2200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAIxAAAgEEAQMFAAAAAAAAAAAAAQIRAAMEIQUSE2EiMTJRwf/EABYBAQEBAAAAAAAAAAAAAAAAAAMAAv/EABcRAQEBAQAAAAAAAAAAAAAAAAEAMRH/2gAMAwEAAhEDEQA/AOynHhlJR1YD5Qd1GOEAISPMftYOM5de+6dMK5YtG49/FUwcpLCXrjKYZp+qM2VE2QqBZAmDqkZS5L2TbW76SRsiTqiiq1y//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Meeting room with V-shaped pendant lamps over a timber table and a blue arched window frame",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/05.jpg",
+      "width": 1468,
+      "height": 2200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQCAwUG/8QAJhAAAgEDAgQHAAAAAAAAAAAAAQMCABEhBBIFFDGxEyJBUWFx0f/EABYBAQEBAAAAAAAAAAAAAAAAAAECA//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwB5nD53O1h+MgdxS50DSwR3nrk3Fh91rl55ti2SHhxgDY2xgftRm1REcxMJYHqDURpXL8R1zCWEsvugD2qt2uZyyjv8pWemPeiigv/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Passage beside a planter of broad-leaved plants and a textured wall",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/09.jpg",
+      "width": 1467,
+      "height": 2200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQCAwUG/8QAJBAAAgEDAwMFAAAAAAAAAAAAAQIDAAQhBRFREhMiIzFBYfD/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAYEQADAQEAAAAAAAAAAAAAAAAAAREhMf/aAAwDAQACEQMRAD8Are1MNx2iDk+P3XUyOtvAsagBgoA2rEkkaPUJQWd/T3BG2D+xS8WpuQEmYszD3Y5B4rOwpudIw3Aubp5jt0tgDkUnqCIXCnDplGA+OKKKRen/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Planted light-court with a grass patch, painted round plates on the wall and a glazed door",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/07.jpg",
+      "width": 1572,
+      "height": 2200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEFAwT/xAAlEAACAQQBAQkAAAAAAAAAAAABAgMABBEhEgUGEyIkMTJBgZH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABgRAQEAAwAAAAAAAAAAAAAAAAABAxEy/9oADAMBAAIRAxEAPwDoHcQ9Yit0V+aqTyPpvFVr2YPZB0yATjf5UQb7QLIxYJx8LHQOhS6q0qOwglaWEbxyyRU7dGV9L5yJQPajMfvVYTz8bcHG/iiio5OoFf/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Glazed opening onto the garden court with a carved timber mirror frame and a timber bench",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/10.jpg",
+      "width": 1468,
+      "height": 2200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAwACBf/EACMQAAIBAwMEAwAAAAAAAAAAAAECAwAEERIhMQUiUXFBUuH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAATH/2gAMAwEAAhEDEQA/AGa21KMDHqkZIYFzK6p4z81hzItvGWiOSVGRz7NPd24mdSJUQj7VnD0M/U1MMYQ7Ku481xtBvZZXhm7iSdDnfk/lVVKKv//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Small pooja niche with brass idols between two lit panels",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/11.jpg",
+      "width": 1467,
+      "height": 2200,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAv/EACAQAAICAQQDAQAAAAAAAAAAAAECAwQAERIhMVFhgfH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABYRAQEBAAAAAAAAAAAAAAAAAAARIf/aAAwDAQACEQMRAD8Afeql6bKqglNGH39zFCqYqZ3ry7En51l1meOGJxI6qSo2gnvTFwWIp6oVHUsASyg6lcjNq1yHBYmCtKFaRu/CjwOMnsaKGMIVXXkccH0cMMYP/9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
  "sthree-shakthi-hastakala": {
   "hero": {
    "kind": "image",

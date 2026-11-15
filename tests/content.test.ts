@@ -104,11 +104,13 @@ describe("new projects with photographs", () => {
       }
     }
   });
-  it("adds the three new projects (Sai Green Mobility has no photographs yet)", () => {
+  it("adds the three new projects, each with photographs", () => {
     for (const s of ["home-in-a-mango-orchard", "sthree-shakthi-hastakala", "sai-green-mobility-office"]) {
       expect(projects.some((p) => p.slug === s)).toBe(true);
     }
-    expect(projects.find((p) => p.slug === "sai-green-mobility-office")!.hero.poster).toBeUndefined();
+    for (const s of ["home-in-a-mango-orchard", "sthree-shakthi-hastakala", "sai-green-mobility-office"]) {
+      expect(projects.find((p) => p.slug === s)!.hero.poster).toBeDefined();
+    }
   });
 });
 
