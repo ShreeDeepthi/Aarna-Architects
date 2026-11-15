@@ -9,6 +9,10 @@ const slugFor: Record<string, string | undefined> = {
   elemmentz: "elemmentz",
   aikyam: "aikyam",
   "the-peak": "apartment-at-the-peak",
+  "tile-box": "tile-box",
+  cosmos: "apartment-at-cosmos-madhapur",
+  tirumala: "guest-house-at-tirumala",
+  vihanga: "apartment-at-my-home-vihanga",
 };
 
 export const testimonials: Testimonial[] = (testimonialData.testimonials as Array<Record<string, unknown>>)

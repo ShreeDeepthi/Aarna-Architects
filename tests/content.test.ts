@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import raw from "@/content/testimonials.json";
 import { projects, selectedSlugs } from "@/lib/content/projects";
+import { oldProjectContent } from "@/lib/content/old-projects";
 import { awards, publications, testimonials, visibleTestimonials } from "@/lib/content/static";
 import config from "@/next.config";
 
@@ -37,8 +38,12 @@ describe("testimonials (client wording, content flags)", () => {
     expect(v[0]!.order).toBe(Math.min(...v.map((t) => t.order)));
   });
 
-  it("has 6 of 10 testimonials available", () => {
-    expect(testimonials).toHaveLength(6);
+  it("has all 10 testimonials (the last four were recovered from the old site), verbatim", () => {
+    expect(testimonials).toHaveLength(10);
+    const cosmos = testimonials.find((x) => x.id === "cosmos")!;
+    expect(cosmos.paragraphs[0]).toContain("lt’s rare treat"); // client typo kept
+    expect(cosmos.projectSlug).toBe("apartment-at-cosmos-madhapur");
+    expect(visibleTestimonials()).toHaveLength(9); // The Peak stays hidden
   });
 });
 
@@ -71,6 +76,22 @@ describe("old-site content", () => {
   });
 });
 
+describe("recovered old-site project text", () => {
+  it("is attached to the right projects, with the client's area figures", () => {
+    const by = (s: string) => projects.find((p) => p.slug === s)!;
+    expect(by("aikyam").brief).toContain("The home we were tasked to design");
+    expect(by("aikyam").sections?.[0]?.body.length).toBeGreaterThan(3000);
+    expect(by("apartment-at-hitech-city").area).toBe("1600 sq.ft");
+    expect(by("villa-at-madinaguda").area).toBe("3500 sqft");
+    expect(by("jenugudu").area).toBe("2500 sqft");
+    expect(by("jenugudu").brief).not.toContain("OLYMPUS"); // image caption noise removed
+  });
+  it("carries no injected links or spam", () => {
+    const blob = JSON.stringify(oldProjectContent).toLowerCase();
+    for (const bad of ["http", "vavada", "casino", "fundlence"]) expect(blob).not.toContain(bad);
+  });
+});
+
 describe("redirects (spec 11)", () => {
   it("are all 301 and cover the old URLs, the blog included", async () => {
     const rules = (await config.redirects!()) as Array<{ source: string; destination: string; statusCode?: number }>;
@@ -84,5 +105,11 @@ describe("redirects (spec 11)", () => {
     expect(map["/contacts"]).toBe("/contact");
     expect(map["/blog"]).toBe("/");
     expect(map["/blog/:path*"]).toBe("/");
+    // every other old project address resolves to a real new project page
+    for (const [from, to] of Object.entries(map)) {
+      if (from.startsWith("/projects/") && to.startsWith("/projects/")) expect(projects.some((p) => "/projects/" + p.slug === to)).toBe(true);
+    }
+    expect(map["/projects/jenugudu-mysore-independent-multi-user-residence"]).toBe("/projects/jenugudu");
+    expect(map["/our-team"]).toBe("/about/team");
   });
 });

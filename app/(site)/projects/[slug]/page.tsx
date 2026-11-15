@@ -16,6 +16,9 @@ import { site } from "@/lib/site";
 
 export const dynamicParams = false;
 
+/** The client's long texts keep their paragraph breaks (blank line between paragraphs). */
+const paragraphs = (text: string) => text.split(/\n\s*\n/).filter(Boolean);
+
 export async function generateStaticParams() {
   const projects = await getProjects();
   return [...Object.keys(categoryMeta).map((slug) => ({ slug })), ...projects.map((p) => ({ slug: p.slug }))];
@@ -101,19 +104,31 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         </dl>
       </section>
 
-      <section className="wrap grid gap-14 pb-12 pt-16 md:grid-cols-2">
-        <div data-reveal>
-          <h2 className="title">
-            Brief
-          </h2>
-          <p className="mt-5 text-justify">{p.brief ?? <span className="text-[#6b6b6b]">The project brief will be added soon.</span>}</p>
-        </div>
-        <div data-reveal style={{ "--d": "0.1s" } as CSSProperties}>
-          <h2 className="title">
-            Design <span className="accent">intent</span>
-          </h2>
-          <p className="mt-5 text-justify">{p.designIntent ?? <span className="text-[#6b6b6b]">The design intent will be added soon.</span>}</p>
-        </div>
+      {/* Brief and design intent: shown only when the client's text exists. Long texts keep their paragraphs. */}
+      <section className={`wrap grid gap-14 pb-12 pt-16 ${p.brief && p.designIntent ? "md:grid-cols-2" : "mx-auto max-w-[900px]"}`}>
+        {!p.brief && !p.designIntent && (
+          <p className="text-center text-[#6b6b6b]" data-reveal>
+            The project description will be added soon.
+          </p>
+        )}
+        {p.brief && (
+          <div data-reveal>
+            <h2 className="title">{p.designIntent ? "Brief" : <>Design <span className="accent">scope</span></>}</h2>
+            <div className="mt-5 space-y-4 text-justify">
+              {paragraphs(p.brief).map((para, i) => <p key={i}>{para}</p>)}
+            </div>
+          </div>
+        )}
+        {p.designIntent && (
+          <div data-reveal style={{ "--d": "0.1s" } as CSSProperties}>
+            <h2 className="title">
+              Design <span className="accent">intent</span>
+            </h2>
+            <div className="mt-5 space-y-4 text-justify">
+              {paragraphs(p.designIntent).map((para, i) => <p key={i}>{para}</p>)}
+            </div>
+          </div>
+        )}
       </section>
 
       {p.sections?.length ? (
@@ -123,7 +138,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               {p.sections.map((s) => (
                 <section key={s.heading}>
                   <h3 className="font-heading text-[24px] font-medium">{s.heading}</h3>
-                  <p className="mt-4 text-justify">{s.body}</p>
+                  <div className="mt-4 space-y-4 text-justify">
+                    {paragraphs(s.body).map((para, i) => (
+                      <p key={i}>{para}</p>
+                    ))}
+                  </div>
                 </section>
               ))}
             </div>

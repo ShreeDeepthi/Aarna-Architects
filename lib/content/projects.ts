@@ -1,3 +1,4 @@
+import { oldProjectContent } from "./old-projects";
 import type { Category, GalleryItem, MediaData, Project } from "./types";
 
 /**
@@ -32,7 +33,8 @@ const p = (
   status: category === "ongoing" ? "Ongoing" : undefined,
   hero: still(`${title}, ${location}`, tone),
   gallery: gallery(title, tone),
-  placeholder: true,
+  placeholder: !oldProjectContent[slug]?.brief,
+  ...oldProjectContent[slug],
   ...extra,
 });
 
@@ -49,12 +51,17 @@ export const projects: Project[] = [
   p("villa-at-madinaguda", "Villa at Madinaguda", "residential", "Hyderabad", 0),
   p("farmhouse-at-hyderabad", "Farmhouse at Hyderabad", "residential", "Hyderabad", 1),
   p("dream-ville", "Dream Ville", "residential", "Apartment at Hyderabad", 2),
+  // Found on the old site (Internet Archive) but not in the client's project list. CLIENT TO CONFIRM.
+  p("jenugudu", "Jenugudu: Independent Multi-user Residence", "residential", "Mysore", 3),
+  p("kushi", "Kushi: Independent Single Family Residence", "residential", "Bangalore", 4),
   // Commercial
   p("kurage", "Kurage: Advertising and Media House", "commercial", "Bengaluru", 3),
   p("the-atelier", "THE ATELIER: Architecture Design Studio", "commercial", "Hyderabad", 4),
   p("elemmentz", "ELEMMENTZ", "commercial", "Hyderabad", 5),
   p("tile-box", "TILE BOX", "commercial", "Hyderabad", 6),
   p("biophilic-workspace", "Biophilic Workspace", "commercial", "Hyderabad", 7),
+  // Title taken from the old site's page address only; category (institution) is a guess. CLIENT TO CONFIRM.
+  p("rose-school", "Rose School: Rotary Own School Education Program", "commercial", "Hyderabad", 0),
   // Ongoing (the old site's "Upcoming")
   p("guest-house-at-tirumala", "Guest House at Tirumala", "ongoing", "Andhra Pradesh", 0),
   p("farmhouse-at-shankarpalli", "Farmhouse at Shankarpalli", "ongoing", "Hyderabad", 1),

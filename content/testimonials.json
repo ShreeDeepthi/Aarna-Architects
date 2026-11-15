@@ -1,5 +1,5 @@
 {
-  "_note": "Verbatim from client. Do not fix typos or spacing without client approval. 6 of 10 available.",
+  "_note": "Verbatim from client. Do not fix typos or spacing without client approval. 10 of 10 now present (the last four were recovered from the old site). The Peak duplicates Tellapur on the old site itself.",
   "testimonials": [
     {
       "id": "tellapur",
@@ -75,6 +75,50 @@
         "Love the green elements in the house, my Plants.",
         "Curtains were as such that the natural light poured in. When anyone looks at our house it not only tells them, who we are but also states the collection of what we love. Hope this home inspires us everyday to live the life we dream and aspire t to be off. Can’t thank Manasa ma’am enough.",
         "1000% satisfied."
+      ],
+      "hidden": false
+    },
+    {
+      "id": "tile-box",
+      "order": 7,
+      "project": "Tile Box, Hyderabad",
+      "author": "Sri Manoj Kavuri & Sri Koteshwar",
+      "paragraphs": [
+        "“When we first met Aarna Architects team we knew we were in the right hands, a group of young enthusiastic designers. But what impressed us a lot was their ability to listen to our requirements and then propose a beautiful concept encompassing the essence of our vision. The rest was creativity, talent and hard work with a superb final result. Finally I like to thank Manasa garu for making our showroom to stand out from the rest.“"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "cosmos",
+      "order": 8,
+      "project": "Apartment at Cosmos, Madhapur",
+      "author": "DR. ALEKYA & DR. ASHWINI",
+      "paragraphs": [
+        "“It has been a real pleasure working with Manasa and her team. She is the designer who helped us to create our home beautifully in our budget which most Of the designers in the market lack, lt’s rare treat to see a interior designer who is so proficient. diligent and really “on it”. She has given us such a good advice and insight to what does and doesn’t work. She helped us to select us to select the furniture & drapes which really went well with our interior’s & gave our house the spacious look we wanted. Just loved the idea’s as to which design theme could go where. And i was amazed when you encouraged me to out the use Of my mothers hand work sarees into amazing wall hangings. The output delivered on the mural art work in our hall & the lord Balaji mural in our Pooja room was quite impressive & excellent in detail as well. Thank you so much Manasa, We truly feel so good to have had your valuable inputs in successful completion of our home & making it beautiful.”"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "tirumala",
+      "order": 9,
+      "project": "Guest House at Tirumala",
+      "author": "Ravi Ika, Gayatri Devi Ika, Srinivas Guthikonda, Janaki Guthikonda",
+      "authorTitle": "Sri Gayatri Nilayam Tirumala Tirupati AP.",
+      "paragraphs": [
+        "“Dear Manasa Through this testimony, I call up on I your professional excellence in planning and designing Sri Gayatri Nilayam’s interiors at Tirumala. Your choice Of furniture, furnishings, color combinations, artefacts and wall décor truly gave superior aesthetic touch while generating soothing comfort to pilgrims. Your exceptional work will be remembered for a long. May Lord Balaji bless all your future endeavours.”"
+      ],
+      "hidden": false
+    },
+    {
+      "id": "vihanga",
+      "order": 10,
+      "project": "Apartment at My Home Vihanga",
+      "author": "Sri Gaurav and Smt Surabhi",
+      "paragraphs": [
+        "“Photoshoots of new homes are easy on the eyes, but don’t tell the story behind it. Having lived through a number of home improvement projects those stories have tended to be that of frustration and anguish.",
+        "However, with Manasa and Ravi at the helm at Aarna Architects, I admit that the story behind our home in Hyderabad was as easy and beautiful as the pictures from the photo shoot.",
+        "Delivering the project flawlessly despite the pandemic is testament to the professionalism of folks at Aarna Architects. For me and my wife two things stood out in our experience with Aarna – timely (over) communication and ownership beyond contractual obligation.",
+        "Nothing but admiration and respect for Team Aarna Architects for going above and beyond.”"
       ],
       "hidden": false
     }

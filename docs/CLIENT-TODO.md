@@ -23,7 +23,7 @@ Priority: **A** = blocks launch, **B** = needed for the real content to appear, 
 The contact form returns "temporarily unavailable" until at least the database **or** Resend is configured, and in production also needs Turnstile. That is deliberate: it never accepts a lead it cannot store.
 
 ## 2. Security: tell the client (A)
-- [ ] **The old site may be compromised.** Its intro paragraph contained an injected spam link ("https://fundlenceglobal.org Fundlence Global"). It has been stripped and is not migrated. The client should rotate hosting, CMS and admin passwords and check for other injected content. The old site's public form-submissions log is also a data exposure; this build keeps leads private.
+- [ ] **The old site may be compromised.** **Confirmed:** an Internet Archive copy shows an injected casino-spam page ("/opinie-o-vavada-kasynie-...") on the old site, and the live site now sits behind a bot-check page. Also, Its intro paragraph contained an injected spam link ("https://fundlenceglobal.org Fundlence Global"). It has been stripped and is not migrated. The client should rotate hosting, CMS and admin passwords and check for other injected content. The old site's public form-submissions log is also a data exposure; this build keeps leads private.
 
 ## 3. Facts to confirm (A)
 - [ ] **Address** (shown with "[Address to be confirmed]" until `NEXT_PUBLIC_SHOW_CONFIRM=false`): #8-2-120/96/bZ, First Floor, Luxor Park, Road No. 2, Banjara Hills, Hyderabad 500034. The map link uses this address.
@@ -35,16 +35,20 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] Online publication links: "ATELIER" (The Architects Diary), "ATELIER" (Architect and Interiors India), "ELEMMENTZ" (The Architects Diary), and "AIKYAM" (outlet unknown). They render as text until URLs arrive (spec 8.6 wants working links).
 
 ## 4. Testimonials (B)
-- [ ] Only **6 of 10** were supplied. Need the other 4.
-- [ ] **The Peak:** the supplied text duplicates Tellapur word for word and says "villa". It is hidden (`hidden: true`) until the real text arrives. Tellapur is shown.
+- [x] All **10** testimonials are now in (the last four, Tile Box, Apartment at Cosmos, Guest House at Tirumala and My Home Vihanga, were recovered from the old site). Verbatim, typos included.
+- [ ] **The Peak:** the text duplicates Tellapur word for word and says "villa", **on the old site too** (so it is the client's own data issue). It stays hidden (`hidden: true`) until the real text arrives. Tellapur is shown.
 - [ ] **"Elegance"** has no matching project: which project is it? Shown unlinked.
 - [ ] **"Villa at Tellapur"** is also not in any project list, so it is unlinked too. Is there a Tellapur project page to add?
 - [ ] **Featured testimonial:** client chooses; defaults to the first (Tellapur).
 - [ ] Testimonial text is verbatim, typos and double spaces included. Approve before any correction.
 
 ## 5. Content from the content spec (B) — `docs/content-spec.*` was **not provided**
-- [ ] The file itself (project briefs, the full award list, remaining testimonials). The site currently uses the old site's copy and a 7-entry awards list.
-- [ ] For each of the 27 projects: brief, design intent, year, area, status, category confirmation, credits. (Only Woxsen has facts and credits, taken from the spec.)
+- [ ] The file itself (project briefs, the full award list). The site currently uses the old site's copy and a 7-entry awards list.
+- [x] **Recovered from the old site (Internet Archive copy):** full text for **Aikyam** (brief, design intent, implementation), **Apartment at Hitech City** (1600 sq.ft), **Villa at Madinaguda** (3500 sqft) and **Jenugudu, Mysore** (2500 sqft), plus all 10 testimonials. No text exists for **The Peak** (images only).
+- [ ] **Not yet retrieved (the archive stopped answering):** text for the other ~22 projects, the team page, the awards page, the publications and the home/profile pages. Fastest fix: a WordPress export (Tools, Export, All content) from the old site's admin, or pasted text. The old site itself blocks automated access with a bot check, and I did not work around it.
+- [ ] **Three projects exist on the old site but not in the client's list:** Jenugudu (Mysore), Kushi (Bangalore) and Rose School (Hyderabad). They are added to the site; confirm they belong, and their category. Rose School's title and category are inferred from the old page address only.
+- [ ] **Ignore, not Aarna's:** the old site's "Our Mission" and "Services" pages are leftover WordPress theme demo text ("38 years", "$120 per m2" pricing, lorem ipsum). They were deliberately **not** migrated.
+- [ ] For the remaining projects: brief, design intent, year, area, status, category confirmation, credits. (Woxsen has facts and credits from the spec; four more have recovered text.)
 - [ ] **Woxsen** "Implementation" and "Woxsen" sections for the read-more expander.
 - [ ] Approved descriptions for **Residential Project 2** and **Hillridge Springs** (spec 14).
 - [ ] Team: bios for everyone except Manasa and Ravi (their bios are the client's, verbatim) and photos for all 10.
