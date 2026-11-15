@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 function Row({ p, i }: { p: Publication; i: number }) {
-  const meta = [p.outlet !== p.title ? p.outlet : null, p.date, p.issue].filter(Boolean).join(" · ");
+  const meta = [p.project, p.outlet !== p.title ? p.outlet : null, p.date, p.issue].filter(Boolean).join(" · ");
   const inner = (
     <>
       <span className="font-heading text-[20px] font-medium text-ink">{p.title}</span>

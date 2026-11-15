@@ -1,3 +1,4 @@
+import { newProjectMedia } from "./new-project-media";
 import { oldProjectContent } from "./old-projects";
 import type { Category, GalleryItem, MediaData, Project } from "./types";
 
@@ -35,6 +36,7 @@ const p = (
   gallery: gallery(title, tone),
   placeholder: !oldProjectContent[slug]?.brief,
   ...oldProjectContent[slug],
+  ...newProjectMedia[slug],
   ...extra,
 });
 
@@ -54,6 +56,15 @@ export const projects: Project[] = [
   // Found on the old site (Internet Archive) but not in the client's project list. CLIENT TO CONFIRM.
   p("jenugudu", "Jenugudu: Independent Multi-user Residence", "residential", "Mysore", 3),
   p("kushi", "Kushi: Independent Single Family Residence", "residential", "Bangalore", 4),
+  // New projects supplied 2026-11-15 (photos from the client's Drive folders). Category, year, area and status are not
+  // known yet: CLIENT TO CONFIRM. The descriptions are drafted ONLY from what the photographs show: CLIENT TO APPROVE.
+  p("home-in-a-mango-orchard", "Home in a Mango Orchard", "residential", "Shankarpalli, Hyderabad", 5, {
+    placeholder: false,
+    brief:
+      "A home set among mango trees. A roof planted with creepers, a perforated block screen and a courtyard with a pool and lawn tie the house to its garden, while timber-framed windows with louvred shutters frame views of the orchard from inside.",
+    designIntent:
+      "Inside, pale walls, warm timber and woven cane keep the rooms calm and bright. Hand-painted art, brass figures, carved timber furniture and a hanging swing add character, bathrooms pair dark and patterned stone with plants, and a small tiled-roof cabin in the garden echoes the house.",
+  }),
   // Commercial
   p("kurage", "Kurage: Advertising and Media House", "commercial", "Bengaluru", 3),
   p("the-atelier", "THE ATELIER: Architecture Design Studio", "commercial", "Hyderabad", 4),
@@ -62,6 +73,13 @@ export const projects: Project[] = [
   p("biophilic-workspace", "Biophilic Workspace", "commercial", "Hyderabad", 7),
   // Title taken from the old site's page address only; category (institution) is a guess. CLIENT TO CONFIRM.
   p("rose-school", "Rose School: Rotary Own School Education Program", "commercial", "Hyderabad", 0),
+  p("sthree-shakthi-hastakala", "Sthree Shakthi Hastakala", "commercial", "Hyderabad", 6, {
+    placeholder: false,
+    brief:
+      "A handicraft and textile space (Hastakala) in Hyderabad, designed around carved teak columns, old timber doors and a timber-clad ceiling. Red display shelves and counters with white kolam-style inlay patterns hold pots, bags and sarees against white walls, and a clay-tiled front opens onto a courtyard floor painted with kolam designs.",
+  }),
+  // No photographs or details received yet (the Drive link did not open).
+  p("sai-green-mobility-office", "Office of Sai Green Mobility", "commercial", "Hyderabad", 7),
   // Ongoing (the old site's "Upcoming")
   p("guest-house-at-tirumala", "Guest House at Tirumala", "ongoing", "Andhra Pradesh", 0),
   p("farmhouse-at-shankarpalli", "Farmhouse at Shankarpalli", "ongoing", "Hyderabad", 1),

@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import raw from "@/content/testimonials.json";
 import { projects, selectedSlugs } from "@/lib/content/projects";
 import { oldProjectContent } from "@/lib/content/old-projects";
+import { newProjectMedia } from "@/lib/content/new-project-media";
+import { existsSync } from "node:fs";
 import { awards, publications, testimonials, visibleTestimonials } from "@/lib/content/static";
 import config from "@/next.config";
 
@@ -89,6 +91,24 @@ describe("recovered old-site project text", () => {
   it("carries no injected links or spam", () => {
     const blob = JSON.stringify(oldProjectContent).toLowerCase();
     for (const bad of ["http", "vavada", "casino", "fundlence"]) expect(blob).not.toContain(bad);
+  });
+});
+
+describe("new projects with photographs", () => {
+  it("only reference image files that exist, each with descriptive alt text", () => {
+    for (const [slug, m] of Object.entries(newProjectMedia)) {
+      expect(projects.some((p) => p.slug === slug)).toBe(true);
+      for (const item of [m.hero, ...m.gallery.map((g) => g.media)]) {
+        expect(existsSync(new URL("../public" + item.poster!.src, import.meta.url))).toBe(true);
+        expect(item.alt.length).toBeGreaterThan(15);
+      }
+    }
+  });
+  it("adds the three new projects (Sai Green Mobility has no photographs yet)", () => {
+    for (const s of ["home-in-a-mango-orchard", "sthree-shakthi-hastakala", "sai-green-mobility-office"]) {
+      expect(projects.some((p) => p.slug === s)).toBe(true);
+    }
+    expect(projects.find((p) => p.slug === "sai-green-mobility-office")!.hero.poster).toBeUndefined();
   });
 });
 

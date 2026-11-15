@@ -52,7 +52,10 @@ export type Testimonial = {
 export type Award = { year: number; person: string; body: string; detail: string };
 
 export type Publication = {
+  /** The article headline (online) or the publication name (print). */
   title: string;
+  /** Which Aarna project the feature is about. */
+  project?: string;
   outlet: string;
   date: string;
   issue?: string;

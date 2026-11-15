@@ -22,6 +22,30 @@ export function ProjectGallery({ items }: { items: GalleryItem[] }) {
     else rows.push({ layout: it.layout, idx: [k] });
   }
 
+  // Real photographs keep their own proportions (most are portrait): a masonry of columns, not cropped rows.
+  const real = items.length > 0 && items.every((g) => g.media.poster);
+  if (real) {
+    return (
+      <>
+        <ul className="columns-1 gap-1.5 sm:columns-2 lg:columns-3 [&>li]:mb-1.5" data-reveal>
+          {items.map((g, k) => (
+            <li key={k} className="break-inside-avoid">
+              <button type="button" onClick={() => setOpen(k)} className="hover-tile w-full text-left">
+                <div className="zoom relative w-full" style={{ aspectRatio: `${g.media.poster!.width} / ${g.media.poster!.height}` }}>
+                  <Media media={g.media} className="absolute inset-0" sizes="(min-width:1024px) 380px, (min-width:640px) 50vw, 100vw" />
+                </div>
+                <span className="ov on-dark">
+                  <span className="font-heading text-[13px] font-semibold uppercase tracking-[0.1em]">View</span>
+                </span>
+              </button>
+            </li>
+          ))}
+        </ul>
+        {open !== null && <Lightbox items={lb} start={open} onClose={close} />}
+      </>
+    );
+  }
+
   const tile = (k: number, cls: string, ratio: string) => (
     <button key={k} type="button" onClick={() => setOpen(k)} className={`hover-tile w-full text-left ${cls}`}>
       <div className={`zoom relative w-full ${ratio}`}>

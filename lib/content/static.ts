@@ -104,10 +104,41 @@ export const publications: Publication[] = [
     issue: "Volume 11, Issue 112",
     type: "print",
   },
-  { title: "ATELIER", outlet: "The Architects Diary", date: "", type: "online" },
-  { title: "ATELIER", outlet: "Architect and Interiors India", date: "", type: "online" },
-  { title: "ELEMMENTZ", outlet: "The Architects Diary", date: "", type: "online" },
-  { title: "AIKYAM", outlet: "Outlet to be confirmed", date: "", type: "online" },
+  // Online features. Links supplied by the client. Headlines for The Architects Diary were read from the articles;
+  // the two Architect and Interiors India headlines are taken from their link addresses (that site blocks automated reads).
+  {
+    title: "The Simplicity of this Modern Workspace Magnifies Strength and Creativity",
+    project: "The Atelier",
+    outlet: "The Architects Diary",
+    date: "",
+    type: "online",
+    url: "https://thearchitectsdiary.com/the-simplicity-of-this-modern-workspace-magnifies-strength-and-creativity-aarna-architects/",
+  },
+  {
+    title: "Touch the Epitome of Minimalism at this Hyderabad Office",
+    project: "The Atelier",
+    outlet: "Architect and Interiors India",
+    date: "",
+    type: "online",
+    url: "https://www.architectandinteriorsindia.com/uncategorized/touch-the-epitome-of-minimalism-at-this-hyderabad-office",
+  },
+  {
+    title: "Immersive Experience Center with Dynamic Design Language and Evolving Aesthetics",
+    project: "Elemmentz",
+    outlet: "The Architects Diary",
+    date: "",
+    type: "online",
+    url: "https://thearchitectsdiary.com/immersive-experience-center-with-dynamic-design-language-and-evolving-aesthetics-aarna-architects/",
+  },
+  {
+    // CLIENT TO CONFIRM: assumed to be Aikyam (a home; the old site listed Aikyam with no outlet).
+    title: "Waltz to the Graceful Tune of this Hyderabad Haven",
+    project: "Aikyam",
+    outlet: "Architect and Interiors India",
+    date: "",
+    type: "online",
+    url: "https://www.architectandinteriorsindia.com/projects/waltz-to-the-graceful-tune-of-this-hyderabad-haven",
+  },
 ];
 
 // ---- Team (bios verbatim from the old site) ----

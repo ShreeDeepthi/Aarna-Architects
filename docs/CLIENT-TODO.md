@@ -32,7 +32,8 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] Villa at Jabel Ali appears as both "Ongoing" (old Glimpses) and "Upcoming": confirm its category.
 - [ ] Phone `+91 9949471810` and email `aarnarchitects002@gmail.com` (from spec 8.8): confirm still current.
 - [ ] Social profile URLs (footer and contact show "coming soon").
-- [ ] Online publication links: "ATELIER" (The Architects Diary), "ATELIER" (Architect and Interiors India), "ELEMMENTZ" (The Architects Diary), and "AIKYAM" (outlet unknown). They render as text until URLs arrive (spec 8.6 wants working links).
+- [x] ~~Online publication links~~ (received 2026-11-15; see the new section 10).
+- [ ] (old note) Online publication links: "ATELIER" (The Architects Diary), "ATELIER" (Architect and Interiors India), "ELEMMENTZ" (The Architects Diary), and "AIKYAM" (outlet unknown). They render as text until URLs arrive (spec 8.6 wants working links).
 
 ## 4. Testimonials (B)
 - [x] All **10** testimonials are now in (the last four, Tile Box, Apartment at Cosmos, Guest House at Tirumala and My Home Vihanga, were recovered from the old site). Verbatim, typos included.
@@ -82,3 +83,14 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] Add `docs/build-spec.pdf` to the repo (it was supplied in chat only).
 - [ ] Final cross-browser pass on real Safari/iOS and Android devices (only Chromium was available during the build), and a screen-reader pass.
 - [ ] Re-run Lighthouse with real photography (see the LCP note in the phase report).
+
+## 10. Received 2026-11-15 (press links, three new projects, Drive folders)
+- **Point of contact for project images and details: Anuradha.**
+- [x] Press links added to the Media page: The Atelier (The Architects Diary and Architect and Interiors India), Elemmentz (The Architects Diary), and a fourth Architect and Interiors India article.
+- [ ] **Confirm:** the "Waltz to the graceful tune of this Hyderabad haven" article (Architect and Interiors India) is assumed to be **Aikyam**. That site blocks automated reads, so I could not check it. Also, the paste mentioned an **"Aikyam - TAD link"** (The Architects Diary) but the link itself did not come through; please resend it. Same for the **"Elemmentz - link"** label with no URL (I used the Architects Diary Elemmentz article, which is the one that came through).
+- [ ] **Headlines** of the two Architect and Interiors India articles are taken from their link addresses; please check the wording.
+- [x] Three new projects added: **Sthree Shakthi Hastakala** (Hyderabad), **Office of Sai Green Mobility** (Hyderabad), **Home in a Mango Orchard** (Shankarpalli, Hyderabad). Their **category, status, year and area are not known**: please confirm (assumed: Sthree Shakthi Hastakala and Sai Green Mobility are commercial, the Mango Orchard home is residential).
+- [ ] **Possible duplicate:** "Home in a Mango Orchard, Shankarpalli" may be the same project as the old list's **"Farmhouse at Shankarpalli"** (currently shown under Ongoing). Keep both, or merge?
+- [x] Photos downloaded from the Drive folders for **Home in a Mango Orchard** (42 photos) and **Sthree Shakthi Hastakala** (10 photos). Web-sized copies (2200px, EXIF/GPS stripped) are in the site; originals are kept out of the project.
+- [ ] **The Sai Green Mobility Drive link does not open (404 Not found).** Please re-share it (set to "anyone with the link") or send a new link.
+- [ ] **Security:** the paste includes "aarna-architects.com/wp-content/form-submissions-logs.html", the **public log of everyone who used the old contact form**. I deliberately did not open it (it is personal data). It should be deleted from the old site immediately, and the old site's admin passwords changed.
