@@ -94,3 +94,8 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [x] Photos downloaded from the Drive folders for **Home in a Mango Orchard** (42 photos) and **Sthree Shakthi Hastakala** (10 photos). Web-sized copies (2200px, EXIF/GPS stripped) are in the site; originals are kept out of the project.
 - [x] **Sai Green Mobility photos** received in the project's assets folder (11 photos) and added. The Drive link itself still returns 404, but it is no longer needed.
 - [ ] **Security:** the paste includes "aarna-architects.com/wp-content/form-submissions-logs.html", the **public log of everyone who used the old contact form**. I deliberately did not open it (it is personal data). It should be deleted from the old site immediately, and the old site's admin passwords changed.
+
+## 11. Admin area (added 2026-11-15)
+- [ ] **Choose the admin username and password** and put them in `.env.local` (and in the Vercel settings): `ADMIN_USERNAME`, `ADMIN_PASSWORD`. Use a long password. Until both are set, `/admin` shows setup instructions.
+- [ ] **A database is needed on the live site** for the admin to save anything (`DATABASE_URL`, Neon). Without it, saving is switched off. Not created yet (needs approval).
+- [ ] Optionally set `ADMIN_SESSION_SECRET` to a random string.

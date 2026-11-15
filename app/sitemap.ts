@@ -3,6 +3,7 @@ import { getProjects } from "@/lib/content";
 import { categoryMeta } from "@/lib/content/projects";
 
 const base = "https://aarna-architects.com";
+export const revalidate = 3600; // picks up projects added in the admin
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const projects = await getProjects();

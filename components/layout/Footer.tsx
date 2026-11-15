@@ -35,6 +35,18 @@ export default function Footer() {
           </ul>
         )}
         <p className="mt-6 text-[14px] text-[#767676]">Copyright © {new Date().getFullYear()} Aarna Architects. All Rights Reserved.</p>
+        {/* Small admin sign-in tick. A plain link: the admin sits outside the site's page transitions. */}
+        <a
+          href="/admin"
+          aria-label="Admin sign-in"
+          title="Admin"
+          className="mx-auto mt-2 inline-flex h-11 w-11 items-center justify-center text-[#767676] opacity-60 transition-opacity hover:opacity-100 focus-visible:opacity-100"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <path d="m8 12 3 3 5-6" />
+          </svg>
+        </a>
       </div>
     </footer>
   );

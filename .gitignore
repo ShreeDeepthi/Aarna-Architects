@@ -9,3 +9,6 @@ coverage
 
 # Large original photographs supplied by the client (web-sized copies live in public/projects)
 assets/
+
+# Admin-edited content and uploaded photos when running without a database
+.data/

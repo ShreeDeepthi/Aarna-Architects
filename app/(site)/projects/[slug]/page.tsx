@@ -14,7 +14,7 @@ import { categoryLabel, categoryMeta } from "@/lib/content/projects";
 import type { Category } from "@/lib/content/types";
 import { site } from "@/lib/site";
 
-export const dynamicParams = false;
+export const dynamicParams = true; // projects added in the admin get their page on first visit
 
 /** The client's long texts keep their paragraph breaks (blank line between paragraphs). */
 const paragraphs = (text: string) => text.split(/\n\s*\n/).filter(Boolean);
