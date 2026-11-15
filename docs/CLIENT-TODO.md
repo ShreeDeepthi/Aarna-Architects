@@ -26,7 +26,7 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] **The old site may be compromised.** **Confirmed:** an Internet Archive copy shows an injected casino-spam page ("/opinie-o-vavada-kasynie-...") on the old site, and the live site now sits behind a bot-check page. Also, Its intro paragraph contained an injected spam link ("https://fundlenceglobal.org Fundlence Global"). It has been stripped and is not migrated. The client should rotate hosting, CMS and admin passwords and check for other injected content. The old site's public form-submissions log is also a data exposure; this build keeps leads private.
 
 ## 3. Facts to confirm (A)
-- [ ] **Address** (shown with "[Address to be confirmed]" until `NEXT_PUBLIC_SHOW_CONFIRM=false`): #8-2-120/96/bZ, First Floor, Luxor Park, Road No. 2, Banjara Hills, Hyderabad 500034. The map link uses this address.
+- [x] **Address** confirmed by the client: #8-2-120/96/bZ, First Floor, Luxor Park, Road No. 2, Banjara Hills, Hyderabad 500034. The "to be confirmed" notes are off.
 - [x] **Neptune Glitz, December 2023:** confirmed by the client as Issue 112 (Volume 11).
 - [ ] **"Jabel Ali, Dubai"** is probably "Jebel Ali". Client's spelling kept until approved.
 - [ ] Villa at Jabel Ali appears as both "Ongoing" (old Glimpses) and "Upcoming": confirm its category.
@@ -78,7 +78,6 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] Who receives lead emails, and who gets the password-protected leads view?
 
 ## 9. At launch (A)
-- [ ] Set `NEXT_PUBLIC_SHOW_CONFIRM=false` once the address and issue number are confirmed.
 - [ ] Apply `drizzle/0000_leads.sql` to the Neon database.
 - [ ] Add `docs/build-spec.pdf` to the repo (it was supplied in chat only).
 - [ ] Final cross-browser pass on real Safari/iOS and Android devices (only Chromium was available during the build), and a screen-reader pass.

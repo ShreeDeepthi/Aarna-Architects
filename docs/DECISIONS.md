@@ -48,7 +48,7 @@ Design choices not covered by the spec were decided here and are listed so they 
 - **D-029 Details gallery** uses placeholder subjects from spec sections 1 and 6.3 with no project attribution.
 - **D-030 Contact image slot:** a styled map card linking to Google Maps directions (no embed, no third-party script).
 - **D-031 Project types in the form:** Residential, Commercial, Interior design only, Other.
-- **D-032 `NEXT_PUBLIC_SHOW_CONFIRM`** (default on) shows visible "to be confirmed" note for the address (the Neptune Glitz issue number was confirmed as 112 on 2026-11-15). Set it to `false` at launch.
+- **D-032 `NEXT_PUBLIC_SHOW_CONFIRM`** (default on) shows visible "to be confirmed" notes for facts awaiting the client. There are none now: the address and the Neptune Glitz issue (112) were both confirmed on 2026-11-15.
 
 ### Forms, leads, security
 - **D-033 Lead intake order:** body-size cap, rate limit, honeypot (answers 200 exactly like success), zod, Turnstile, then store and email. Turnstile fails closed in production if the secret is missing. If neither the database nor the email is configured it returns 503 and stores nothing. Lead contents are never logged; the error path logs fixed strings only.

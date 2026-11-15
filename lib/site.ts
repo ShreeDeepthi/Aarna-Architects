@@ -2,16 +2,16 @@
 export const site = {
   name: "Aarna Architects",
   tagline: "Divine through Design",
-  // Spec 8.8. The address is flagged "confirm" in docs/CLIENT-TODO.md.
+  // Spec 8.8. Address confirmed by the client (2026-11-15).
   address: ["#8-2-120/96/bZ, First Floor, Luxor Park,", "Road No. 2, Banjara Hills,", "Hyderabad 500034"],
-  addressNeedsConfirm: true,
+  addressNeedsConfirm: false,
   phone: "+91 9949471810",
   phoneHref: "tel:+919949471810",
   email: "aarnarchitects002@gmail.com",
   socials: [] as { label: string; href: string }[], // CLIENT: social URLs not yet provided
   /**
-   * Shows the visible "to be confirmed" note (the address). On until launch;
-   * set NEXT_PUBLIC_SHOW_CONFIRM=false in production once the client has confirmed the facts.
+   * Shows visible "to be confirmed" notes for any fact still awaiting the client (none right now: address and issue number are confirmed).
+   * Turn off with NEXT_PUBLIC_SHOW_CONFIRM=false if new notes are ever added and need hiding in production.
    */
   showConfirm: process.env.NEXT_PUBLIC_SHOW_CONFIRM !== "false",
 };
