@@ -6,6 +6,7 @@ const css = readFileSync(new URL("../app/globals.css", import.meta.url), "utf8")
 const theme = css.match(/@theme\s*\{([\s\S]*?)\n\}/)?.[1] ?? "";
 
 const token = (name: string): string => {
+  if (name === "white") return "#ffffff";
   const m = theme.match(new RegExp(`--color-${name}:\\s*(#[0-9a-fA-F]{6})`));
   if (!m?.[1]) throw new Error(`token ${name} not found in @theme`);
   return m[1];
@@ -24,54 +25,46 @@ const ratio = (a: string, b: string) => {
 };
 
 describe("token contrast (WCAG 2.2 AA)", () => {
-  it("defines every spec colour", () => {
-    for (const t of ["forest-950", "forest-900", "forest-800", "forest-700", "moss-500", "sage-300", "mist-100", "bone-50", "clay-500", "brass-400"]) {
+  it("defines every token the design uses", () => {
+    for (const t of ["ink", "charcoal", "slate", "body", "snow", "ghost", "line", "gold-200", "gold-400", "gold-600", "gold-700"]) {
       expect(token(t)).toMatch(/^#/);
     }
   });
 
-  describe("body text >= 4.5:1", () => {
+  describe("body and heading text >= 4.5:1", () => {
     it.each([
-      ["bone-50", "forest-950"],
-      ["bone-50", "forest-900"],
-      ["bone-50", "forest-800"],
-      ["forest-900", "bone-50"],
-      ["forest-900", "mist-100"],
-      ["sage-300", "forest-950"], // secondary text on dark
+      ["body", "white"],
+      ["body", "snow"],
+      ["ink", "white"],
+      ["ink", "snow"],
+      ["white", "slate"], // nav and header text
+      ["white", "charcoal"], // footer / side panel
+      ["white", "ink"],
     ])("%s on %s", (fg, bg) => {
       expect(ratio(fg, bg)).toBeGreaterThanOrEqual(4.5);
     });
   });
 
-  describe("brass is for dark sections only", () => {
-    it("brass-400 text/numerals on forest-950 and forest-900 >= 4.5:1", () => {
-      expect(ratio("brass-400", "forest-950")).toBeGreaterThanOrEqual(4.5);
-      expect(ratio("brass-400", "forest-900")).toBeGreaterThanOrEqual(4.5);
+  describe("tan", () => {
+    it("tan text at body size on white (gold-700) is >= 4.5:1", () => {
+      expect(ratio("gold-700", "white")).toBeGreaterThanOrEqual(4.5);
     });
-    it("brass-400 on bone-50 stays below 3:1, so it must never be used for text or focus on light", () => {
-      expect(ratio("brass-400", "bone-50")).toBeLessThan(3);
+    it("the accent word in headings (gold-600, large text) is >= 3:1 on white", () => {
+      expect(ratio("gold-600", "white")).toBeGreaterThanOrEqual(3);
     });
-    it("focus ring on light is forest-900 (>= 3:1 on bone-50 and mist-100)", () => {
-      expect(ratio("forest-900", "bone-50")).toBeGreaterThanOrEqual(3);
-      expect(ratio("forest-900", "mist-100")).toBeGreaterThanOrEqual(3);
+    it("tan text on the dark header and panels (gold-200) is >= 4.5:1", () => {
+      expect(ratio("gold-200", "slate")).toBeGreaterThanOrEqual(4.5);
+      expect(ratio("gold-200", "charcoal")).toBeGreaterThanOrEqual(4.5);
     });
-    it("focus ring on dark is brass-400 (>= 3:1 on forest-950 and forest-900)", () => {
-      expect(ratio("brass-400", "forest-950")).toBeGreaterThanOrEqual(3);
-      expect(ratio("brass-400", "forest-900")).toBeGreaterThanOrEqual(3);
+    it("the reference's exact tan (gold-400) is for lines, borders, icons and large type only: it fails as text on white", () => {
+      expect(ratio("gold-400", "white")).toBeLessThan(3);
+    });
+    it("gold-400 clears 3:1 against charcoal for icons and underlines on dark", () => {
+      expect(ratio("gold-400", "charcoal")).toBeGreaterThanOrEqual(3);
     });
   });
 
-  describe("clay is large-text / decorative only", () => {
-    it("clay-500 is below 4.5:1 on bone-50 and forest-950, so body text must not use it", () => {
-      expect(ratio("clay-500", "bone-50")).toBeLessThan(4.5);
-      expect(ratio("clay-500", "forest-950")).toBeLessThan(4.5);
-    });
-    it("clay-500 clears 3:1 (large text, >= 24px) on bone-50 and forest-950", () => {
-      expect(ratio("clay-500", "bone-50")).toBeGreaterThanOrEqual(3);
-      expect(ratio("clay-500", "forest-950")).toBeGreaterThanOrEqual(3);
-    });
-    it("clay underline (non-text, 1px) vs. bone-50 is >= 3:1", () => {
-      expect(ratio("clay-500", "bone-50")).toBeGreaterThanOrEqual(3);
-    });
+  it("the watermark letters are decorative only (they are aria-hidden and intentionally pale)", () => {
+    expect(ratio("ghost", "white")).toBeLessThan(1.3);
   });
 });

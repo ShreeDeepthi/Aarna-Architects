@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import ContactForm from "@/components/contact/ContactForm";
-import PageHero from "@/components/ui/PageHero";
-import Sprig from "@/components/ui/Sprig";
+import Media from "@/components/ui/Media";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -12,87 +12,82 @@ export const metadata: Metadata = {
 
 const mapsHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Luxor Park, Road No. 2, Banjara Hills, Hyderabad 500034")}`;
 
+const stroke = { fill: "none", stroke: "currentColor", strokeWidth: 1.5, strokeLinecap: "round", strokeLinejoin: "round" } as const;
+
 export default function Contact() {
   return (
-    <>
-      <PageHero eyebrow="Contact" title={<>Let us design your <em className="italic">next space</em></>} />
-      <section className="surface-light relative overflow-hidden">
-        <Sprig kind="olive" seed={8} className="absolute -left-4 bottom-8 hidden h-[360px] w-[180px] opacity-70 xl:block" />
-        <div className="container-x section grid gap-16 lg:grid-cols-12">
-          <div className="space-y-10 lg:col-span-5">
-            <div data-reveal="fade">
-              <p className="label opacity-70">Visit</p>
-              <address className="mt-3 not-italic">
-                {site.address.map((l) => (
-                  <span key={l} className="block">
-                    {l}
-                  </span>
-                ))}
-              </address>
-              {site.addressNeedsConfirm && site.showConfirm && <p className="label mt-2 opacity-70">[Address to be confirmed]</p>}
+    <section className="relative overflow-hidden">
+      <span aria-hidden="true" className="ghost" data-ghost style={{ top: 130, left: 20, translate: "none", textAlign: "left", width: "auto", "--n": 7 } as CSSProperties}>
+        {[..."CONTACT"].map((ch, i) => (
+          <span key={i} className="gl" style={{ "--i": i } as CSSProperties}>
+            {ch}
+          </span>
+        ))}
+      </span>
+
+      <div className="wrap relative grid items-center gap-16 pb-[100px] pt-[130px] md:grid-cols-2 md:pt-[200px]">
+        {/* Image with the overlapping dark info card (reference layout) */}
+        <div className="relative pb-6 md:pb-24" data-reveal>
+          <div className="relative aspect-[432/486] w-[78%]">
+            <Media media={{ kind: "image", alt: "A window flooding a dark room with light, placeholder artwork", tone: 4 }} className="absolute inset-0 [&_img]:grayscale" sizes="432px" />
+          </div>
+          <div className="on-dark relative -mt-24 ml-auto w-[88%] max-w-[364px] bg-charcoal p-8 text-white md:absolute md:bottom-0 md:right-0 md:mt-0 md:w-[84%]">
+            <div className="flex gap-4">
+              <svg width="26" height="26" viewBox="0 0 24 24" className="mt-1 shrink-0 text-gold-400" aria-hidden="true" {...stroke}>
+                <path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              <div>
+                <p className="font-heading text-[20px] font-medium text-white">Aarna Architects</p>
+                <address className="not-italic text-[15px] leading-7 text-gray-300">
+                  {site.address.map((l) => (
+                    <span key={l} className="block">
+                      {l}
+                    </span>
+                  ))}
+                  {site.addressNeedsConfirm && site.showConfirm && <span className="block text-[13px]">[Address to be confirmed]</span>}
+                </address>
+                <a href={mapsHref} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block text-[15px] text-gold-200 underline decoration-gold-400 underline-offset-4 hover:text-white">
+                  Get directions<span className="sr-only-x"> (opens in a new tab)</span>
+                </a>
+              </div>
             </div>
-            <div data-reveal="fade">
-              <p className="label opacity-70">Call or write</p>
-              <p className="mt-3">
-                <a className="body-link" href={site.phoneHref}>
+            <div className="mt-6 flex gap-4">
+              <svg width="26" height="26" viewBox="0 0 24 24" className="mt-1 shrink-0 text-gold-400" aria-hidden="true" {...stroke}>
+                <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" />
+              </svg>
+              <div>
+                <p className="font-heading text-[20px] font-medium text-white">Phone</p>
+                <a className="text-[15px] text-gold-200 hover:text-white" href={site.phoneHref}>
                   {site.phone}
                 </a>
-              </p>
-              <p>
-                <a className="body-link break-all" href={`mailto:${site.email}`}>
+              </div>
+            </div>
+            <div className="mt-6 flex gap-4">
+              <svg width="26" height="26" viewBox="0 0 24 24" className="mt-1 shrink-0 text-gold-400" aria-hidden="true" {...stroke}>
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+              </svg>
+              <div>
+                <p className="font-heading text-[20px] font-medium text-white">Email</p>
+                <a className="break-all text-[15px] text-gold-200 hover:text-white" href={`mailto:${site.email}`}>
                   {site.email}
                 </a>
-              </p>
-              {/* CLIENT TO APPROVE: wording of the career-queries note */}
-              <p className="mt-4 max-w-[40ch] opacity-80">For career enquiries, please write to the email address above.</p>
+              </div>
             </div>
-            <div data-reveal="fade">
-              <p className="label opacity-70">Follow</p>
-              <ul className="mt-3 flex gap-6">
-                {site.socials.length === 0 && <li className="opacity-80">Social profiles coming soon</li>}
-                {site.socials.map((s) => (
-                  <li key={s.href}>
-                    <a className="link-draw" href={s.href} target="_blank" rel="noopener noreferrer">
-                      {s.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            {/* Replacement for the removed image: a styled map card (client may prefer a 10s dappled-light loop). */}
-            <a
-              href={mapsHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="surface-dark group relative block overflow-hidden p-8"
-              data-reveal="fade"
-              data-cursor="view"
-            >
-              <div className="dappled" aria-hidden="true" />
-              <div
-                aria-hidden="true"
-                className="absolute inset-0 opacity-30"
-                style={{
-                  backgroundImage:
-                    "linear-gradient(var(--hairline) 1px, transparent 1px), linear-gradient(90deg, var(--hairline) 1px, transparent 1px)",
-                  backgroundSize: "44px 44px",
-                }}
-              />
-              <p className="label relative text-brass-400">Banjara Hills, Hyderabad</p>
-              <p className="font-display relative mt-6 text-3xl font-light">Get directions</p>
-              <p className="label relative mt-4 flex items-center gap-3 transition-transform duration-[700ms] group-hover:translate-x-2">
-                Open in Maps <span aria-hidden="true">→</span>
-                <span className="sr-only-x"> (opens in a new tab)</span>
-              </p>
-            </a>
-          </div>
-
-          <div className="lg:col-span-6 lg:col-start-7">
-            <h2 className="sr-only-x">Enquiry form</h2>
-            <ContactForm />
+            {/* CLIENT TO APPROVE: wording of the career-queries note */}
+            <p className="mt-6 text-[15px] leading-7 text-gray-300">For career enquiries, please write to the email address above.</p>
           </div>
         </div>
-      </section>
-    </>
+
+        <div className="relative" data-reveal style={{ "--d": "0.1s" } as CSSProperties}>
+          <h1 className="title">
+            Start a <span className="accent">conversation</span>
+          </h1>
+          <p className="mb-8 mt-3">Tell us about your project and we will be in touch.</p>
+          <ContactForm />
+        </div>
+      </div>
+    </section>
   );
 }

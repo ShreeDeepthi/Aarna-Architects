@@ -1,43 +1,52 @@
-# Aarna Architects — website rebuild (Forest Edition)
+# Aarna Architects — website rebuild
 
-Cinematic, video-led, slow-motion portfolio site for Aarna Architects, Hyderabad. Tagline: "Divine through Design".
+Portfolio site for Aarna Architects, Hyderabad. Tagline: "Divine through Design".
+
+**Design direction (changed 2026-11-15):** the client chose dipengada.com as the model for the theme, layout and transitions. The earlier "Forest Edition" (dark green, brass, canopy veil, custom cursor, particles) was removed. See `docs/DECISIONS.md` D-043 onward.
 
 ## Sources of truth (read before any work)
-- `docs/build-spec.pdf`: the full build spec (§ numbers refer to it). **Not yet in the repo**; the client supplied it in chat. Drop the PDF into `docs/`.
-- `docs/old-site-copy.md`: copy scraped from the old site (client wording).
+- `docs/build-spec.pdf`: the original build spec (§ numbers refer to it). **Not yet in the repo.** Its visual design (§4, §5, §7 styling) is superseded by the reference-site direction above; its content, SEO, forms, security, performance and accessibility sections still apply.
+- `docs/old-site-copy.md`: copy scraped from the old Aarna site (client wording).
 - `content/testimonials.json`: testimonials, verbatim.
-- `docs/content-spec.*`: project briefs, full award list, remaining testimonials. **NOT YET PROVIDED.** Ask before Phase 5; use placeholders until then.
-- `docs/DECISIONS.md`: technical decisions log. `docs/CLIENT-TODO.md`: open content flags and client asks.
+- `docs/content-spec.*`: project briefs, full award list, remaining testimonials. **NOT YET PROVIDED.** Ask before using real project content; placeholders until then.
+- `docs/DECISIONS.md`: technical and design decisions. `docs/CLIENT-TODO.md`: open content flags and client asks.
 - Where this file and the spec disagree, **this file wins**.
 
 ## Stack (exact versions, lockfile committed, no `^`/`~`; skip any release under 14 days old)
-Next.js 15 (App Router), React 19, TypeScript strict, Tailwind v4 (CSS-first tokens in `@theme` in `app/globals.css`; spec names aliased, e.g. `--forest-950`), gsap + ScrollTrigger + SplitText + `@gsap/react`, `lenis`, `next-sanity` (embedded Studio at `/studio` in its own route group), `@mux/mux-player-react` (dynamic, project pages only), fonts Cormorant Garamond + Jost, forms = route handler + zod + Cloudflare Turnstile + Resend + `@upstash/ratelimit` (5/IP/hour) + Neon Postgres via Drizzle. **Ask before creating any paid or external account.** Analytics: Plausible. Deploy: Vercel.
+Next.js 15 (App Router), React 19, TypeScript strict, Tailwind v4 (CSS-first tokens in `@theme` in `app/globals.css`), `next-sanity` (embedded Studio at `/studio` in its own route group), `@mux/mux-player-react` (dynamic, project pages only), fonts **Raleway + Open Sans + Mulish (watermark letters only)**, forms = route handler + zod + Cloudflare Turnstile + Resend + `@upstash/ratelimit` (5/IP/hour) + Neon Postgres via Drizzle. **Ask before creating any paid or external account.** Analytics: Plausible. Deploy: Vercel.
+- `gsap`, `@gsap/react` and `lenis` are still installed but **unused** (the reference site uses native scrolling and simple fades). Remove with `pnpm remove gsap @gsap/react lenis` when pnpm can run.
 
-## Technical decisions (already made)
-1. **Canopy veil (§5.5):** TransitionProvider + TransitionLink. click → veil rises 900ms → mark + hairline 400ms → `router.push` → wait for pathname change AND the page's ready signal → scroll 0 → veil lifts 1000ms → hero reveal. View Transitions API ONLY for project card → hero shared element, never together with the veil. Back/forward: 600ms fade, never block `popstate`. Reduced motion: 300ms fade. Prefetch on hover and viewport entry.
-2. **Lenis + ScrollTrigger:** one Lenis instance in a client provider; `lenis.on('scroll', ScrollTrigger.update)`; driven by `gsap.ticker`; `lagSmoothing(0)`; scope triggers with `useGSAP`/`gsap.context`, kill on route change; disabled under reduced motion and on touch.
-3. **Line reveals:** SplitText `mask: 'lines'` + `autoSplit`; split only after `document.fonts.ready`.
-4. **Hero LCP:** poster as `next/image` priority; mount `<video>` after load/idle; load only active and next clip; pause off-screen / tab hidden; keyboard-accessible pause control.
-5. **Bundle (§12, 180 KB gz):** dynamically import GSAP plugins, Lenis, particles, lightbox, Mux. Run `@next/bundle-analyzer` (`pnpm analyze`) at the end of every phase.
-6. **CMS media field:** `{ kind: 'video'|'image', muxPlaybackId?, mp4?, webm?, portraitMp4?, poster, alt, summary }`. Images render as Ken Burns stills (§6.4) until footage exists.
-7. **Contrast:** brass-400 on bone-50 ≈ 2.2:1, so brass for text/numerals on dark sections only; on light, brass hairlines are decorative and focus rings are forest-900; on dark, 2px brass outline with offset. clay-500 fails body size (≈3.7:1 bone, ≈4.3:1 forest-950): body links use text colour + clay underline; clay text only at ≥24px (or ≥18.67px bold). `tests/contrast.test.ts` guards this.
+## Design system (from the reference site)
+- White pages; charcoal-grey header bar (#595959, 106px) with logo box, centred menu, icon box; white sticky bar (100px, soft shadow) slides in on scroll; charcoal side panel.
+- Raleway for headings (500, #232323), Open Sans 16/30 for text (#616161). One muted tan accent: headings carry one tan word.
+- Huge pale watermark word behind each section title (Mulish 900, #F1F1F1), letters appearing one by one.
+- Outline buttons (13px bold caps, fill on hover, 0.3s). Cards #F7F7F7 with a light shadow. Black-and-white thumbnails (colour on hover).
+- Home order: numbered hero slider → intro with overlapping squares → three expanding category tiles → Why Us cards → Glimpses mosaic → testimonial slider → footer.
+
+## Motion (from the reference site)
+1. **Page transitions:** white fade. Click → page fades to white (0.4s) → `router.push` → wait for pathname change AND the page's ready signal → scroll 0 → fades in (0.8s). First load fades in from white (0.8s). Back/forward: 600ms fade, never block `popstate`. Reduced motion: 300ms fade, no load fade. (`TransitionProvider`, `PageFade`, `html[data-fade]`.)
+2. **Reveals:** `data-reveal` elements fade up 40px over 0.9s when 12% visible, once (`Motion.tsx`, IntersectionObserver, no library). `data-reveal="list"` staggers children. `data-ghost` letters appear in sequence.
+3. **Hero slider:** 1s cross-fade, slow zoom, 6s dwell, monochrome with dark overlay; pause control; only active + next slide loaded; clips pause off-screen/hidden tab; no aria-live.
+4. **Bundle (§12, 180 KB gz):** dynamically import the lightbox and Mux. Run `pnpm analyze` at the end of every phase.
+5. **CMS media field:** `{ kind: 'video'|'image', muxPlaybackId?, mp4?, webm?, portraitMp4?, poster, alt, summary }`. Images without a `poster` render a generated placeholder (`public/placeholders`).
+6. **Contrast:** the reference's tan #CBBC9D fails as text on white. Use `gold-700` for tan text on white, `gold-600` for the accent word in large headings, `gold-200` for tan text on the dark bars, and keep `gold-400` for lines, borders and icons. `tests/contrast.test.ts` guards this. Focus ring: dark on light, tan on dark (`.on-dark`).
 
 ## Content rules
-- **Never copy text, images, code or assets from dipengada.com** (structural inspiration only).
-- Client wording (ethos, bios, project briefs, testimonials) stays the client's. Rewrite only Why Us and the category intros (typos). Testimonials verbatim, typos included.
+- **Never copy text, images, logo, code or other assets from dipengada.com.** The theme, layout and motion are replicated by our own implementation; all words and pictures are Aarna's.
+- Client wording (ethos, bios, project briefs, testimonials) stays the client's. Rewrite only Why Us and the category intros. Testimonials verbatim, typos included.
 - Proposed copy gets a `// CLIENT TO APPROVE` marker and is listed in the phase report.
 
 ## Known content flags (track in `docs/CLIENT-TODO.md`; never resolve silently)
-Spam link "https://fundlenceglobal.org Fundlence Global" stripped, never migrate, tell the client the old site may be compromised. The Peak testimonial duplicates Tellapur (says "villa"): `hidden: true`. "Elegance" has no matching project: unlinked. 6 of 10 testimonials available. Neptune Glitz Dec 2023: use Issue 112, mark "confirm". "Jabel Ali": keep client spelling until approved. Address: "confirm" (§8.8). Featured testimonial: client chooses, default first by `order`.
+Spam link "https://fundlenceglobal.org Fundlence Global" stripped, never migrate, tell the client the old site may be compromised. The Peak testimonial duplicates Tellapur (says "villa"): `hidden: true`. "Elegance" has no matching project: unlinked. 6 of 10 testimonials available. Neptune Glitz Dec 2023: use Issue 112, mark "confirm". "Jabel Ali": keep client spelling until approved. Address: "confirm". Featured testimonial: client chooses, default first by `order`.
 
 ## Non-negotiables
 - LCP < 2.5s on 4G, CLS < 0.05, INP < 200ms. Lighthouse 90 / 100 / 100 / 100.
-- WCAG 2.2 AA: pause control on every moving video, no autoplay audio, full keyboard support (nav, carousels, lightbox), focus trapped in lightbox and mobile menu, no `aria-live` on auto-advancing carousels, full reduced-motion support (§5.7).
+- WCAG 2.2 AA: pause control on anything that moves on its own, no autoplay audio, full keyboard support (nav, sliders, lightbox), focus trapped in lightbox and side panel, no `aria-live` on auto-advancing sliders, full reduced-motion support.
 - Forms: validate client AND server, honeypot, Turnstile, rate limiting. Leads go to the private DB plus email only; never write leads to any public file or log.
 - Security headers: CSP, HSTS, X-Content-Type-Options, Referrer-Policy. 301 redirects from §11 in `next.config.ts`. No third-party scripts beyond the stack without asking.
 
 ## Process
-- Build in the phases of §15; **stop at the end of each phase** and report: built, placeholder, needed from client, bundle size, Lighthouse (mobile), new `docs/DECISIONS.md` entries.
-- Visual/design choices not in the spec: **ask first**. Technical choices not covered: pick the conventional option, log in `docs/DECISIONS.md`, continue.
+- Report at the end of each phase: built, placeholder, needed from client, bundle size, Lighthouse (mobile), new `docs/DECISIONS.md` entries.
+- Visual/design choices not in this file or the reference site: **ask first**. Technical choices not covered: pick the conventional option, log in `docs/DECISIONS.md`, continue.
 - Small commits. Never force-push, delete branches, or run destructive DB commands without asking.
-- Before calling a phase done: `pnpm lint`, `pnpm typecheck`, `pnpm test`, `pnpm build`.
+- Before calling work done: lint, typecheck, `test`, `build`. (pnpm.exe is blocked by Windows Application Control on the dev machine, so run `node node_modules/<tool>` directly; ESLint needs `NODE_PATH=node_modules/.pnpm/node_modules`.)

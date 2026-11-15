@@ -8,13 +8,12 @@ import type { LightboxItem } from "./Lightbox";
 
 const Lightbox = dynamic(() => import("./Lightbox"), { ssr: false });
 
-/** Project gallery (spec 8.4.5): alternating layouts, parallax + reveals, click opens the lightbox. */
+/** Project gallery: a tight mosaic (full / pair / wide + tall rows), click opens the lightbox. */
 export function ProjectGallery({ items }: { items: GalleryItem[] }) {
   const [open, setOpen] = useState<number | null>(null);
   const close = useCallback(() => setOpen(null), []);
   const lb: LightboxItem[] = items.map((g) => ({ media: g.media, caption: g.caption }));
 
-  // Group: full -> its own row; pair / wide-tall -> two consecutive items per row.
   const rows: { layout: GalleryItem["layout"]; idx: number[] }[] = [];
   for (let k = 0; k < items.length; k++) {
     const it = items[k]!;
@@ -23,32 +22,31 @@ export function ProjectGallery({ items }: { items: GalleryItem[] }) {
     else rows.push({ layout: it.layout, idx: [k] });
   }
 
-  const tile = (k: number, cls: string, ratio: string, parallax: number) => (
-    <button
-      key={k}
-      type="button"
-      onClick={() => setOpen(k)}
-      data-cursor="view"
-      className={`group block w-full ${cls}`}
-    >
-      <Media media={items[k]!.media} className={`w-full ${ratio}`} reveal parallax={parallax} sizes="(min-width:768px) 50vw, 100vw" />
+  const tile = (k: number, cls: string, ratio: string) => (
+    <button key={k} type="button" onClick={() => setOpen(k)} className={`hover-tile w-full text-left ${cls}`}>
+      <div className={`zoom relative w-full ${ratio}`}>
+        <Media media={items[k]!.media} className="absolute inset-0" sizes="(min-width:768px) 50vw, 100vw" />
+      </div>
+      <span className="ov on-dark">
+        <span className="font-heading text-[13px] font-semibold uppercase tracking-[0.1em]">View</span>
+      </span>
     </button>
   );
 
   return (
     <>
-      <div className="space-y-6 md:space-y-10">
+      <div className="space-y-1.5" data-reveal>
         {rows.map((r, ri) => {
-          if (r.layout === "full") return <div key={ri}>{tile(r.idx[0]!, "", "aspect-[16/9]", 0.1)}</div>;
+          if (r.layout === "full") return <div key={ri}>{tile(r.idx[0]!, "", "aspect-[16/9]")}</div>;
           if (r.layout === "pair")
             return (
-              <div key={ri} className="grid gap-6 md:grid-cols-2 md:gap-10">
-                {r.idx.map((k) => tile(k, "", "aspect-[4/5]", 0.08))}
+              <div key={ri} className="grid gap-1.5 md:grid-cols-2">
+                {r.idx.map((k) => tile(k, "", "aspect-[4/3]"))}
               </div>
             );
           return (
-            <div key={ri} className="grid items-end gap-6 md:grid-cols-12 md:gap-10">
-              {r.idx.map((k, pos) => tile(k, pos === 0 ? "md:col-span-8" : "md:col-span-4", pos === 0 ? "aspect-[3/2]" : "aspect-[4/5]", 0.12))}
+            <div key={ri} className="grid items-stretch gap-1.5 md:grid-cols-12">
+              {r.idx.map((k, pos) => tile(k, pos === 0 ? "md:col-span-8" : "md:col-span-4", pos === 0 ? "aspect-[3/2]" : "aspect-[4/5] md:aspect-auto md:h-full md:min-h-[300px]"))}
             </div>
           );
         })}
@@ -65,11 +63,8 @@ export function FilmButton({ media }: { media: GalleryItem["media"] }) {
   if (!media.muxPlaybackId) return null;
   return (
     <>
-      <button type="button" data-cursor="play" onClick={() => setOpen(true)} className="btn text-bone-50">
-        <span>Play film</span>
-        <span className="arrow" aria-hidden="true">
-          →
-        </span>
+      <button type="button" onClick={() => setOpen(true)} className="btn">
+        Play film
       </button>
       {open && <Lightbox items={[{ media, caption: media.summary }]} start={0} onClose={close} />}
     </>

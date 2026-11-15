@@ -117,7 +117,7 @@ export default function ContactForm() {
   });
   const err = (name: string) =>
     errors[name] ? (
-      <p id={`${uid}-${name}-err`} role="alert" className="mt-2 text-[0.9rem] font-normal">
+      <p id={`${uid}-${name}-err`} role="alert" className="mt-2 text-[14px] font-normal text-[#b3261e]">
         {errors[name]}
       </p>
     ) : null;
@@ -125,8 +125,8 @@ export default function ContactForm() {
   if (status === "done") {
     return (
       <div role="status" className="flex min-h-[420px] animate-[fade-in_1200ms_var(--ease-soft)_both] flex-col items-start justify-center">
-        <p className="label">Thank you</p>
-        <p className="font-display mt-4 max-w-[18ch] text-[clamp(2rem,4vw,3.25rem)] font-light leading-[1.1]">
+        <p className="font-heading text-[13px] font-semibold uppercase tracking-[0.1em] text-gold-700">Thank you</p>
+        <p className="mt-4 max-w-[22ch] font-heading text-[clamp(1.75rem,3vw,2.375rem)] font-medium leading-[1.25] text-ink">
           We have your message and will be in touch shortly.
         </p>
       </div>
@@ -137,22 +137,22 @@ export default function ContactForm() {
     <form ref={form} onSubmit={onSubmit} noValidate className="space-y-8" aria-busy={status === "sending"}>
       <div className="grid gap-8 md:grid-cols-2">
         <div className="field">
-          <label htmlFor={`${uid}-name`} className="label block">Name</label>
+          <label htmlFor={`${uid}-name`}>Name</label>
           <input {...f("name")} type="text" autoComplete="name" required maxLength={100} />
           {err("name")}
         </div>
         <div className="field">
-          <label htmlFor={`${uid}-email`} className="label block">Email</label>
+          <label htmlFor={`${uid}-email`}>Email</label>
           <input {...f("email")} type="email" autoComplete="email" required maxLength={200} />
           {err("email")}
         </div>
         <div className="field">
-          <label htmlFor={`${uid}-phone`} className="label block">Phone</label>
+          <label htmlFor={`${uid}-phone`}>Phone</label>
           <input {...f("phone")} type="tel" autoComplete="tel" required maxLength={20} />
           {err("phone")}
         </div>
         <div className="field">
-          <label htmlFor={`${uid}-projectType`} className="label block">Project type</label>
+          <label htmlFor={`${uid}-projectType`}>Project type</label>
           <select {...f("projectType")} required defaultValue="">
             <option value="" disabled>
               Select…
@@ -166,12 +166,12 @@ export default function ContactForm() {
           {err("projectType")}
         </div>
         <div className="field">
-          <label htmlFor={`${uid}-location`} className="label block">Project location</label>
+          <label htmlFor={`${uid}-location`}>Project location</label>
           <input {...f("location")} type="text" autoComplete="off" required maxLength={150} />
           {err("location")}
         </div>
         <div className="field">
-          <label htmlFor={`${uid}-timeline`} className="label block">
+          <label htmlFor={`${uid}-timeline`}>
             Approximate timeline <span className="opacity-70">(optional)</span>
           </label>
           <input {...f("timeline")} type="text" autoComplete="off" maxLength={100} />
@@ -179,7 +179,7 @@ export default function ContactForm() {
         </div>
       </div>
       <div className="field">
-        <label htmlFor={`${uid}-message`} className="label block">Message</label>
+        <label htmlFor={`${uid}-message`}>Message</label>
         <textarea {...f("message")} rows={5} required maxLength={2000} />
         {err("message")}
       </div>
@@ -205,10 +205,7 @@ export default function ContactForm() {
       )}
 
       <button type="submit" className="btn" disabled={status === "sending"}>
-        <span>{status === "sending" ? "Sending…" : "Send enquiry"}</span>
-        <span className="arrow" aria-hidden="true">
-          →
-        </span>
+        {status === "sending" ? "Sending…" : "Send enquiry"}
       </button>
     </form>
   );

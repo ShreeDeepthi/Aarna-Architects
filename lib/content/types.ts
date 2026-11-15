@@ -9,7 +9,7 @@ export type MediaData = {
   mp4?: string;
   webm?: string;
   portraitMp4?: string;
-  /** Which forest-toned placeholder study to draw while there is no photograph (0-7). */
+  /** Which placeholder study (0-7) to draw while there is no photograph. */
   tone?: number;
 };
 

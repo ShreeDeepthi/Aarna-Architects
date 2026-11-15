@@ -4,17 +4,13 @@ import Link from "next/link";
 import type { ComponentProps } from "react";
 import { useTransitions } from "./TransitionProvider";
 
-type Props = Omit<ComponentProps<typeof Link>, "href"> & {
-  href: string;
-  /** Project card -> project hero shared-element transition (the only View Transition use). */
-  viewTransition?: boolean;
-};
+type Props = Omit<ComponentProps<typeof Link>, "href"> & { href: string };
 
 /**
  * next/link keeps prefetch-on-hover and prefetch-on-viewport-entry. Plain clicks are routed through
- * the TransitionProvider; modified clicks, new-tab and external links behave natively.
+ * the TransitionProvider (white fade); modified clicks, new-tab and external links behave natively.
  */
-export default function TransitionLink({ href, viewTransition, onClick, target, children, ...rest }: Props) {
+export default function TransitionLink({ href, onClick, target, children, ...rest }: Props) {
   const { go } = useTransitions();
   const external = /^(https?:)?\/\//.test(href) || href.startsWith("mailto:") || href.startsWith("tel:");
 
@@ -29,7 +25,7 @@ export default function TransitionLink({ href, viewTransition, onClick, target, 
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
         if (target && target !== "_self") return;
         e.preventDefault();
-        go(href, { viewTransition, source: e.currentTarget });
+        go(href);
       }}
     >
       {children}

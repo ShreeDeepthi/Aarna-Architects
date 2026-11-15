@@ -1,30 +1,31 @@
-/** Shared motion helpers. Client-side only; GSAP is always dynamically imported. */
-
-export const EASE = {
-  out: "cubic-bezier(0.22, 1, 0.36, 1)",
-  inout: "cubic-bezier(0.65, 0, 0.35, 1)",
-  soft: "cubic-bezier(0.4, 0, 0.2, 1)",
-} as const;
+/** Shared motion helpers. Client-side only. */
 
 export const prefersReducedMotion = () =>
   typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/** Resolves once no veil/preloader covers the page (immediately if none is up). */
-export function whenClear(): Promise<void> {
-  return new Promise((resolve) => {
-    if (typeof document === "undefined" || document.documentElement.dataset.veil !== "covered") return resolve();
-    const done = () => {
-      window.removeEventListener("aarna:veil-clear", done);
-      resolve();
-    };
-    window.addEventListener("aarna:veil-clear", done);
-    window.setTimeout(done, 9000); // safety net so content can never stay hidden
-  });
+/**
+ * The page-fade cover is up while html[data-fade] is set ("load" on first paint, "out" during a
+ * navigation). Reveals and slide captions wait for it to clear so nothing plays unseen.
+ */
+export function setFade(v: "load" | "out" | null) {
+  const d = document.documentElement;
+  if (v) d.dataset.fade = v;
+  else {
+    delete d.dataset.fade;
+    window.dispatchEvent(new Event("aarna:fade-clear"));
+  }
 }
 
-export function setVeil(state: "covered" | "clear") {
-  document.documentElement.dataset.veil = state;
-  if (state === "clear") window.dispatchEvent(new Event("aarna:veil-clear"));
+export function whenClear(): Promise<void> {
+  return new Promise((resolve) => {
+    if (typeof document === "undefined" || !document.documentElement.dataset.fade) return resolve();
+    const done = () => {
+      window.removeEventListener("aarna:fade-clear", done);
+      resolve();
+    };
+    window.addEventListener("aarna:fade-clear", done);
+    window.setTimeout(done, 6000); // safety net so content can never stay hidden
+  });
 }
 
 /** The new page calls this once its content is mounted and fonts are ready. */
@@ -48,16 +49,6 @@ export function waitForReady(path: string, timeout = 3000): Promise<void> {
     const t = window.setTimeout(done, timeout);
     window.addEventListener("aarna:page-ready", onReady);
   });
-}
-
-export async function loadGsap() {
-  const [{ gsap }, { ScrollTrigger }, { SplitText }] = await Promise.all([
-    import("gsap"),
-    import("gsap/ScrollTrigger"),
-    import("gsap/SplitText"),
-  ]);
-  gsap.registerPlugin(ScrollTrigger, SplitText);
-  return { gsap, ScrollTrigger, SplitText };
 }
 
 /** Plausible custom events (spec 11). No-op when analytics is not configured. */

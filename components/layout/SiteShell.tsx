@@ -1,10 +1,8 @@
 import Analytics from "@/components/layout/Analytics";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
-import ScrollProgress from "@/components/layout/ScrollProgress";
-import SmoothScroll from "@/components/layout/SmoothScroll";
-import Cursor from "@/components/motion/Cursor";
-import Preloader from "@/components/motion/Preloader";
+import ScrollUp from "@/components/layout/ScrollUp";
+import PageFade from "@/components/motion/PageFade";
 import TransitionProvider from "@/components/motion/TransitionProvider";
 import JsonLd from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
@@ -37,16 +35,16 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
           sameAs: site.socials.map((s) => s.href),
         }}
       />
-      <a href="#main" className="skip-link label">
+      <a href="#main" className="skip-link">
         Skip to content
       </a>
-      <Preloader />
-      <SmoothScroll />
-      <ScrollProgress />
-      <Cursor />
+      <PageFade />
       <Header />
-      <main id="main">{children}</main>
+      <main id="main" className="pt-[var(--header-h)]">
+        {children}
+      </main>
       <Footer />
+      <ScrollUp />
       <Analytics />
     </TransitionProvider>
   );

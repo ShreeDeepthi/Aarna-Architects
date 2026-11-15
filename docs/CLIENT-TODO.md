@@ -53,8 +53,8 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] High-resolution project images, including the 3 new projects from the Drive folders. The site shows generated forest-light placeholders with a "Photograph to come" label.
 - [ ] **Decision:** launch with Ken Burns stills first, or wait for footage? (Both work: stills are the default.)
 - [ ] If footage exists: 5 hero loops (10 to 12s, no audio, MP4 + WebM, 1080p / 720p / 720×1280 portrait, each under 4.5 MB, plus a poster), project films via Mux (30 to 90s) and 6s card previews.
-- [ ] Logo as **SVG, light and dark**, with the wordmark stroke path for the preloader. A text wordmark stands in everywhere.
-- [ ] Optional: dappled-light clip (12s), grain PNG, the client's own botanical illustrations, ambient audio (< 800 KB) for the sound toggle.
+- [ ] Logo as **SVG** (works on the dark header bar and on white). A text wordmark stands in everywhere.
+- [ ] Optional: ambient audio (the reference site has a background-music toggle; we have not built one).
 - [ ] Details gallery: real close-ups with the project each belongs to.
 
 ## 7. Copy to approve (`CLIENT TO APPROVE`)
@@ -67,7 +67,7 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] "Ongoing" is used for the old site's "Upcoming" projects.
 
 ## 8. Decisions (C)
-- [ ] Forest palette approved, or show two options (spec 16.1)?
+- [ ] Confirm the new look (modelled on dipengada.com) is what you want everywhere.
 - [ ] Contact slot: styled map card (built) or a muted 10s dappled-light office loop (spec 16.4)?
 - [ ] English only, or also Telugu/Hindi (spec 16.6)?
 - [ ] Who edits the CMS (Sanity users and roles)?

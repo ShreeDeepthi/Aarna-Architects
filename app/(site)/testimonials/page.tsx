@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import PageHero from "@/components/ui/PageHero";
+import PageTitle from "@/components/ui/PageTitle";
 import QuoteCard from "@/components/ui/QuoteCard";
 import { getTestimonials } from "@/lib/content";
 
@@ -11,28 +11,19 @@ export const metadata: Metadata = {
 
 export default async function Testimonials() {
   const list = await getTestimonials();
-  // The featured quote is client-chosen; defaults to the first by order.
+  // The featured quote is client-chosen (default: first by order) and is listed first.
   const featured = list.find((t) => t.featured) ?? list[0];
-  const rest = list.filter((t) => t !== featured);
+  const ordered = featured ? [featured, ...list.filter((t) => t !== featured)] : list;
 
   return (
     <>
-      <PageHero eyebrow="Testimonials" title={<>In their <em className="italic">words</em></>} />
-      <section className="surface-light">
-        <div className="container-x section">
-          {featured && (
-            <div className="max-w-[60ch] border-b border-forest-900/20 pb-16 md:max-w-[75ch]" data-reveal="fade">
-              <QuoteCard t={featured} large />
-            </div>
-          )}
-          <ul className="mt-16 grid gap-x-16 gap-y-16 md:grid-cols-2" data-reveal="list">
-            {rest.map((t) => (
-              <li key={t.id}>
-                <QuoteCard t={t} />
-              </li>
-            ))}
-          </ul>
-        </div>
+      <PageTitle ghost="TESTIMONIALS" title="Client" accent="Testimonials" />
+      <section className="wrap space-y-8 pb-[100px] pt-14">
+        {ordered.map((t, i) => (
+          <div key={t.id} data-reveal>
+            <QuoteCard t={t} tone={i + 1} />
+          </div>
+        ))}
       </section>
     </>
   );

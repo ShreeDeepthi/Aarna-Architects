@@ -1,25 +1,21 @@
 import TransitionLink from "@/components/motion/TransitionLink";
 
-/** Square button (spec 7): 1px border, inner fill sweeps in over 800ms, arrow shifts 6px. */
+/** Outline button (reference: 1px border, 13px bold caps, fills on hover over 0.3s). */
 export default function Button({
   href,
   children,
+  light,
   className = "",
-  arrow = true,
 }: {
   href: string;
   children: React.ReactNode;
+  /** White outline for dark backgrounds. */
+  light?: boolean;
   className?: string;
-  arrow?: boolean;
 }) {
   return (
-    <TransitionLink href={href} className={`btn ${className}`}>
-      <span>{children}</span>
-      {arrow && (
-        <span className="arrow" aria-hidden="true">
-          →
-        </span>
-      )}
+    <TransitionLink href={href} className={`btn ${light ? "btn-light" : ""} ${className}`}>
+      {children}
     </TransitionLink>
   );
 }

@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
+import PageTitle from "@/components/ui/PageTitle";
 import ProjectCard from "@/components/ui/ProjectCard";
-import Sprig from "@/components/ui/Sprig";
 import type { Category, Project } from "@/lib/content/types";
 
 type Filter = "all" | Category;
@@ -16,21 +16,12 @@ const TABS: { id: Filter; label: string }[] = [
   { id: "ongoing", label: "Ongoing" },
 ];
 
-const pattern = ["wide", "tall", "tall", "wide"] as const;
-
 /**
- * Projects index (spec 8.3). Filter tabs cross-fade the grid over 700ms (350 out, 350 in).
- * Asymmetric grid alternating wide (2:1) and tall (4:5) tiles.
+ * Projects page in the reference's pattern: watermark "WORKS", a centred title with a tan accent word, the
+ * client's quote, intro text, then a grid of black-and-white thumbnails. Filter tabs cross-fade the grid
+ * (0.5s) in place.
  */
-export default function ProjectsBrowser({
-  projects,
-  initial,
-  meta,
-}: {
-  projects: Card[];
-  initial: Filter;
-  meta: Record<Category, Meta>;
-}) {
+export default function ProjectsBrowser({ projects, initial, meta }: { projects: Card[]; initial: Filter; meta: Record<Category, Meta> }) {
   const [filter, setFilter] = useState<Filter>(initial);
   const [fading, setFading] = useState(false);
   const t = useRef<number | undefined>(undefined);
@@ -43,7 +34,7 @@ export default function ProjectsBrowser({
     t.current = window.setTimeout(() => {
       setFilter(f);
       setFading(false);
-    }, 350);
+    }, 250);
   };
 
   const m = filter === "all" ? undefined : meta[filter];
@@ -51,64 +42,43 @@ export default function ProjectsBrowser({
 
   return (
     <>
-      <section className="surface-dark grain relative overflow-hidden pb-14 pt-[calc(var(--header-h)+64px)] md:pb-20 md:pt-[calc(var(--header-h)+112px)]">
-        <Sprig kind="olive" seed={21} className="absolute -right-4 top-28 hidden h-[400px] w-[200px] opacity-60 md:block" />
-        <div className="container-x relative">
-          <p className="label text-brass-400" data-reveal="fade">
-            Projects
-          </p>
-          <div
-            className="transition-opacity duration-[350ms]"
-            style={{ opacity: fading ? 0 : 1 }}
-          >
-            <h1 className="mt-6 text-[clamp(2.75rem,7vw,6.5rem)]" data-reveal="fade">
-              {m ? m.title : "Our work"}
-            </h1>
-            <div className="mt-8 max-w-[62ch] space-y-4 text-sage-300">
-              {m?.quote && (
-                <p className="font-display text-2xl font-light italic text-bone-50">
-                  &ldquo;{m.quote}&rdquo;
-                  {m.quoteBy && <span className="label ml-3 not-italic text-sage-300">{m.quoteBy}</span>}
-                </p>
-              )}
-              {m?.intro.map((para, i) => <p key={i}>{para}</p>)}
-              {!m && <p>Residential and commercial spaces we have designed, and the ones still taking shape.</p>}
-            </div>
-          </div>
-          <div role="group" aria-label="Filter projects" className="mt-12 flex flex-wrap gap-x-8 gap-y-1">
-            {TABS.map((tab) => (
-              <button
-                key={tab.id}
-                type="button"
-                aria-pressed={filter === tab.id}
-                onClick={() => choose(tab.id)}
-                className={`label link-draw inline-flex min-h-11 items-center ${filter === tab.id ? "text-brass-400" : "text-bone-50"}`}
-                aria-current={filter === tab.id ? "true" : undefined}
-              >
-                {tab.label}
-              </button>
-            ))}
-          </div>
+      <div className="transition-opacity duration-[250ms]" style={{ opacity: fading ? 0 : 1 }}>
+        <PageTitle
+          ghost="WORKS"
+          title={m ? m.title : "Our"}
+          accent={m ? "Projects" : "Work"}
+          quote={m?.quote ? `“${m.quote}”${m.quoteBy ? ` – ${m.quoteBy}` : ""}` : undefined}
+        />
+        <div className="wrap mt-12 max-w-[1100px] space-y-5 text-justify">
+          {m?.intro[0] && <p className="font-heading text-[22px] leading-[1.45] text-ink">{m.intro[0]}</p>}
+          {m?.intro.slice(1).map((para, i) => <p key={i}>{para}</p>)}
+          {!m && <p className="text-center">Residential and commercial spaces we have designed, and the ones still taking shape.</p>}
         </div>
-      </section>
+      </div>
 
-      <section className="surface-light">
-        <div className="container-x section">
-          <ul
-            className="grid items-start gap-x-8 gap-y-16 transition-opacity duration-[350ms] md:grid-cols-12"
-            style={{ opacity: fading ? 0 : 1 }}
+      <div role="group" aria-label="Filter projects" className="wrap mt-10 flex flex-wrap justify-center gap-x-8">
+        {TABS.map((tab) => (
+          <button
+            key={tab.id}
+            type="button"
+            aria-pressed={filter === tab.id}
+            onClick={() => choose(tab.id)}
+            className={`inline-flex min-h-11 items-center border-b-2 font-heading text-[14px] font-medium uppercase tracking-[0.32px] transition-colors duration-300 ${filter === tab.id ? "border-gold-400 text-gold-700" : "border-transparent text-ink hover:text-gold-700"}`}
           >
-            {list.map((p, i) => {
-              const v = pattern[i % 4]!;
-              return (
-                <li key={p.slug} className={v === "wide" ? "md:col-span-8" : "md:col-span-4"}>
-                  <ProjectCard project={p} variant={v} priority={i < 2} />
-                </li>
-              );
-            })}
-          </ul>
-          {list.length === 0 && <p>No projects in this category yet.</p>}
-        </div>
+            {tab.label}
+          </button>
+        ))}
+      </div>
+
+      <section className="wrap pb-[100px] pt-10">
+        <ul className="grid gap-6 transition-opacity duration-[250ms] sm:grid-cols-2 lg:grid-cols-3" style={{ opacity: fading ? 0 : 1 }} data-reveal="list">
+          {list.map((p, i) => (
+            <li key={p.slug} style={{ "--i": i % 3 } as CSSProperties}>
+              <ProjectCard project={p} priority={i < 3} />
+            </li>
+          ))}
+        </ul>
+        {list.length === 0 && <p className="text-center">No projects in this category yet.</p>}
       </section>
     </>
   );

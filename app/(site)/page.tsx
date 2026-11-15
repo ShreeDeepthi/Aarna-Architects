@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
-import AwardsBand from "@/components/home/AwardsBand";
-import ClosingCall from "@/components/home/ClosingCall";
-import HeroCarousel from "@/components/home/HeroCarousel";
-import Portals from "@/components/home/Portals";
-import SelectedWorks from "@/components/home/SelectedWorks";
-import Statement from "@/components/home/Statement";
-import TestimonialsCarousel from "@/components/home/TestimonialsCarousel";
+import AboutIntro from "@/components/home/AboutIntro";
+import CategoryTiles from "@/components/home/CategoryTiles";
+import Glimpses from "@/components/home/Glimpses";
+import HeroSlider from "@/components/home/HeroSlider";
+import TestimonialsSlider from "@/components/home/TestimonialsSlider";
 import WhyUs from "@/components/home/WhyUs";
-import { getAwardNames, getHeroSlides, getSelectedProjects, getTestimonials } from "@/lib/content";
+import PageTitle from "@/components/ui/PageTitle";
+import { getHeroSlides, getSelectedProjects, getTestimonials } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: { absolute: "Aarna Architects | Architecture and Interior Design, Hyderabad" },
@@ -17,23 +16,19 @@ export const metadata: Metadata = {
 };
 
 export default async function Home() {
-  const [slides, selected, names, testimonials] = await Promise.all([
-    getHeroSlides(),
-    getSelectedProjects(),
-    getAwardNames(),
-    getTestimonials(),
-  ]);
+  const [slides, selected, testimonials] = await Promise.all([getHeroSlides(), getSelectedProjects(), getTestimonials()]);
 
   return (
     <>
-      <HeroCarousel slides={slides} />
-      <Statement />
-      <Portals />
+      <HeroSlider slides={slides} />
+      <AboutIntro />
+      <CategoryTiles />
       <WhyUs />
-      <SelectedWorks items={selected} />
-      <AwardsBand names={names} />
-      <TestimonialsCarousel items={testimonials} />
-      <ClosingCall />
+      <Glimpses items={selected} />
+      <section className="relative overflow-hidden pb-[100px]">
+        <PageTitle level={2} ghost="TESTIMONIALS" title="Testimonials" className="pb-12" />
+        <TestimonialsSlider items={testimonials} />
+      </section>
     </>
   );
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import Media from "@/components/ui/Media";
-import PageHero from "@/components/ui/PageHero";
+import PageTitle from "@/components/ui/PageTitle";
 import { getTeam } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -9,14 +10,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about/team" },
 };
 
-const initials = (n: string) =>
-  n
-    .replace(/^Ar\.\s*/, "")
-    .split(/\s+/)
-    .map((p) => p[0])
-    .slice(0, 2)
-    .join("");
-
 export default async function Team() {
   const team = await getTeam();
   const lead = team.filter((m) => m.featured);
@@ -24,64 +17,38 @@ export default async function Team() {
 
   return (
     <>
-      <PageHero eyebrow="About · Team" title={<>The people <em className="italic">behind</em> the work</>} />
+      <PageTitle ghost="AARNA" title="Aarna" accent="Team" />
 
-      <section className="surface-light">
-        <div className="container-x section space-y-24">
-          {lead.map((m, i) => (
-            <article key={m.name} className={`grid items-start gap-10 lg:grid-cols-12 ${i % 2 ? "lg:[&>*:first-child]:order-2" : ""}`}>
-              <div className="group lg:col-span-5">
-                <Media
-                  media={m.photo ?? { kind: "image", alt: `${m.name}, portrait (photograph to come)`, tone: i + 2 }}
-                  className="aspect-[4/5] w-full grayscale transition-[filter] duration-[800ms] ease-[var(--ease-soft)] group-hover:grayscale-0"
-                  reveal
-                  sizes="(min-width:1024px) 40vw, 100vw"
-                  kenburns={false}
-                />
-              </div>
-              <div className="lg:col-span-6 lg:col-start-7">
-                <h2 className="text-[clamp(2rem,3.6vw,3.25rem)]" data-reveal="lines">
-                  {m.name}
-                </h2>
-                <p className="label mt-3 opacity-80" data-reveal="fade">
-                  {m.role}
-                </p>
-                <div className="hairline my-8 w-24" />
-                <div className="space-y-5" data-reveal="fade">
-                  {m.bio?.split("\n").map((para, k) => <p key={k}>{para}</p>)}
-                </div>
-              </div>
-            </article>
-          ))}
-        </div>
+      <section className="wrap space-y-20 pb-[90px] pt-14">
+        {lead.map((m, i) => (
+          <article key={m.name} className="mx-auto max-w-[900px] text-center" data-reveal>
+            <div className="mx-auto h-[260px] w-[220px]">
+              <Media media={m.photo ?? { kind: "image", alt: `${m.name}, portrait (photograph to come)`, tone: i + 2 }} className="h-full w-full [&_img]:grayscale" sizes="220px" />
+            </div>
+            <h2 className="mt-5 font-heading text-[22px] font-medium text-gold-700">{m.name}</h2>
+            <p className="text-[15px]">{m.role}</p>
+            <div className="mt-6 space-y-4 text-justify">
+              {m.bio?.split("\n").map((para, k) => (
+                <p key={k}>{para}</p>
+              ))}
+            </div>
+          </article>
+        ))}
       </section>
 
-      <section className="surface-mist">
-        <div className="container-x section">
-          <h2 className="text-[clamp(1.75rem,3vw,2.75rem)]" data-reveal="lines">
-            Meet our creative minds
-          </h2>
-          <ul className="mt-12 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-4" data-reveal="list">
-            {rest.map((m, i) => (
-              <li key={m.name} className="group">
-                <div className="relative aspect-[4/5] overflow-hidden">
-                  <Media
-                    media={m.photo ?? { kind: "image", alt: `${m.name}, portrait (photograph to come)`, tone: i }}
-                    className="h-full w-full grayscale transition-[filter] duration-[800ms] ease-[var(--ease-soft)] group-hover:grayscale-0"
-                    sizes="(min-width:1024px) 22vw, 50vw"
-                    kenburns={false}
-                    label={false}
-                  />
-                  <span aria-hidden="true" className="font-display absolute left-4 top-3 text-4xl font-light text-bone-50/70">
-                    {initials(m.name)}
-                  </span>
-                </div>
-                <p className="font-display mt-4 text-2xl font-light">{m.name}</p>
-                <p className="label mt-1 opacity-80">{m.role}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
+      <section className="relative overflow-hidden bg-snow pb-[100px]">
+        <PageTitle level={2} ghost="TEAM" title="Meet Our" accent="Creative Minds" />
+        <ul className="wrap mt-14 grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-4" data-reveal="list">
+          {rest.map((m, i) => (
+            <li key={m.name} className="text-center" style={{ "--i": i } as CSSProperties}>
+              <div className="aspect-[4/5] w-full">
+                <Media media={m.photo ?? { kind: "image", alt: `${m.name}, portrait (photograph to come)`, tone: i }} className="h-full w-full [&_img]:grayscale [&_img]:transition-[filter] [&_img]:duration-500 hover:[&_img]:grayscale-0" sizes="(min-width:1024px) 270px, 50vw" />
+              </div>
+              <p className="mt-4 font-heading text-[18px] font-medium text-ink">{m.name}</p>
+              <p className="text-[14px]">{m.role}</p>
+            </li>
+          ))}
+        </ul>
       </section>
     </>
   );

@@ -1,216 +1,226 @@
 @import "tailwindcss";
 
-/* Design tokens — build spec §4. Source of truth for colours; tests/contrast.test.ts parses this block. */
+/*
+ * Design tokens. The visual system follows the reference site the client chose (dipengada.com): white
+ * pages, a charcoal header and footer, one muted tan accent, Raleway for headings and Open Sans for
+ * text. Colours were sampled from that site's computed styles. Where a sampled tan fails WCAG AA as text,
+ * a deeper tan is used for text and the exact tan is kept for lines, borders and icons
+ * (tests/contrast.test.ts guards this).
+ */
 @theme {
-  --color-forest-950: #0b1a14;
-  --color-forest-900: #10261c;
-  --color-forest-800: #163527;
-  --color-forest-700: #1f4a36;
-  --color-moss-500: #5b7f57;
-  --color-sage-300: #a9bfa3;
-  --color-mist-100: #e6ece2;
-  --color-bone-50: #f4f1e8;
-  --color-clay-500: #b5683c;
-  --color-brass-400: #c2a15f;
+  --color-ink: #232323; /* headings */
+  --color-charcoal: #282828; /* footer, side panel, info card */
+  --color-slate: #595959; /* header bar */
+  --color-body: #616161; /* body text */
+  --color-snow: #f7f7f7; /* cards */
+  --color-ghost: #f1f1f1; /* giant watermark letters */
+  --color-line: #e5e5e5;
+  --color-gold-200: #e6dcc3; /* tan text on slate / charcoal */
+  --color-gold-400: #cbbc9d; /* reference tan: lines, borders, icons, large type on dark */
+  --color-gold-600: #9a8760; /* accent word in headings (large text, 3.5:1 on white) */
+  --color-gold-700: #857248; /* tan text at body size on white (4.7:1) */
 
-  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  --font-sans: var(--font-jost), "Jost", system-ui, sans-serif;
+  --font-heading: var(--font-raleway), Raleway, system-ui, sans-serif;
+  --font-body: var(--font-opensans), "Open Sans", system-ui, sans-serif;
+  --font-ghost: var(--font-mulish), Mulish, sans-serif;
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
   --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
 
   --breakpoint-sm: 390px;
   --breakpoint-md: 768px;
   --breakpoint-lg: 1024px;
+  --breakpoint-nav: 1180px; /* full menu from here, side-panel button below */
   --breakpoint-xl: 1440px;
-  --breakpoint-2xl: 1920px;
-
-  --spacing-section: 7rem; /* 112px; 160px at lg via .section */
 }
 
-/* Spec names (§4.1) aliased to the Tailwind-named tokens. */
 :root {
-  --forest-950: var(--color-forest-950);
-  --forest-900: var(--color-forest-900);
-  --forest-800: var(--color-forest-800);
-  --forest-700: var(--color-forest-700);
-  --moss-500: var(--color-moss-500);
-  --sage-300: var(--color-sage-300);
-  --mist-100: var(--color-mist-100);
-  --bone-50: var(--color-bone-50);
-  --clay-500: var(--color-clay-500);
-  --brass-400: var(--color-brass-400);
-
-  --gutter: 24px;
-  --header-h: 64px;
-  --hairline: color-mix(in srgb, var(--brass-400) 40%, transparent);
+  --header-h: 106px;
+  --sticky-h: 100px;
+  --wrap: 1180px; /* 1140px content + 20px gutters */
 }
-@media (min-width: 1024px) {
+@media (max-width: 1179px) {
   :root {
-    --gutter: 40px;
-    --header-h: 88px;
+    --header-h: 80px;
+    --sticky-h: 72px;
   }
 }
 
+@layer base {
 html {
-  background: var(--forest-950);
-  color: var(--bone-50);
+  background: #fff;
+  color: var(--color-body);
   -webkit-text-size-adjust: 100%;
 }
-html.lenis,
-html.lenis body {
-  height: auto;
-}
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-}
-.lenis.lenis-stopped {
-  overflow: hidden;
-}
-
 body {
-  font-family: var(--font-sans);
-  font-weight: 300;
-  font-size: 1.0625rem;
-  line-height: 1.7;
-  font-variant-numeric: tabular-nums;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 30px;
+  overflow-x: clip;
   text-rendering: optimizeLegibility;
-}
-@media (min-width: 768px) {
-  body {
-    font-size: 1.125rem;
-  }
 }
 
 h1,
 h2,
-h3 {
-  font-family: var(--font-display);
-  font-weight: 300;
-  line-height: 1.05;
-  letter-spacing: -0.01em;
-}
-h1 {
-  font-size: clamp(3rem, 8vw, 8rem);
-}
-h2 {
-  font-size: clamp(2rem, 4.5vw, 4.5rem);
+h3,
+h4 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  color: var(--color-ink);
+  line-height: 1.25;
 }
 
-/* Surfaces: text on dark is bone-50, text on light is forest-900 (§4.1). */
-.surface-dark {
-  background: var(--forest-950);
-  color: var(--bone-50);
-}
-.surface-dark-2 {
-  background: var(--forest-900);
-  color: var(--bone-50);
-}
-.surface-light {
-  background: var(--bone-50);
-  color: var(--forest-900);
-}
-.surface-mist {
-  background: var(--mist-100);
-  color: var(--forest-900);
+a {
+  color: inherit;
 }
 
-/* Focus: brass ring on dark; forest-900 on light (brass-400 on bone-50 is only ~2.2:1). */
-:focus-visible {
-  outline: 2px solid var(--brass-400);
-  outline-offset: 3px;
-}
-.surface-light :focus-visible,
-.surface-mist :focus-visible {
-  outline-color: var(--forest-900);
-}
-
-/* Body links: text colour + clay underline (clay text itself fails 4.5:1). */
-.prose-link,
+/* Body links: text colour with a tan underline (tan text alone fails contrast). */
 .body-link {
   color: inherit;
   text-decoration: underline;
-  text-decoration-color: var(--clay-500);
+  text-decoration-color: var(--color-gold-400);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.25em;
+  transition: text-decoration-color 0.3s;
+}
+.body-link:hover {
+  text-decoration-color: var(--color-ink);
 }
 
-/* UI label style (§4.2). */
-.label {
-  font-family: var(--font-sans);
-  font-weight: 400;
-  font-size: 0.75rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+/* Focus: dark ring on light surfaces, tan ring on dark ones. */
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 3px;
+}
+.on-dark :focus-visible {
+  outline-color: var(--color-gold-400);
+}
+}
+
+
+@layer components {
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+.sec {
+  padding-block: 60px;
 }
 @media (min-width: 768px) {
-  .label {
-    font-size: 0.8125rem;
+  .sec {
+    padding-block: 100px;
   }
 }
 
-.container-x {
-  width: 100%;
-  max-width: calc(1440px + 2 * var(--gutter));
-  margin-inline: auto;
-  padding-inline: var(--gutter);
+/* Section title: dark words with one tan accent word (reference pattern). */
+.title {
+  font-size: clamp(2rem, 3.2vw, 2.375rem); /* 38px */
+  line-height: 1.3;
 }
-.section {
-  padding-block: 72px;
+.accent {
+  color: var(--color-gold-600);
 }
-@media (min-width: 1024px) {
-  .section {
-    padding-block: 112px;
-  }
-}
-@media (min-width: 1440px) {
-  .section {
-    padding-block: 160px;
-  }
-}
-.hairline {
-  height: 1px;
-  background: var(--hairline);
+.quote-line {
+  font-family: var(--font-opensans-italic), var(--font-body);
+  font-style: italic;
+  font-size: 16px;
+  color: var(--color-body);
 }
 
-/* Link underline draws left to right over 700ms (§7). */
-.link-draw {
-  position: relative;
-}
-.link-draw::after {
-  content: "";
+/* Giant pale watermark word behind a section title; letters fade in one after another. */
+.ghost {
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -4px;
-  height: 1px;
-  background: currentColor;
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 700ms var(--ease-soft);
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  width: 100%;
+  text-align: center;
+  white-space: nowrap;
+  font-family: var(--font-ghost);
+  font-weight: 900;
+  /* Fits the word to the page width (about 1.36em per letter), capped at the reference size. */
+  font-size: clamp(2.25rem, calc((min(100vw, 1440px) - 40px) / (var(--n, 6) * 1.36)), 11.75rem);
+  letter-spacing: 0.6em;
+  padding-left: 0.6em; /* balances the trailing tracking so the word is optically centred */
+  line-height: 1;
+  color: var(--color-ghost);
+  user-select: none;
+  pointer-events: none;
+  overflow: hidden;
 }
-.link-draw:hover::after,
-.link-draw:focus-visible::after,
-.link-draw[aria-current="page"]::after {
-  transform: scaleX(1);
+
+/* Outline button (reference: 1px border, 13px bold caps, fills on hover over 0.3s). */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 21px 37px;
+  border: 1px solid var(--color-ink);
+  background: transparent;
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 13px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 0.3s,
+    color 0.3s,
+    border-color 0.3s;
+}
+.btn:hover,
+.btn:focus-visible {
+  background: var(--color-ink);
+  color: #fff;
+}
+.btn[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn-light {
+  border-color: #fff;
+  color: #fff;
+}
+.btn-light:hover,
+.btn-light:focus-visible {
+  background: #fff;
+  color: var(--color-ink);
+}
+
+.sr-only-x {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 .skip-link {
   position: fixed;
   left: 16px;
   top: -80px;
-  z-index: 100;
+  z-index: 120;
   padding: 12px 20px;
-  background: var(--bone-50);
-  color: var(--forest-900);
-  transition: top 300ms var(--ease-soft);
+  background: var(--color-ink);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  text-transform: uppercase;
+  transition: top 0.3s;
 }
 .skip-link:focus {
   top: 16px;
-  outline-color: var(--forest-900);
+}
 }
 
+
+/* Reduced motion: no scroll reveals or slide animation; every state change is a plain 300ms fade. */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

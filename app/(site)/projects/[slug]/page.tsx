@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import type { CSSProperties } from "react";
 import ProjectsBrowser from "@/components/projects/ProjectsBrowser";
 import { FilmButton, ProjectGallery } from "@/components/projects/LightboxLauncher";
 import JsonLd from "@/components/seo/JsonLd";
@@ -7,7 +8,7 @@ import TrackView from "@/components/seo/TrackView";
 import TransitionLink from "@/components/motion/TransitionLink";
 import Expander from "@/components/ui/Expander";
 import Media from "@/components/ui/Media";
-import Sprig from "@/components/ui/Sprig";
+import PageTitle from "@/components/ui/PageTitle";
 import { getProject, getProjects } from "@/lib/content";
 import { categoryLabel, categoryMeta } from "@/lib/content/projects";
 import type { Category } from "@/lib/content/types";
@@ -64,6 +65,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
   return (
     <>
+      <TrackView event="project_view" props={{ project: p.slug }} />
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -77,104 +79,74 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         }}
       />
 
-      <TrackView event="project_view" props={{ project: p.slug }} />
+      <PageTitle ghost="WORKS" title={p.title} quote={`${categoryLabel(p.category)} · ${p.location}`} />
 
-      {/* 1. Hero */}
-      <section className="surface-dark relative h-svh min-h-[560px] overflow-hidden">
-        <div className="absolute inset-0" style={{ viewTransitionName: "project-hero" }}>
-          <Media media={p.hero} className="h-full w-full" priority sizes="100vw" label={false} />
+      <section className="wrap mt-12">
+        <div className="relative aspect-[16/8]" data-reveal>
+          <Media media={p.hero} className="absolute inset-0" priority sizes="(min-width:1180px) 1140px, 100vw" />
         </div>
-        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-forest-950/85 via-forest-950/35 to-forest-950/35" />
-        <div className="container-x absolute inset-x-0 bottom-0 flex items-end justify-between gap-8 pb-10 md:pb-14">
-          <div>
-            <p className="label text-brass-400" data-reveal="fade">
-              {categoryLabel(p.category)}
-            </p>
-            <h1 className="mt-4 max-w-[18ch] text-[clamp(2.5rem,7vw,6.5rem)]" data-reveal="lines" data-reveal-on="load">
-              {p.title}
-            </h1>
-          </div>
-          <div className="flex flex-col items-end gap-6">
-            <FilmButton media={p.hero} />
-            <a href="#overview" className="label flex h-11 w-11 items-center justify-center border border-bone-50/40 text-lg">
-              <span aria-hidden="true">↓</span>
-              <span className="sr-only-x">Scroll to project details</span>
-            </a>
-          </div>
+        <div className="mt-6 text-center">
+          <FilmButton media={p.hero} />
         </div>
       </section>
 
-      {/* 2. Meta row */}
-      <section id="overview" className="surface-light">
-        <div className="container-x pt-16 md:pt-24">
-          <dl className="grid grid-cols-2 gap-x-6 gap-y-8 border-y border-forest-900/20 py-8 md:grid-cols-4 lg:grid-cols-6" data-reveal="list">
-            {meta.map((m) => (
-              <div key={m.label}>
-                <dt className="label opacity-70">{m.label}</dt>
-                <dd className="font-display mt-1 text-2xl font-light">{m.value}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-
-        {/* 3. Brief and design intent */}
-        <div className="container-x section grid gap-14 lg:grid-cols-2">
-          <div>
-            <h2 className="text-[clamp(1.75rem,3vw,2.75rem)]" data-reveal="lines">
-              Brief
-            </h2>
-            <p className="mt-6 max-w-[62ch]" data-reveal="fade">
-              {p.brief ?? <span className="opacity-70">The project brief will be added soon.</span>}
-            </p>
-          </div>
-          <div>
-            <h2 className="text-[clamp(1.75rem,3vw,2.75rem)]" data-reveal="lines">
-              Design intent
-            </h2>
-            <p className="mt-6 max-w-[62ch]" data-reveal="fade">
-              {p.designIntent ?? <span className="opacity-70">The design intent will be added soon.</span>}
-            </p>
-          </div>
-        </div>
-
-        {/* 4. Read more (inline, no separate page) */}
-        {p.sections?.length ? (
-          <div className="container-x pb-16 md:pb-24">
-            <Expander>
-              <div className="grid gap-12 lg:grid-cols-2">
-                {p.sections.map((s) => (
-                  <section key={s.heading}>
-                    <h3 className="font-display text-3xl font-light">{s.heading}</h3>
-                    <p className="mt-4 max-w-[62ch]">{s.body}</p>
-                  </section>
-                ))}
-              </div>
-            </Expander>
-          </div>
-        ) : null}
+      <section className="wrap pt-14">
+        <dl className="grid grid-cols-2 gap-x-6 gap-y-6 border-y border-line py-8 text-center md:grid-cols-4 lg:grid-cols-6" data-reveal="list">
+          {meta.map((m, i) => (
+            <div key={m.label} style={{ "--i": i } as CSSProperties}>
+              <dt className="font-heading text-[12px] font-semibold uppercase tracking-[0.1em] text-[#6b6b6b]">{m.label}</dt>
+              <dd className="mt-1 font-heading text-[20px] font-medium text-ink">{m.value}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
 
-      {/* 5. Gallery */}
-      <section className="surface-mist">
-        <div className="container-x section">
-          <h2 className="sr-only-x">Gallery</h2>
-          <ProjectGallery items={p.gallery} />
+      <section className="wrap grid gap-14 pb-12 pt-16 md:grid-cols-2">
+        <div data-reveal>
+          <h2 className="title">
+            Brief
+          </h2>
+          <p className="mt-5 text-justify">{p.brief ?? <span className="text-[#6b6b6b]">The project brief will be added soon.</span>}</p>
+        </div>
+        <div data-reveal style={{ "--d": "0.1s" } as CSSProperties}>
+          <h2 className="title">
+            Design <span className="accent">intent</span>
+          </h2>
+          <p className="mt-5 text-justify">{p.designIntent ?? <span className="text-[#6b6b6b]">The design intent will be added soon.</span>}</p>
         </div>
       </section>
 
-      {/* 6. Credits */}
+      {p.sections?.length ? (
+        <div className="wrap pb-12">
+          <Expander>
+            <div className="grid gap-12 md:grid-cols-2">
+              {p.sections.map((s) => (
+                <section key={s.heading}>
+                  <h3 className="font-heading text-[24px] font-medium">{s.heading}</h3>
+                  <p className="mt-4 text-justify">{s.body}</p>
+                </section>
+              ))}
+            </div>
+          </Expander>
+        </div>
+      ) : null}
+
+      <section className="wrap pb-[90px] pt-8">
+        <h2 className="sr-only-x">Gallery</h2>
+        <ProjectGallery items={p.gallery} />
+      </section>
+
       {p.credits?.length ? (
-        <section className="surface-dark relative overflow-hidden">
-          <Sprig kind="reed" seed={4} className="absolute right-6 top-6 hidden h-[260px] w-[130px] opacity-50 md:block" />
-          <div className="container-x section">
-            <h2 className="text-[clamp(1.75rem,3vw,2.75rem)]" data-reveal="lines">
+        <section className="bg-snow py-[70px]">
+          <div className="wrap">
+            <h2 className="title text-center" data-reveal>
               Credits
             </h2>
-            <dl className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4" data-reveal="list">
-              {p.credits.map((c) => (
-                <div key={c.role}>
-                  <dt className="label text-brass-400">{c.role}</dt>
-                  <dd className="font-display mt-2 text-2xl font-light">{c.name}</dd>
+            <dl className="mt-10 grid gap-8 text-center sm:grid-cols-2 lg:grid-cols-4" data-reveal="list">
+              {p.credits.map((c, i) => (
+                <div key={c.role} style={{ "--i": i } as CSSProperties}>
+                  <dt className="font-heading text-[12px] font-semibold uppercase tracking-[0.1em] text-gold-700">{c.role}</dt>
+                  <dd className="mt-1 font-heading text-[20px] font-medium text-ink">{c.name}</dd>
                 </div>
               ))}
             </dl>
@@ -182,17 +154,14 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         </section>
       ) : null}
 
-      {/* 7. Next project: canopy veil (not a View Transition) */}
-      <TransitionLink href={`/projects/${next.slug}`} data-cursor="view" className="group surface-dark relative block overflow-hidden">
-        <div className="absolute inset-0">
-          <Media media={next.hero} className="h-full w-full opacity-60 transition-opacity duration-[1200ms] group-hover:opacity-80" label={false} />
+      <TransitionLink href={`/projects/${next.slug}`} className="hover-tile on-dark block h-[320px]">
+        <div className="zoom absolute inset-0">
+          <Media media={next.hero} className="h-full w-full [&_img]:grayscale" />
         </div>
-        <div className="container-x relative flex min-h-[60svh] flex-col justify-end pb-12 pt-24 md:pb-16">
-          <p className="label text-brass-400">Next project</p>
-          <p className="font-display mt-3 max-w-[20ch] text-[clamp(2.25rem,6vw,5.5rem)] font-light leading-[1.02]">{next.title}</p>
-          <p className="label mt-6 flex items-center gap-3 transition-transform duration-[700ms] group-hover:translate-x-2">
-            View <span aria-hidden="true">→</span>
-          </p>
+        <div aria-hidden="true" className="absolute inset-0 bg-black/55" />
+        <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-white">
+          <p className="font-heading text-[13px] font-semibold uppercase tracking-[0.12em] text-gold-200">Next project</p>
+          <p className="mt-2 px-6 font-heading text-[clamp(1.75rem,4vw,2.5rem)] font-normal">{next.title}</p>
         </div>
       </TransitionLink>
     </>

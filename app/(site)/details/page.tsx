@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import DetailsGallery from "@/components/projects/DetailsGallery";
-import PageHero from "@/components/ui/PageHero";
+import PageTitle from "@/components/ui/PageTitle";
 import { getDetails } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -13,15 +13,9 @@ export default async function Details() {
   const items = await getDetails();
   return (
     <>
-      <PageHero
-        eyebrow="Projects · Details"
-        title={<>The <em className="italic">details</em></>}
-        lead={<p>Close-ups of material, light and joinery. Photographs will be added as the project archive is supplied.</p>}
-      />
-      <section className="surface-light">
-        <div className="container-x section">
-          <DetailsGallery items={items} />
-        </div>
+      <PageTitle ghost="WORKS" title="Project" accent="Details" quote="Close-ups of material, light and joinery." />
+      <section className="wrap pb-[100px] pt-14">
+        <DetailsGallery items={items} />
       </section>
     </>
   );
