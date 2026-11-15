@@ -107,7 +107,7 @@ export default function TestimonialsSlider({ items }: { items: Testimonial[] }) 
 
       <div className="mt-8 flex items-center justify-center gap-1" role="group" aria-label="Choose testimonial">
         {items.map((t, k) => (
-          <button key={t.id} type="button" onClick={() => setI(k)} aria-label={`Show testimonial ${k + 1} of ${n}: ${t.author}`} aria-current={k === i} className="flex h-8 w-8 items-center justify-center">
+          <button key={t.id} type="button" onClick={() => setI(k)} aria-label={`Show testimonial ${k + 1} of ${n}: ${t.author}`} aria-current={k === i} className="flex h-11 w-11 items-center justify-center">
             <span className={`block h-[5px] w-[5px] rounded-full bg-ink transition-all duration-300 ${k === i ? "h-[20px] w-[20px] border border-ink bg-transparent p-0 after:m-auto after:mt-[7px] after:block after:h-[4px] after:w-[4px] after:rounded-full after:bg-ink" : ""}`} />
           </button>
         ))}

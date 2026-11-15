@@ -63,7 +63,7 @@ export default function ProjectsBrowser({ projects, initial, meta }: { projects:
             type="button"
             aria-pressed={filter === tab.id}
             onClick={() => choose(tab.id)}
-            className={`inline-flex min-h-11 items-center border-b-2 font-heading text-[14px] font-medium uppercase tracking-[0.32px] transition-colors duration-300 ${filter === tab.id ? "border-gold-400 text-gold-700" : "border-transparent text-ink hover:text-gold-700"}`}
+            className={`inline-flex min-h-11 min-w-11 items-center justify-center px-2 border-b-2 font-heading text-[14px] font-medium uppercase tracking-[0.32px] transition-colors duration-300 ${filter === tab.id ? "border-gold-400 text-gold-700" : "border-transparent text-ink hover:text-gold-700"}`}
           >
             {tab.label}
           </button>

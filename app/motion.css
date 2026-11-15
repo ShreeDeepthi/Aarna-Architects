@@ -229,6 +229,18 @@ html[data-motion] [data-ghost].is-in .gl {
 .hover-tile:focus-visible .ov {
   opacity: 1;
 }
+/* Touch screens have no hover: show the caption as a bottom band instead. */
+@media (hover: none) {
+  .hover-tile .ov {
+    opacity: 1;
+    justify-content: flex-end;
+    padding: 14px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%);
+  }
+  .hover-tile .ov h3 {
+    font-size: 1.05rem;
+  }
+}
 .hover-tile .zoom {
   transition: transform 0.8s var(--ease-out);
 }

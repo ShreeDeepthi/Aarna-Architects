@@ -4,7 +4,7 @@ import Wordmark from "./Wordmark";
 /** Centred, minimal footer as on the reference: logo, contact line, copyright. */
 export default function Footer() {
   return (
-    <footer className="border-t border-line bg-white py-14 text-center">
+    <footer className="border-t border-line bg-white pb-24 pt-14 text-center md:pb-14">
       <div className="wrap">
         <div className="inline-block text-ink">
           <Wordmark />
@@ -15,11 +15,11 @@ export default function Footer() {
           {site.addressNeedsConfirm && site.showConfirm && <span className="block text-[13px]">[Address to be confirmed]</span>}
         </address>
         <p className="mt-2 text-[15px]">
-          <a className="body-link" href={site.phoneHref}>
+          <a className="body-link inline-block py-2" href={site.phoneHref}>
             {site.phone}
           </a>
           <span aria-hidden="true"> &nbsp;·&nbsp; </span>
-          <a className="body-link break-all" href={`mailto:${site.email}`}>
+          <a className="body-link inline-block py-2" href={`mailto:${site.email}`}>
             {site.email}
           </a>
         </p>

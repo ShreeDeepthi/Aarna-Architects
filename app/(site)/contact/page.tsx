@@ -31,7 +31,7 @@ export default function Contact() {
           <div className="relative aspect-[432/486] w-[78%]">
             <Media media={{ kind: "image", alt: "A window flooding a dark room with light, placeholder artwork", tone: 4 }} className="absolute inset-0 [&_img]:grayscale" sizes="432px" />
           </div>
-          <div className="on-dark relative -mt-24 ml-auto w-[88%] max-w-[364px] bg-charcoal p-8 text-white md:absolute md:bottom-0 md:right-0 md:mt-0 md:w-[84%]">
+          <div className="on-dark relative -mt-24 ml-auto w-[94%] max-w-[364px] bg-charcoal p-6 text-white sm:p-8 md:absolute md:bottom-0 md:right-0 md:mt-0 md:w-[84%]">
             <div className="flex gap-4">
               <svg width="26" height="26" viewBox="0 0 24 24" className="mt-1 shrink-0 text-gold-400" aria-hidden="true" {...stroke}>
                 <path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z" />
@@ -47,7 +47,7 @@ export default function Contact() {
                   ))}
                   {site.addressNeedsConfirm && site.showConfirm && <span className="block text-[13px]">[Address to be confirmed]</span>}
                 </address>
-                <a href={mapsHref} target="_blank" rel="noopener noreferrer" className="mt-1 inline-block text-[15px] text-gold-200 underline decoration-gold-400 underline-offset-4 hover:text-white">
+                <a href={mapsHref} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex min-h-11 items-center text-[15px] text-gold-200 underline decoration-gold-400 underline-offset-4 hover:text-white">
                   Get directions<span className="sr-only-x"> (opens in a new tab)</span>
                 </a>
               </div>
@@ -58,7 +58,7 @@ export default function Contact() {
               </svg>
               <div>
                 <p className="font-heading text-[20px] font-medium text-white">Phone</p>
-                <a className="text-[15px] text-gold-200 hover:text-white" href={site.phoneHref}>
+                <a className="inline-flex min-h-11 items-center text-[15px] text-gold-200 hover:text-white" href={site.phoneHref}>
                   {site.phone}
                 </a>
               </div>
@@ -70,7 +70,7 @@ export default function Contact() {
               </svg>
               <div>
                 <p className="font-heading text-[20px] font-medium text-white">Email</p>
-                <a className="break-all text-[15px] text-gold-200 hover:text-white" href={`mailto:${site.email}`}>
+                <a className="inline-flex min-h-11 items-center text-[14px] text-gold-200 hover:text-white sm:text-[15px]" href={`mailto:${site.email}`}>
                   {site.email}
                 </a>
               </div>

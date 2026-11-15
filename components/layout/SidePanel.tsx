@@ -63,7 +63,7 @@ export default function SidePanel({ open, onClose }: { open: boolean; onClose: (
           </button>
         </div>
 
-        <nav aria-label="Menu" className="mt-10 nav:hidden">
+        <nav aria-label="Menu" className="mt-10">
           <ul className="divide-y divide-white/10">
             {nav.map((item) => (
               <li key={item.label} className="py-3">
@@ -86,7 +86,7 @@ export default function SidePanel({ open, onClose }: { open: boolean; onClose: (
           </ul>
         </nav>
 
-        <div className="mt-10 nav:mt-14">
+        <div className="mt-10">
           <h2 className="font-heading text-[22px] text-white">Contact</h2>
           <address className="mt-4 not-italic text-gray-300">
             {site.address.map((l) => (
