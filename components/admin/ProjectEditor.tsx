@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRef, useState } from "react";
 import type { AdminImage, AdminProjectData } from "@/lib/content/admin-merge";
 import { inputCls, labelCls, lineBtn, solidBtn } from "./ui";
@@ -175,7 +176,7 @@ export default function ProjectEditor({ itemKey, initial }: { itemKey: string | 
 
       <div className="flex flex-wrap items-center gap-4">
         <button type="submit" disabled={busy} className={solidBtn}>{busy ? "Please wait…" : "Save"}</button>
-        <a href="/admin/projects" className={lineBtn}>Back to the list</a>
+        <Link href="/admin/projects" className={lineBtn}>Back to the list</Link>
         {msg && (
           <p role={msg.ok ? "status" : "alert"} className={`text-[14px] font-medium ${msg.ok ? "text-ink" : "text-[#b3261e]"}`}>
             {msg.text}

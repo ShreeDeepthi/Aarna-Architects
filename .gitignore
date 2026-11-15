@@ -12,3 +12,6 @@ assets/
 
 # Admin-edited content and uploaded photos when running without a database
 .data/
+
+.vercel
+.env*

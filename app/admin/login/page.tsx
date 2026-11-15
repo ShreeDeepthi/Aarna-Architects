@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import LoginForm from "@/components/admin/LoginForm";
 import { isAdmin } from "@/lib/server/admin-auth";
@@ -30,9 +31,9 @@ export default async function AdminLogin() {
           )}
         </div>
         <p className="mt-8 text-center">
-          <a href="/" className="body-link text-[14px]">
+          <Link href="/" className="body-link text-[14px]">
             Back to the website
-          </a>
+          </Link>
         </p>
       </div>
     </div>

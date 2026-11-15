@@ -1,3 +1,4 @@
+import Link from "next/link";
 import AdminShell from "@/components/admin/AdminShell";
 import { cardCls, lineBtn, solidBtn } from "@/components/admin/ui";
 import { getAdminProjectList, getAdminTestimonialList } from "@/lib/content";
@@ -32,8 +33,8 @@ export default async function AdminHome() {
             {projects.length} on the website ({added(projects)} added here, {projects.filter((p) => p.hidden).length} hidden).
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href="/admin/projects/new" className={solidBtn}>Add a project</a>
-            <a href="/admin/projects" className={lineBtn}>Edit projects</a>
+            <Link href="/admin/projects/new" className={solidBtn}>Add a project</Link>
+            <Link href="/admin/projects" className={lineBtn}>Edit projects</Link>
           </div>
         </section>
         <section className={cardCls}>
@@ -42,8 +43,8 @@ export default async function AdminHome() {
             {testimonials.length} in total ({added(testimonials)} added here, {testimonials.filter((t) => t.hidden).length} hidden).
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href="/admin/testimonials/new" className={solidBtn}>Add a testimonial</a>
-            <a href="/admin/testimonials" className={lineBtn}>Edit testimonials</a>
+            <Link href="/admin/testimonials/new" className={solidBtn}>Add a testimonial</Link>
+            <Link href="/admin/testimonials" className={lineBtn}>Edit testimonials</Link>
           </div>
         </section>
       </div>

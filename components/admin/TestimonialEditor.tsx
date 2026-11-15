@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { inputCls, labelCls, lineBtn, solidBtn } from "./ui";
 
@@ -104,7 +105,7 @@ export default function TestimonialEditor({ itemKey, initial, projects }: { item
 
       <div className="flex flex-wrap items-center gap-4">
         <button type="submit" disabled={busy} className={solidBtn}>{busy ? "Please wait…" : "Save"}</button>
-        <a href="/admin/testimonials" className={lineBtn}>Back to the list</a>
+        <Link href="/admin/testimonials" className={lineBtn}>Back to the list</Link>
         {msg && (
           <p role={msg.ok ? "status" : "alert"} className={`text-[14px] font-medium ${msg.ok ? "text-ink" : "text-[#b3261e]"}`}>
             {msg.text}

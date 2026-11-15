@@ -1,3 +1,4 @@
+import Link from "next/link";
 import AdminShell from "@/components/admin/AdminShell";
 import ItemList from "@/components/admin/ItemList";
 import { solidBtn } from "@/components/admin/ui";
@@ -10,7 +11,7 @@ export default async function AdminTestimonials() {
   await requireAdmin();
   const items = await getAdminTestimonialList();
   return (
-    <AdminShell title="Testimonials" active="testimonials" actions={<a href="/admin/testimonials/new" className={solidBtn}>Add a testimonial</a>}>
+    <AdminShell title="Testimonials" active="testimonials" actions={<Link href="/admin/testimonials/new" className={solidBtn}>Add a testimonial</Link>}>
       <ItemList kind="testimonial" base="/admin/testimonials" items={items} />
     </AdminShell>
   );
