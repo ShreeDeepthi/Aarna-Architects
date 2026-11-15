@@ -13,7 +13,7 @@ const siteCsp = [
   "media-src 'self' blob: https://stream.mux.com https://cdn.sanity.io",
   "font-src 'self'",
   "connect-src 'self' https://plausible.io https://stream.mux.com https://*.mux.com https://inferred.litix.io",
-  "frame-src https://challenges.cloudflare.com",
+  "frame-src https://challenges.cloudflare.com https://www.google.com https://maps.google.com",
   "worker-src 'self' blob:",
   "object-src 'none'",
   "base-uri 'self'",

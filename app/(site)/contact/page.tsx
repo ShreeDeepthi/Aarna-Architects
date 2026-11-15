@@ -10,7 +10,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
 };
 
-const mapsHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Luxor Park, Road No. 2, Banjara Hills, Hyderabad 500034")}`;
+// Building and road only: with the door number ("#8-2-120/96/bZ") Google drops the pin on the wrong street.
+const MAP_QUERY = "Luxor Park, Road No. 2, Banjara Hills, Hyderabad 500034";
+const mapEmbed = `https://maps.google.com/maps?q=${encodeURIComponent(MAP_QUERY)}&z=16&output=embed`;
+const mapsHref =`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Luxor Park, Road No. 2, Banjara Hills, Hyderabad 500034")}`;
 
 const stroke = { fill: "none", stroke: "currentColor", strokeWidth: 1.5, strokeLinecap: "round", strokeLinejoin: "round" } as const;
 
@@ -87,6 +90,18 @@ export default function Contact() {
           <p className="mb-8 mt-3">Tell us about your project and we will be in touch.</p>
           <ContactForm />
         </div>
+      </div>
+
+      {/* Map across the full width at the end of the page (spec 8.8). Lazy-loaded so it never slows the first paint. */}
+      <div className="relative h-[320px] w-full bg-snow md:h-[450px]" data-reveal>
+        <iframe
+          title="Map showing the Aarna Architects studio at Luxor Park, Banjara Hills, Hyderabad"
+          src={mapEmbed}
+          className="absolute inset-0 h-full w-full border-0"
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          allowFullScreen
+        />
       </div>
     </section>
   );
