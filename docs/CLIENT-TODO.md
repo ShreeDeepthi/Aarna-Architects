@@ -27,7 +27,7 @@ The contact form returns "temporarily unavailable" until at least the database *
 
 ## 3. Facts to confirm (A)
 - [ ] **Address** (shown with "[Address to be confirmed]" until `NEXT_PUBLIC_SHOW_CONFIRM=false`): #8-2-120/96/bZ, First Floor, Luxor Park, Road No. 2, Banjara Hills, Hyderabad 500034. The map link uses this address.
-- [ ] **Neptune Glitz, December 2023:** old site says Volume 11, Issue 112; spec says 112 or 122. Using 112, flagged.
+- [x] **Neptune Glitz, December 2023:** confirmed by the client as Issue 112 (Volume 11).
 - [ ] **"Jabel Ali, Dubai"** is probably "Jebel Ali". Client's spelling kept until approved.
 - [ ] Villa at Jabel Ali appears as both "Ongoing" (old Glimpses) and "Upcoming": confirm its category.
 - [ ] Phone `+91 9949471810` and email `aarnarchitects002@gmail.com` (from spec 8.8): confirm still current.

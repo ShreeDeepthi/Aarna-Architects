@@ -103,7 +103,6 @@ export const publications: Publication[] = [
     date: "December 2023",
     issue: "Volume 11, Issue 112",
     type: "print",
-    confirm: "Issue number to be confirmed (112 or 122).", // CONFIRM with client
   },
   { title: "ATELIER", outlet: "The Architects Diary", date: "", type: "online" },
   { title: "ATELIER", outlet: "Architect and Interiors India", date: "", type: "online" },

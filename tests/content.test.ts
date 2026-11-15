@@ -57,10 +57,10 @@ describe("old-site content", () => {
     expect(projects.find((p) => p.slug === "villa-at-jabel-ali")!.title).toContain("Jabel Ali");
   });
 
-  it("uses issue 112 for Neptune Glitz Dec 2023 and flags it for confirmation", () => {
+  it("uses the client-confirmed issue 112 for Neptune Glitz Dec 2023, with no confirm flag", () => {
     const p = publications.find((x) => x.date === "December 2023")!;
     expect(p.issue).toContain("112");
-    expect(p.confirm).toBeTruthy();
+    expect(p.confirm).toBeUndefined();
   });
 
   it("has unique slugs and the six selected works exist", () => {

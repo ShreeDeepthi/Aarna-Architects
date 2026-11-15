@@ -10,7 +10,7 @@ export const site = {
   email: "aarnarchitects002@gmail.com",
   socials: [] as { label: string; href: string }[], // CLIENT: social URLs not yet provided
   /**
-   * Shows the visible "to be confirmed" notes (address, Neptune Glitz issue). On until launch;
+   * Shows the visible "to be confirmed" note (the address). On until launch;
    * set NEXT_PUBLIC_SHOW_CONFIRM=false in production once the client has confirmed the facts.
    */
   showConfirm: process.env.NEXT_PUBLIC_SHOW_CONFIRM !== "false",

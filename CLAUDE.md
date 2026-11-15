@@ -37,7 +37,7 @@ Next.js 15 (App Router), React 19, TypeScript strict, Tailwind v4 (CSS-first tok
 - Proposed copy gets a `// CLIENT TO APPROVE` marker and is listed in the phase report.
 
 ## Known content flags (track in `docs/CLIENT-TODO.md`; never resolve silently)
-Spam link "https://fundlenceglobal.org Fundlence Global" stripped, never migrate, tell the client the old site may be compromised. The Peak testimonial duplicates Tellapur (says "villa"): `hidden: true`. "Elegance" has no matching project: unlinked. 6 of 10 testimonials available. Neptune Glitz Dec 2023: use Issue 112, mark "confirm". "Jabel Ali": keep client spelling until approved. Address: "confirm". Featured testimonial: client chooses, default first by `order`.
+Spam link "https://fundlenceglobal.org Fundlence Global" stripped, never migrate, tell the client the old site may be compromised. The Peak testimonial duplicates Tellapur (says "villa"): `hidden: true`. "Elegance" has no matching project: unlinked. 6 of 10 testimonials available. Neptune Glitz Dec 2023: Issue 112 (confirmed by the client). "Jabel Ali": keep client spelling until approved. Address: "confirm". Featured testimonial: client chooses, default first by `order`.
 
 ## Non-negotiables
 - LCP < 2.5s on 4G, CLS < 0.05, INP < 200ms. Lighthouse 90 / 100 / 100 / 100.
