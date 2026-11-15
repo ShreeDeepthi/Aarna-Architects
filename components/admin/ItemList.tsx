@@ -12,8 +12,8 @@ export default function ItemList({ kind, base, items }: { kind: "project" | "tes
             <p className={`font-heading text-[16px] font-medium ${i.hidden ? "text-slate line-through" : "text-ink"}`}>{i.title}</p>
             <p className="text-[13px] capitalize">
               {i.subtitle}
-              <span className="ml-2 border border-line px-1.5 py-0.5 text-[11px] uppercase not-italic tracking-wide">{badge[i.source]}</span>
-              {i.hidden && <span className="ml-2 border border-ink px-1.5 py-0.5 text-[11px] uppercase tracking-wide text-ink">Hidden</span>}
+              <span className="ml-2 border border-line px-1.5 py-0.5 text-[12px] uppercase not-italic tracking-wide">{badge[i.source]}</span>
+              {i.hidden && <span className="ml-2 border border-ink px-1.5 py-0.5 text-[12px] uppercase tracking-wide text-ink">Hidden</span>}
             </p>
           </div>
           <div className="flex flex-wrap items-center">

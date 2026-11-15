@@ -93,11 +93,11 @@ export default function TestimonialEditor({ itemKey, initial, projects }: { item
           <input id="or" type="number" className={inputCls} value={f.order} onChange={(e) => set("order", Number(e.target.value) || 0)} />
         </div>
         <label className="flex min-h-11 items-center gap-3 text-[15px]">
-          <input type="checkbox" className="h-5 w-5" checked={f.featured} onChange={(e) => set("featured", e.target.checked)} />
+          <input type="checkbox" className="h-6 w-6 shrink-0" checked={f.featured} onChange={(e) => set("featured", e.target.checked)} />
           Show as the featured quote on the home page
         </label>
         <label className="flex min-h-11 items-center gap-3 text-[15px]">
-          <input type="checkbox" className="h-5 w-5" checked={f.hidden} onChange={(e) => set("hidden", e.target.checked)} />
+          <input type="checkbox" className="h-6 w-6 shrink-0" checked={f.hidden} onChange={(e) => set("hidden", e.target.checked)} />
           Hide from the website
         </label>
       </div>
