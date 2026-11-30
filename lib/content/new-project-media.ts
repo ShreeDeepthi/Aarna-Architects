@@ -798,5 +798,1512 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
     "layout": "full"
    }
   ]
+ },
+ "aikyam": {
+  "hero": {
+   "kind": "image",
+   "alt": "Living room with rocking chairs, a grey sofa and a timber lattice screen beside a glass-railed stair",
+   "poster": {
+    "src": "/projects/aikyam/03.jpg",
+    "width": 2200,
+    "height": 1467,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAIBAAAwACAgEFAAAAAAAAAAAAAQIDABIEIRETIjFBUf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AHlKMoNWiaME+fpvzFlfg+trW09NQVB6BbMTl2oUALnxkXJo4Q+49qclI//Z"
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Double-height atrium with hanging glass pendants above a pale living area",
+     "poster": {
+      "src": "/projects/aikyam/01.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAv/EACIQAAICAgMAAQUAAAAAAAAAAAECAwQAERIhMRMiI0Fhkf/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AKLEBsBZq783VePxN1/MxLSkFJ3tSBW1vjse5ItpZIvtEq583+MVKbwryCdWI0Dy8B7w1YZRjVUAG9D95bZsSpUZQ5K9fSex7hhhJ//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Staircase with brass-edged panels, a round cane-framed door and a planted corner",
+     "poster": {
+      "src": "/projects/aikyam/02.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgQF/8QAHxAAAgEEAgMAAAAAAAAAAAAAAQIRAAMEEhMhBUGB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwCk53M0bAAezBn7WT5JOW8GBBVWmRSnKxrKYmy21DRMx3Ru+oVCAOqKY//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Pooja niche with framed deity paintings under a hand-painted lotus ceiling, behind a timber lattice",
+     "poster": {
+      "src": "/projects/aikyam/04.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIDBP/EAB4QAAICAgMBAQAAAAAAAAAAAAECAxEABBIxQSEy/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAExESH/2gAMAwEAAhEDEQA/AI1NQNEJGjLrZFXmGxGzbKqEMaHoXedGvDK0NqhIvvnXuSFKSwo/xhd2b9zLC1xiDUWeDk8so+9K1DIl1Y9coULfr03eMYuCqf/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Landing with a glass balustrade, brass and glass pendants and a tall indoor plant",
+     "poster": {
+      "src": "/projects/aikyam/05.jpg",
+      "width": 2200,
+      "height": 1466,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQID/8QAIhAAAgEDAgcAAAAAAAAAAAAAAQIRAAMhBAUSEyIxQVJx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAATH/2gAMAwEAAhEDEQA/AENuZOUUvFT6gDNGb2YuYcp3iDGJrSwAu6uq4HB4+Cq1wDqS/URMTmpuEf/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a pale green headboard set in a floral panelled wall",
+     "poster": {
+      "src": "/projects/aikyam/06.jpg",
+      "width": 2200,
+      "height": 1466,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAP/xAAfEAACAQQCAwAAAAAAAAAAAAABAhEAAwQxEiMhUZH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFhEBAQEAAAAAAAAAAAAAAAAAABES/9oADAMBAAIRAxEAPwB5bsYBwCQIE/aNkMvWWcEGTvfqoYLs1m27GWYSSd0u+iPjNyUHipI8apkr/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a curved grey headboard wall, a wardrobe and an open bookshelf",
+     "poster": {
+      "src": "/projects/aikyam/07.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIFBv/EACAQAAIBBAIDAQAAAAAAAAAAAAECEQADBCESEwUxQYH/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEx/9oADAMBAAIRAxEAPwBcIzjh2YzybZM/aOZdMKA0AnWvdTMa/cQrxciDr9NaDKPd4m92AMVAZTGweQo0yP/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining and living space with a marble table, blue glass pendants and brass-trimmed partitions",
+     "poster": {
+      "src": "/projects/aikyam/08.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgAE/8QAIBAAAgEEAgMBAAAAAAAAAAAAAQMCAAQRIQVBEjJRgf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AJrYJv2pY4RTE68hk9d0OQgi4TIKXIxjuMyPb8p8kBK4bkDUtarJdjFuMZGvtC0sf//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Master bedroom with a timber wall carved with blossom branches and a green lounge chair",
+     "poster": {
+      "src": "/projects/aikyam/09.jpg",
+      "width": 2200,
+      "height": 1466,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQED/8QAIBABAQABAwQDAAAAAAAAAAAAAQIDAAQTBREhYRJRgf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEBAQEAAAAAAAAAAAAAAAABACEx/9oADAMBAAIRAxEAPwCuS2c98hxxk8ie9a4pym6xM/Ix0HeiX796I29N4s5XkbB7/ulOizybqS1ol8CqGiGyeX//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Side garden with frangipani, a stone path and a curved canopy",
+     "poster": {
+      "src": "/projects/aikyam/10.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAIG/8QAIBAAAgEEAgMBAAAAAAAAAAAAAQIDAAQRIQUSExQxYf/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAFhEBAQEAAAAAAAAAAAAAAAAAAREA/9oADAMBAAIRAxEAPwCbbknYeKaWUiQ6CjZpHH3CssqA5Ib6RWdtXYzI5Y9io3mmcdI/usvbTZz+1MYzF3//2Q=="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "apartment-at-cosmos-madhapur": {
+  "hero": {
+   "kind": "image",
+   "alt": "Living room with a grey sofa, round side tables and a scooter sculpture on the wall",
+   "poster": {
+    "src": "/projects/apartment-at-cosmos-madhapur/06.jpg",
+    "width": 2200,
+    "height": 1467,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwIF/8QAIBABAQABBAEFAAAAAAAAAAAAAQIDAAQREjEiI0FCYf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AE2dyVXS5oTiCZfP66O9xn3ONTB7ZNFWHIUfGoiTEk4wg5+pxrZySY9j6Ansdng8r5dTDX//2Q=="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a dark timber wardrobe wall, a white bed and cane pendant lamps",
+     "poster": {
+      "src": "/projects/apartment-at-cosmos-madhapur/01.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAQX/xAAhEAABAwMEAwAAAAAAAAAAAAABAgMRAAQhEhRBUQUxcf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8APD2lrtWrhBU2+F50qjUJ9EdRVi7cZUypCcSciOO/lRHzFolYwrAmlJOzmeKEKv/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedside detail with two cane pendant lamps and a small potted plant",
+     "poster": {
+      "src": "/projects/apartment-at-cosmos-madhapur/02.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQb/xAAkEAABBAIBAgcAAAAAAAAAAAABAAIDEQQSIRMVIjFBUWFxof/EABYBAQEBAAAAAAAAAAAAAAAAAAQCA//EABgRAQEBAQEAAAAAAAAAAAAAAAEAEQIh/9oADAMBAAIRAxEAPwBDI/hVR4JlYXeQBr8S8dzZCNfFz6LZ2a2IACrCF2soLlsHJhgkad30DdCuVf3Q9QyaCyzWtjX3XuhC0Q2jfL//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a built-in window seat, framed prints and a pink bedspread",
+     "poster": {
+      "src": "/projects/apartment-at-cosmos-madhapur/03.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAEF/8QAHBAAAgIDAQEAAAAAAAAAAAAAAQIAEQMEITEF/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABYRAQEBAAAAAAAAAAAAAAAAAAARQf/aAAwDAQACEQMRAD8ARpsmFVZmW2HnZPpbCZEpWFny+ATOzuy6ysDRBFGJdVGuTVkrZJ7B01f/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Entrance foyer with a carved timber cabinet, patterned floor tiles and framed mirrors",
+     "poster": {
+      "src": "/projects/apartment-at-cosmos-madhapur/04.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQT/xAAeEAACAgIDAQEAAAAAAAAAAAABAgMRAAQSEyExYf/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAWEQEBAQAAAAAAAAAAAAAAAAABACH/2gAMAwEAAhEDEQA/AJ9NowJS9IkYvlf7XuNL1yRROnExlTdfKIwrU14XhKNGpUj3zD9vYmiTqjkZUSuIB+YCbMN//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Foyer corner with two chairs on a star-patterned tile floor beneath a timber ceiling",
+     "poster": {
+      "src": "/projects/apartment-at-cosmos-madhapur/05.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwAF/8QAIxAAAgEEAQMFAAAAAAAAAAAAAQIDAAQRISIFQVESMTJScf/EABYBAQEBAAAAAAAAAAAAAAAAAAIDBP/EABcRAAMBAAAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/ADawdWLvz1jPgUN/ZxGHEBMjHwKe66rCJAcMSm1I0CfYisxLpvVGzO+h3P7WdUu4GjxZ5/L7E5zR3U4jUKp2e9VVNLQU/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Entrance passage with carved timber brackets, wall-mounted baskets and a console",
+     "poster": {
+      "src": "/projects/apartment-at-cosmos-madhapur/07.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAIDBQb/xAAhEAACAgMAAAcAAAAAAAAAAAABAgADBBEhEhMiMUKR4f/EABYBAQEBAAAAAAAAAAAAAAAAAAQCA//EABYRAQEBAAAAAAAAAAAAAAAAAAEAMf/aAAwDAQACEQMRAD8Aauupai3CVHQvT9SO+lSvNHccXYNTm0OnmMo2B8v2LkZ9OTjOaiUZQeMPCYYWQlnMWt3vDa9IbZJlraawN6BOvcwhNHaDL//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Guest bedroom with a white panelled headboard wall and warm bedside lights",
+     "poster": {
+      "src": "/projects/apartment-at-cosmos-madhapur/08.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgQF/8QAIBAAAgIBAwUAAAAAAAAAAAAAAQIAAxEFEiETIjFxkf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAEx/9oADAMBAAIRAxEAPwDL0QVrfW7kABW5PuIbaqbwC2/o7e7Cwrp/NP2UI7MyAsSMeMyd0o//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Child room with a loft bed, a ladder and a patterned round rug",
+     "poster": {
+      "src": "/projects/apartment-at-cosmos-madhapur/09.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAgEAACAgIBBQEAAAAAAAAAAAABAgADBBESBRMhMUFx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEWH/2gAMAwEAAhEDEQA/AHqMVErBOhLXxhYnghobazCZan4vz0GHzYjFVbUkm1thvUEJmYmbTXjFEK9864qQdfpkbOrW1WGvKVdD6o9QhFiP/9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "apartment-at-my-home-vihanga": {
+  "hero": {
+   "kind": "image",
+   "alt": "Living area with a timber-framed cane daybed, hexagonal wall shelves and hanging pendants",
+   "poster": {
+    "src": "/projects/apartment-at-my-home-vihanga/01.jpg",
+    "width": 2200,
+    "height": 1467,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAABP/EAB4QAAIBBAMBAAAAAAAAAAAAAAECBAADERITIWEF/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABYRAQEBAAAAAAAAAAAAAAAAABEAIf/aAAwDAQACEQMRAD8ANYYLD5MjXdjnPtMsyILId2IUrkEg0SyouxByANse+qH9KPajxybK6HwmgdJjL//Z"
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Passage with a brick feature wall, hanging planters and a cane chair beside a timber bookshelf",
+     "poster": {
+      "src": "/projects/apartment-at-my-home-vihanga/02.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQMG/8QAIxAAAgEDAwQDAAAAAAAAAAAAAQIDAAQRBRIhExQiMUFhwf/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAWEQEBAQAAAAAAAAAAAAAAAAABACH/2gAMAwEAAhEDEQA/AKyaq73rW0aqNmCWc5BzRV3PJaawx3CNS/lg8EHB/KYaNO6luNo6zAZf59VntajVGgKjBZST980JrM4X/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Shared bedroom with a grey geometric wall and mustard shelves",
+     "poster": {
+      "src": "/projects/apartment-at-my-home-vihanga/03.jpg",
+      "width": 2200,
+      "height": 3298,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAgEAACAQQCAwEAAAAAAAAAAAABAgMABBEhEkExUWGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAQQH/2gAMAwEAAhEDEQA/ANuVEXsYpObjggEbpCW8AnTircRtgR5qeXuVDRnSygjeNeqhqpi4tVkv2WEERoQPrHs1dJbRxCJFhIYNksB+0UU0R//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Master bedroom with a grey upholstered bed, vertical light strips and fabric blinds",
+     "poster": {
+      "src": "/projects/apartment-at-my-home-vihanga/04.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAwQFBv/EACEQAAIBBAEFAQAAAAAAAAAAAAECAwAEESEiBRITIzGh/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABcRAQEBAQAAAAAAAAAAAAAAAAEAAhH/2gAMAwEAAhEDEQA/AAy3i2ssCCX0mJch97xTwa1l5RSxhQBjO+791WZYeQBnJLBNZNUug28Nxa3hmjVyo45HyjMiy9Qv/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Carved console with a planted pot beneath three bird-shaped wall hooks",
+     "poster": {
+      "src": "/projects/apartment-at-my-home-vihanga/05.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAP/xAAfEAABAwQDAQAAAAAAAAAAAAABAgMRAAQSIQUiMVH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AFvtssIzcmNDX2iWpZuFPo9KfI0avzCi3Z5JJByFB4juq4cUe5iTQ0kf/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Timber bookshelf with a staircase and a warm pendant light",
+     "poster": {
+      "src": "/projects/apartment-at-my-home-vihanga/06.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgQFBv/EACIQAAEEAQIHAAAAAAAAAAAAAAECAwQRACExBRITQWGh0f/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAWEQADAAAAAAAAAAAAAAAAAAAAATH/2gAMAwEAAhEDEQA/ADckPCW4FynW0hwigaG/zK8F3neKest3TuRp6zOzVqMmQCdErXXjfGuBrUmbYUbWQFWbvBVFcP/Z"
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "apartment-at-the-peak": {
+  "hero": {
+   "kind": "image",
+   "alt": "Open living and dining space with a dark sectional, linear ceiling lights and glass sliding doors",
+   "poster": {
+    "src": "/projects/apartment-at-the-peak/02.jpg",
+    "width": 2200,
+    "height": 1237,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgMF/8QAIRAAAgICAQQDAAAAAAAAAAAAAQIDEQAEcQUSMjVzkbH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABURAQEAAAAAAAAAAAAAAAAAAAEA/9oADAMBAAIRAxEAPwBwQs/UJkdJWiW+0WL+8nr7jPKIhE4cgUGW65rNHW824ODW9rJ8I/cnWUL/2Q=="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Master bedroom with a grey panelled headboard wall, floor-length curtains and a patterned rug",
+     "poster": {
+      "src": "/projects/apartment-at-the-peak/01.jpg",
+      "width": 2065,
+      "height": 1519,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMEBf/EACAQAAICAgICAwAAAAAAAAAAAAECAxEABBMhEjFBgdH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AMvW35KUySFiWo+R+PvGiZ32BMGLordV6/MvTUicUboehfWDxDXkHGzAEgEdUcMKv//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining area seen through a glass door, with a floral mural and a black dining table",
+     "poster": {
+      "src": "/projects/apartment-at-the-peak/03.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBAX/xAAkEAACAgECBQUAAAAAAAAAAAABAwIRAAQTEiEiMVFBQpGh4f/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAABABH/2gAMAwEAAhEDEQA/AKKTvpgS82Rz3AJfuQbpymO5GUauuidfRxFMnBSqExQvsSPjFm5jkAyHvHVVeo5YTdXgTHSri8A0OxkfPgZj1BSVxCNOBwyErEQOxwwwXCQ1v//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Entrance wall with diagonal grey panels, a timber ceiling and a slim console",
+     "poster": {
+      "src": "/projects/apartment-at-the-peak/04.jpg",
+      "width": 1080,
+      "height": 1920,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMFBP/EACUQAAIBAwIFBQAAAAAAAAAAAAECAwAEERIhBRMUMUEiJFFhcf/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERMQL/2gAMAwEAAhEDEQA/AJskYZlSP1ORv9U5bMwqScliPFbuEDn2xklbUdZGT8YFPukHLb88VFKF+nQhwrpbYxLIXXUWOdvFIdvakMWLDIOTvVadyc1MvAGjbPfHenA0/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Corridor with a timber-slatted ceiling and light lines leading to the living room",
+     "poster": {
+      "src": "/projects/apartment-at-the-peak/05.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAADBf/EACMQAQABAwMDBQAAAAAAAAAAAAECAAMRBCExBRITImFxgeH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARL/2gAMAwEAAhEDEQA/ACW4xczi5j3AjyZD9pNhwTk7QiIbctF6WvnO4juHJ7UrVty3G56cQVYyI87Y+qHJtMdBYkS8jsRjEPnFdKQ3NJcgA7VVVsVj/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Living room with a diagonal-panelled feature wall, beige sofas and a round coffee table",
+     "poster": {
+      "src": "/projects/apartment-at-the-peak/06.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAIhAAAgICAAYDAAAAAAAAAAAAAQIDEQAEBRITISIyMVGR/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABcRAQEBAQAAAAAAAAAAAAAAAAEAAhH/2gAMAwEAAhEDEQA/AM+1tSl/RGlBpqN/uVg2mUL1IzzWD4n4o4NOSu2EHq0hBH2LxfhevFJLTrYquxIwueTG/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Coffee table with an inlaid block-print top beside blue and grey chairs",
+     "poster": {
+      "src": "/projects/apartment-at-the-peak/07.jpg",
+      "width": 2200,
+      "height": 2933,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDBf/EACQQAAEDAwMEAwAAAAAAAAAAAAEAAgMEBRESITETIkGBUXHR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgH/xAAYEQACAwAAAAAAAAAAAAAAAAAAAQIRMf/aAAwDAQACEQMRAD8AhozHSVAmnAlIyOkBsfsq6e4w1gGhnRk4Pdgej+rS6UIL3Pb2k75HHtTW+3maUOlGGA8fKLneiUKw7cg1gNdvlIY2xt0tAAHgIiBT/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Kitchen with beige cabinets, a dark breakfast counter and bar stools",
+     "poster": {
+      "src": "/projects/apartment-at-the-peak/08.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAE/8QAIhAAAQMDAwUAAAAAAAAAAAAAAQIDEQAFIQQSMRMiUmFx/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDU5cQnBaUYMTtgGp7W9RlaAudpEAAzGBzTSm0eCceqEvHayspABkcfaOEr/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Wall-mounted glass planters above a terracotta-red cabinet with flower-shaped handles",
+     "poster": {
+      "src": "/projects/apartment-at-the-peak/09.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwAF/8QAHxAAAgEFAQADAAAAAAAAAAAAAQIAAwQRIUESMWFx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgT/xAAWEQEBAQAAAAAAAAAAAAAAAAAAQUL/2gAMAwEAAhEDEQA/ANeqwRk2fRyFHPjsWg/pwOgj8hVHAJBxCRihZqdTAC4VRwjsBsK6Ob2qTs57vkewp+7mmT3Wh9SlBVOX/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Sofa and coffee tables against the diagonal-panelled wall, with a sculptural pendant light",
+     "poster": {
+      "src": "/projects/apartment-at-the-peak/10.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAID/8QAIRAAAgEDBAMBAAAAAAAAAAAAAQIDAAQREiExQQUTYYH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/ABrMrAnS7DJ30/O/2purlFhHobB7IXfFL8nbxR20sioA+OTvWFhDHLGyyRqwU4GRwKEOv//Z"
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "the-atelier": {
+  "hero": {
+   "kind": "image",
+   "alt": "Reception with a rounded plaster column, red pendant lamps and a pink and violet glass panel",
+   "poster": {
+    "src": "/projects/the-atelier/02.jpg",
+    "width": 2200,
+    "height": 1467,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAH/xAAhEAACAQMDBQAAAAAAAAAAAAABAhEAAwQSFDEhQUJhgf/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAESQf/aAAwDAQACEQMRAD8AXiZCOrtaYOAvRRUtM2zzS0ljzq5HqiYBk6jEnvFOuW0GNmQvgrfZik6Umf/Z"
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Rose-pink passage with an arched mirrored door and a patterned window seat",
+     "poster": {
+      "src": "/projects/the-atelier/01.jpg",
+      "width": 2200,
+      "height": 3299,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgMF/8QAIBAAAQQCAgMBAAAAAAAAAAAAAQACAwQSIRFxEzHBQf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQARIf/aAAwDAQACEQMRAD8A5d2ImwzH9K3kpuixzHGTQ4dFTa3Ozv4mrQLa9YHR8f1AV7IWy4ytxOwfSvPO57WcnTRiEIS0D2//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Meeting room behind a glass partition, with a white table and a row of round pendant lights",
+     "poster": {
+      "src": "/projects/the-atelier/03.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAIBAAAgAGAgMAAAAAAAAAAAAAAQIAAwQREiEFEzFRcf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8Aszin7DlfFjZSY3UNWJ65TJuOjYhdD4fEE8ixNPs+4OoCZbEoSpCX0YQf/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Workstation with grey storage, an arched passage and a patterned tile floor beyond",
+     "poster": {
+      "src": "/projects/the-atelier/04.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAL/xAAfEAABBAICAwAAAAAAAAAAAAABAgMEEQAFQdESIVH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAAMBAAAAAAAAAAAAAAAAAAABIQL/2gAMAwEAAhEDEQA/AF7CTEbaLTMgFPlVKJNHrCNtNLjuLJtST6P3L2kOOlolLSQTzzh2VEQlgE1fWTqCqf/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Pink niche with a small shelf, a hanging lamp and a timber ceiling",
+     "poster": {
+      "src": "/projects/the-atelier/05.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAv/EACUQAAIBAwIFBQAAAAAAAAAAAAECAwAEERIhBRMiMUEUYXGB4f/EABUBAQEAAAAAAAAAAAAAAAAAAAME/8QAGhEAAgIDAAAAAAAAAAAAAAAAAAECESEyQf/aAAwDAQACEQMRAD8A3xC3hW4eFzhVfp39v2nLO3iigkWBtQYFifraluIurXSM+24Jz56RVC10mOVlIIK+PiiayUR1sT9Ol8ebPnVtgA4A2xVCC3SC2k0au3cnNFFIwVw//9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "guest-house-at-tirumala": {
+  "hero": {
+   "kind": "image",
+   "alt": "Living room with cream sofas, purple armchairs and a marble coffee table",
+   "poster": {
+    "src": "/projects/guest-house-at-tirumala/04.jpg",
+    "width": 2200,
+    "height": 1650,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAL/xAAeEAACAgMAAwEAAAAAAAAAAAABAgMRAAQSEyExgf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFhEAAwAAAAAAAAAAAAAAAAAAAAEh/9oADAMBAAIRAxEAPwC4NhbijV0boMb765o/PWIWVZNtImkXxcFifgu/QvA6GsraiMrNG7gWyGjiZdaoSWmldgLBZr/MKFdP/9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a deep blue quilted headboard, panelled timber wall and a circular chandelier",
+     "poster": {
+      "src": "/projects/guest-house-at-tirumala/01.jpg",
+      "width": 2200,
+      "height": 2933,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFAgT/xAAjEAACAgIBAgcAAAAAAAAAAAABAgMRAAQFIZISEyIxMkFR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAABADFR/9oADAMBAAIRAxEAPwDuWVUHzTuGZknVh0de7IEulJKKiU17ksKxcelND6HjLX1BUXhQ2Ryq8lyskW7LH5aMEahf5itPmZjtxIsaL4nCmr+zhhlEKYt//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Entrance lobby with a geometric patterned ceiling, a black arched console and a wall of small niches",
+     "poster": {
+      "src": "/projects/guest-house-at-tirumala/02.jpg",
+      "width": 2200,
+      "height": 2933,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAIhAAAgICAAYDAAAAAAAAAAAAAQIDBAARBRMhMUFhEiIj/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAFREBAQAAAAAAAAAAAAAAAAAAAQD/2gAMAwEAAhEDEQA/AF3IDAGVQeW3VfXrM0EMk0nxUfY+T2Ax1a0I+HM09tomaQBXO28bIybFsDhyPBbaVlkYFxtT22BmQlu1FWgsD9YImUHYUoNDpl7FOvFGOXBGo3sqEGj0wwxKb//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining room with a dark table, mirrored panels and sheer curtains",
+     "poster": {
+      "src": "/projects/guest-house-at-tirumala/03.jpg",
+      "width": 2200,
+      "height": 1650,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAHhAAAgIDAQADAAAAAAAAAAAAAQIDEQAEIRIyQVH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFhEBAQEAAAAAAAAAAAAAAAAAAQAC/9oADAMBAAIRAxEAPwC+zEsGvLKs3oxqSFPL+szSbENIBIrFh2j8T+HD9+IPtS9ZQz9CmgbxiKGJ1X1GpIFA13D0kgN//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a palm-leaf wall covering, a bed and a grey armchair",
+     "poster": {
+      "src": "/projects/guest-house-at-tirumala/05.jpg",
+      "width": 2200,
+      "height": 2933,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAiEAACAQQCAQUAAAAAAAAAAAABAgMABBESIWExBTJBccH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwByGdWXBaTx3RbSG5mn29sI1Uffk0tFa3OjhJRjTKg/BH5UvRTIVvHnGhkwVBBGeKmKquxmcXka5JVgQQT1Wk+JVKOox1xRRTBX/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom corner with a leather bench, an arched passage and palm-leaf wallpaper",
+     "poster": {
+      "src": "/projects/guest-house-at-tirumala/06.jpg",
+      "width": 2200,
+      "height": 1650,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAE/8QAHxAAAgEEAgMAAAAAAAAAAAAAAQIDAAQREiFBMTJx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAATH/2gAMAwEAAhEDEQA/AG3gkL53XQn1KdfaHvnSK5WI5bGNB55xVqZr5zJI7ayZUFuBWwxI7GVxs7dmpumP/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Entrance with textured panelled walls and two potted plants on a timber floor",
+     "poster": {
+      "src": "/projects/guest-house-at-tirumala/07.jpg",
+      "width": 2200,
+      "height": 2933,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgMF/8QAIRAAAgEEAgIDAAAAAAAAAAAAAQIDAAUREgQhIjFBUdH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAL/xAAZEQACAwEAAAAAAAAAAAAAAAAAAQIRIRL/2gAMAwEAAhEDEQA/AIvM54k41B79HOKd40byRI5ZhsM1hfIlfQMdndvHr4zTlqbeJ1yojjYqo+qzzpWcq5yGfnlXHUR1X9q8BCqQFHuiijk3YsVh/9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "villa-residence-at-oorjita-istana": {
+  "hero": {
+   "kind": "image",
+   "alt": "Arched windows opening onto a planted terrace",
+   "poster": {
+    "src": "/projects/villa-residence-at-oorjita-istana/02.jpg",
+    "width": 2200,
+    "height": 1491,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAwT/xAAjEAACAQIEBwAAAAAAAAAAAAABAgMAEQQSEyEUIkJRYaHR/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwBcktkGuiAqGAMQNgT3oE1ZZMpxS9O2kN7rc/KYuwWMA7FQPdSGR+IdL8oWM282owq//9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bar with a gold cabinet, open shelves and tall arched windows",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/01.jpg",
+      "width": 2200,
+      "height": 2600,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAATABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFA//EACAQAAICAgICAwAAAAAAAAAAAAECAAMEEQUSIVEiMUH/xAAVAQEBAAAAAAAAAAAAAAAAAAADAv/EABgRAQEAAwAAAAAAAAAAAAAAAAABESFR/9oADAMBAAIRAxEAPwB7kM6zDuNddaMNA/IkHzJSV28nebLVVETxoGNZuTXby1wYl1RV69fc3oNKWuK+wLa2G9wrd4JOoBYjIYg/glDGJfsWJ3r7hCKh/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bar and arched windows in afternoon light",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/03.jpg",
+      "width": 2200,
+      "height": 3063,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAQX/xAAjEAACAQMDBAMAAAAAAAAAAAABAgMABBESITEFFEHRIjIz/8QAFQEBAQAAAAAAAAAAAAAAAAAAAwL/xAAXEQEBAQEAAAAAAAAAAAAAAAABABEC/9oADAMBAAIRAxEAPwBCdTEQw8OceVNLlF5ffjC6oULjxlRyc10LSyhurbIARnypPJBBO9VanESJDIQUtyhOnO3mhOhkyii6tNGPjBGN8/c+qzudYbXEd1PEh9UUUgUbf//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining table below a long string of pearl-like pendants and a blossom mural",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/04.jpg",
+      "width": 2200,
+      "height": 3167,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUDBAb/xAAkEAACAQMDAwUAAAAAAAAAAAABAhEAAwQFEiEiUXETMTJhgf/EABYBAQEBAAAAAAAAAAAAAAAAAAECA//EABYRAQEBAAAAAAAAAAAAAAAAAAABMf/aAAwDAQACEQMRAD8AaWdUXIu7rSO/UFmI4Pmp8RgwYxEE1nNG9cZALhlTcJY+55pxp90PZciR1Ec8Gs4ZijrDDFXHFssgdTuuD5ePr8pZjas1obbrsQs7XIkx2PeiiqL/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining table with leather chairs against a tall blossom mural and glass wall",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/05.jpg",
+      "width": 2200,
+      "height": 3297,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUCBv/EACMQAAIBAwMEAwAAAAAAAAAAAAECAwAEEQUhMRITcYEyUdH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABEUH/2gAMAwEAAhEDEQA/ALjXKSKA0UsRyPmux9jal5ZpMOpcK4HP35qDYanI8bLM5xlSB7q6bhJAehw2OcVMunjl9X0xkmZrePtnPCbDHis2c7wylnGXxg/tKUF//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Console with a brass base and round mirrors beside an orange lounge chair",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/06.jpg",
+      "width": 2200,
+      "height": 2887,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAv/EACIQAAICAgEDBQAAAAAAAAAAAAECAxEABCEFEjETQVFhcf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8Api3Fl1hNdKfFijmYVR5C8bCpOa+SPfFRDVg6RA+0WRO56ZRdm/FfmN1dxO1H01Yxm1BHFfeCko3IYJNVYWhHphrABPBxegkOlLUcVrR4LE4YYTf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Orange lounge chair and ottoman on a blue-patterned rug by a garden window",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/07.jpg",
+      "width": 2200,
+      "height": 3125,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQBAgP/xAAhEAACAgICAQUAAAAAAAAAAAABAgMEABEhUYESEyIjQv/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AGKEEtmxIhnKKiggekHeTdhZK8jR2gzp+Qg713icdt/vNZisvA8A85SuZV9yWc/ExlSwIIPPA4zPV5WsViUuEgGh2Ts6849Zhlr1JS7KVfjSjQB31hhhacf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Living area with orange leather sofas against a grey plaster wall",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/08.jpg",
+      "width": 2200,
+      "height": 3095,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFAv/EACIQAAEEAgICAwEAAAAAAAAAAAECAwQRABIFITFREyJBUv/EABUBAQEAAAAAAAAAAAAAAAAAAAMC/8QAGREBAQADAQAAAAAAAAAAAAAAAQACMUES/9oADAMBAAIRAxEAPwBtuNM77XX99jMca5JkvqI+O1Gia78dAehiXpIfhFBbKCaNfuJ47kEQY7iBTjm/QCqoVhORyTxkco7ciRsPskj0RYyu1xjs9CVvuNpSPGiAMMMRA1QK7v/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a white brick wall, a grey bed and open shelving",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/09.jpg",
+      "width": 2200,
+      "height": 3177,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAmEAABAwMDAgcAAAAAAAAAAAABAAMRAgQhBRITIkEUMVFicZGh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwChaPc7vHtyBJIMhdn2QAcJa1uj4l16hhyoVQJ2kDz+Fl3WmKgekyOx9c4/FKkR3X3zPCNnuJkpJ/ULu+xW5094AAP0hCQ//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Sage-green kitchen with a dining nook and a timber-edged staircase",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/10.jpg",
+      "width": 2200,
+      "height": 2608,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAATABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAwUG/8QAIhAAAgEEAQQDAAAAAAAAAAAAAQIDAAQRIRIFEzFBUXGB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwC+PqYdmR1JGTo71TVtdQOqhGZg3gNnX7WDcdy9kkMakFsglRoYNTHfvGLe1miYhBxyPRJG6BOglRUTgqgL8CkZoYzxJRSfqiihTf/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining area seen past a striped ottoman, with amber glass pendants overhead",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/11.jpg",
+      "width": 2200,
+      "height": 3098,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgUG/8QAIxAAAgEEAQMFAAAAAAAAAAAAAQMCAAQRIUEFEhMiJDFhgf/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAABABEx/9oADAMBAAIRAxEAPwBxVh7Uu2AI5zwd1WFktsiWic4jjOo/lNI6paoUq2Y2IZgek/Z1UKu02hmx8xEdxAzWYY9rW5jzXU2GUGYwdb+K1FN89tJNwmM87B7ucUUUTy//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a heart-shaped timber headboard and a patterned wall panel",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/12.jpg",
+      "width": 2200,
+      "height": 3201,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIEBf/EAB0QAAICAwEBAQAAAAAAAAAAAAECAAMEESExEhT/xAAVAQEBAAAAAAAAAAAAAAAAAAAAA//EABURAQEAAAAAAAAAAAAAAAAAAAAh/9oADAMBAAIRAxEAPwDecG56yF+kJHvupbYuQK9MGcjoMWZYrsKlm3s8XvJSZQsIH0d70QZKK1ysW+6lmH50uJ2Szt0y7bL8gKTSlLJ41beiIgf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a heart-shaped timber headboard and a pink ceiling",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/13.jpg",
+      "width": 2200,
+      "height": 3201,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIEBf/EAB0QAAICAwEBAQAAAAAAAAAAAAECAAMEESExEhT/xAAVAQEBAAAAAAAAAAAAAAAAAAAAA//EABURAQEAAAAAAAAAAAAAAAAAAAAh/9oADAMBAAIRAxEAPwDecG56yF+kJHvupbYuQK9MGcjoMWZYrsKlm3s8XvJSZQsIH0d70QZKK1ysW+6lmH50uJ2Szt0y7bL8gKTSlLJ41beiIgf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Timber lattice screen with a swan motif and a pooja niche",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/14.jpg",
+      "width": 2200,
+      "height": 2966,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACEQAAICAgICAwEAAAAAAAAAAAECAxEABBIhMYFBUWHB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQP/xAAXEQEBAQEAAAAAAAAAAAAAAAABABFB/9oADAMBAAIRAxEAPwB67r6sEKhVK8Lsj9OVjdVpUCAtHJGzeKPRA/uZsis8MZ42oiFn4HZ849HU7MIiEZAieggNVa/fvJC7VQws+DeUwqrxAnjRPnrKoNqNdhJAh6Rh6NYYY9jl/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Living room with pink sofas, a striped bench and arched windows",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/15.jpg",
+      "width": 2200,
+      "height": 2988,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAACBf/EACMQAAIBBAEDBQAAAAAAAAAAAAECAwAEESETBRJxFCIxMrH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwBthcSGNhOna0f2J0PNKzyhWXBU/BBzRGd+WdBAzpIgGSCARje63ZXQzxRxYiiAz3N7hn9oQ8crqd9c+rJhkKYUAgHGdUS3uzyM12hl1plcqy+DVVTB/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Pivoting textured door beside open shelving and a lift",
+     "poster": {
+      "src": "/projects/villa-residence-at-oorjita-istana/16.jpg",
+      "width": 2200,
+      "height": 3096,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQDBQb/xAAlEAABAgUDBAMAAAAAAAAAAAABAgMABBEhMQUSExQiJDJBUWH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwBrrHW5Nb6jUpz+3pD7LwWwhxdEgoCiTgWism1iU0l1XvsNe4VreJnXKaKSklPjAg/VhEzZ52emHJZTKeNCD8AYvDg1B1xnhO3bxhOM2EEEKC//2Q=="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "tile-box": {
+  "hero": {
+   "kind": "image",
+   "alt": "Showroom staircase with a seated figure, built-in tile display shelves and a timber floor",
+   "poster": {
+    "src": "/projects/tile-box/02.jpg",
+    "width": 2200,
+    "height": 1467,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQP/xAAhEAACAQMDBQAAAAAAAAAAAAABAgMABBESIWEUMUFRsf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhEDEQA/AB+nQKjo7SZ3YFe1IxLGkJMEsglKnUNI++qlAxaNQTkAbcU7bKDYzEgZEZ8cUBWaGb//2Q=="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Entrance passage between a grey textured wall and a green creeper screen",
+     "poster": {
+      "src": "/projects/tile-box/01.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAQL/xAAkEAACAQQABQUAAAAAAAAAAAABAwIABBEhEhMUQXEiMkJRgf/EABYBAQEBAAAAAAAAAAAAAAAAAAEAAv/EABgRAQADAQAAAAAAAAAAAAAAAAACEUEh/9oADAMBAAIRAxEAPwDFWLHILovXyx7hL4VLkqHVRCyJryCDjAP5VdDpIt5Qwcslrh7ds0o+AlfGROuZ4+6zfTRm2HGnedE1xKAU1Mo59U958GiiqeGGv//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Seated sculpture on a tiled staircase beside a display wall of tile samples",
+     "poster": {
+      "src": "/projects/tile-box/03.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAE/8QAIhAAAgEEAgEFAAAAAAAAAAAAAQIDAAQRMRIhBRMUMlGh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAYEQADAQEAAAAAAAAAAAAAAAAAAhEBIf/aAAwDAQACEQMRAD8AHhuV9YBQE5bbORT8VhFLFCS3bJljjZrBc+3aRXEfBI+/iO6X8fwe1iK6Ax+1GSldgAzF4zyOz3Wq3nkQWwVsBSxx97qqpcEP/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Seated sculpture on the staircase beneath woven-cane ceiling panels",
+     "poster": {
+      "src": "/projects/tile-box/04.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUCAwT/xAAhEAACAgICAQUAAAAAAAAAAAABAgARAwQSQSEUIjFRYf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/EABcRAQADAAAAAAAAAAAAAAAAAAABAzH/2gAMAwEAAhEDEQA/AE2PWbI4RHKhmofkl6K2IZcjPZUMR4sfUu18qollhzBuu7jDWyJuAckxgg+6x5MEnBTiPJQ3xXXU26RKgkGrazCEyzFXr//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bathroom display in a steel-framed glass cube, with an orange vanity and a round mirror",
+     "poster": {
+      "src": "/projects/tile-box/05.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAP/xAAeEAACAgMAAwEAAAAAAAAAAAABAgMRABIhBDJRgf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAWEQADAAAAAAAAAAAAAAAAAAAAIUH/2gAMAwEAAhEDEQA/AAeVH4xnkeFysXdQwvtDl4l4QYlQSIGVNyCtGvuWMahCoUV8xMvY9D661+YVjEf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Pooja and lounge display cube with a magenta chair, black marble and brass details",
+     "poster": {
+      "src": "/projects/tile-box/06.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAD/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQREiExUQUiQf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEBAQEAAAAAAAAAAAAAAAABACEi/9oADAMBAAIRAxEAPwA+NIIywmCZU7KUPsKzhW3mulV41jjYncAHv5TUttCzozJk6eST3VB4611BxEAxOcgnmimyHm//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Large painted-tile panels beside a framed bathroom display",
+     "poster": {
+      "src": "/projects/tile-box/07.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAIF/8QAHhAAAgICAgMAAAAAAAAAAAAAAQIDEQAEBRNBUWH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAERIf/aAAwDAQACEQMRAD8AhBx3VIZIacuGDq1GvIzPaLX7JSZHVDZj++sZDrxGJWKAkrdnDcmoTWikUU7CicMcFlP/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Blue-tiled counter inside a steel-framed display cube",
+     "poster": {
+      "src": "/projects/tile-box/09.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAMF/8QAHhAAAwACAgMBAAAAAAAAAAAAAQIDAARBYRIicYH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABYRAQEBAAAAAAAAAAAAAAAAAAABEf/aAAwDAQACEQMRAD8ABtastaxM60EA3K9ZKGlO6vXyKoDwOP3FIxfYAYkjvNEoqz9VA+ZNpx//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Display cube with a magenta chair, a brass console and a green patterned ceiling",
+     "poster": {
+      "src": "/projects/tile-box/10.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBf/EACAQAAICAgICAwAAAAAAAAAAAAECAxEABAUhE7ESIoH/xAAVAQEBAAAAAAAAAAAAAAAAAAACAf/EABcRAQEBAQAAAAAAAAAAAAAAAAEAIUH/2gAMAwEAAhEDEQA/AJNKCyUkDAACiVxJoAz+DWLlj2bFAZZyO8INnxCeWX5AGQqe7rodYugS4hZmF0CWF3VdX6wYM3QsEzMisVqwvvN3gnJje6P0UfmGGXseX//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Courtyard with a blue-tiled pool and stepping stones, seen from the staircase",
+     "poster": {
+      "src": "/projects/tile-box/11.jpg",
+      "width": 2048,
+      "height": 1364,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgQF/8QAIRAAAgEDBQADAAAAAAAAAAAAAQIDAAQRBRIhMUFRUnH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABgRAQEAAwAAAAAAAAAAAAAAAAIAERJx/9oADAMBAAIRAxEAPwDVF5JHEki2piDybCGbBVftz2KhuNSupgqyXACNw0ax7Rj4z751SMKsi4kUMD4RRfX7eKGYiNAoBBGP2knNDevL/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Blue-tiled counter within a black steel frame on a patterned floor",
+     "poster": {
+      "src": "/projects/tile-box/12.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAMF/8QAHhAAAwEAAgIDAAAAAAAAAAAAAQIDEQAEEiJRceH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABYRAQEBAAAAAAAAAAAAAAAAAAAhMf/aAAwDAQACEQMRAD8ANXr9eUVoexobfUpig7wbwlWZebhCBpUDRnz+c3x15NAeSA/fImaSkFRQoB3M5O0v/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Wall of patterned encaustic tiles beside a framed display with black marble",
+     "poster": {
+      "src": "/projects/tile-box/13.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAEF/8QAIBAAAgICAQUBAAAAAAAAAAAAAQIDBAARMQYUIUFCUf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFhEBAQEAAAAAAAAAAAAAAAAAAREA/9oADAMBAAIRAxEAPwDMor3FhY5HZVA+V48Y2URS14VVSQisCSeTs4Tp9QbMm/S/uS7I8dnSMQCp2BkLDNm//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Showroom aisle with a magenta chair and brass console inside a glass cube",
+     "poster": {
+      "src": "/projects/tile-box/14.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAIF/8QAIhAAAgEEAQQDAAAAAAAAAAAAAQIDAAQREiEFExQxQlHw/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABYRAQEBAAAAAAAAAAAAAAAAAAEAIf/aAAwDAQACEQMRAD8Ag2VrcyuIZdSAdgEzjj8KJezJLjsPquBs4TJHFJ6Io8V3+TZ2P37rBlULDsvDZ9iikhy//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Round-mirror vanity display with terrazzo walls and a green ceiling",
+     "poster": {
+      "src": "/projects/tile-box/15.jpg",
+      "width": 2200,
+      "height": 3298,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAhEAACAQQCAgMAAAAAAAAAAAABAgMAERIhBDEiUaHB4f/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAGBEBAQADAAAAAAAAAAAAAAAAAQARIUH/2gAMAwEAAhEDEQA/AOLGVcnSb3tadGqBxksZA3a3dVmRcoi0ai0Xq2X7WoOQLsERV8ALEd77oq8qAbalIFlVByIHOAsMXAt80uTiIrgwQyAm22cH7oopRzf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "White marble bathroom display with a blue vanity",
+     "poster": {
+      "src": "/projects/tile-box/16.jpg",
+      "width": 2200,
+      "height": 3298,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFBP/EACAQAAMAAgICAwEAAAAAAAAAAAECAwAEESESEyIyM1H/xAAVAQEBAAAAAAAAAAAAAAAAAAACAf/EABcRAQEBAQAAAAAAAAAAAAAAAAEAEiL/2gAMAwEAAhEDEQA/AJWtODD5qwb+84za0IRA8UJJ76bKGvpos0oJTf2qGClfqMQ6abJSi9GM+XCHtu+8JpZchU9LxlOYeJZlXj9OjmbajAzsNfX9bUUqeacjDDKML//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Lounge area with sloped tile display walls and a timber and plant seating island",
+     "poster": {
+      "src": "/projects/tile-box/17.jpg",
+      "width": 2200,
+      "height": 1468,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAED/8QAIBAAAwABBAIDAAAAAAAAAAAAAQIDAAQREhMhMUFRgf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAQRH/2gAMAwEAAhEDEQA/ACanTTnHshNewHyvvl+ZX0kRMXqwDc1VVE9gfvY4+MJNyZkBZvZPzmg0kHms2mvBW3AHjY4bpR//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Counter with a brass-edged top, blue fluted front and hanging brass leaf lights",
+     "poster": {
+      "src": "/projects/tile-box/18.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBv/EACMQAAIBBAIABwAAAAAAAAAAAAECAwAEERIhMSIyYYGRsdH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAgT/xAAYEQEBAQEBAAAAAAAAAAAAAAACACEBEf/aAAwDAQACEQMRAD8ARDLblyHTVj3js+35Srlw4YxpIqK3C8/NWXCQrOrySjfbcArx1junPcRxeVkZ3bGFBJxRE77X1ZZ4yu8uzsWPqapg8V1CuTjcfdFFaBA7/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Pooja display with a magenta chair, a small shrine and a patterned tile floor",
+     "poster": {
+      "src": "/projects/tile-box/19.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAv/EACIQAAICAQMEAwAAAAAAAAAAAAECAxEABBMhBRIjMUJSYf/EABYBAQEBAAAAAAAAAAAAAAAAAAMBAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABAhEhMv/aAAwDAQACEQMRAD8ARptQUnYM3pfpd5jWTeZgGDWB8ecU/UpZ4JQVVd1xdD2QTzkRXdMhsWKBFcn9GE5ToWXWcLI0UydpUEACgcj6hGItSNu17ls4YZpemTclH//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Teardrop-shaped niche holding a small idol, set into a grey wall beside timber-effect tiles",
+     "poster": {
+      "src": "/projects/tile-box/20.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIDBP/EACUQAAIBAwIFBQAAAAAAAAAAAAECAwAEEQUiEhMUMYEhQWGR0f/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERMiH/2gAMAwEAAhEDEQA/AFurcdHFKThVHr9mtmklbR5eZJkEDdjOe9SuiFsY0fIJI7ef2k02WF5CsqgoqhQD8ZodG5CF67NccBO1VBA8Vls2KswB96KKK0V5P//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Staircase of slate tiles leading up to wall displays and a seated sculpture",
+     "poster": {
+      "src": "/projects/tile-box/21.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQABA//EACMQAAICAgECBwAAAAAAAAAAAAECABEDBBIxYRMVIUFRcYH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAExAv/aAAwDAQACEQMRAD8AJx4SgchQ4PoLmjURgApYMRdEdfz2nXX2mwEEKGBN2R2qLtzcMExXjdgx4AfEEY6gLXUeC12a6CJpkby7E4NHt9ylFqBzT//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Entry corridor with a timber floor and a checkered tile wall",
+     "poster": {
+      "src": "/projects/tile-box/22.jpg",
+      "width": 2200,
+      "height": 2750,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFBP/EACIQAAICAgAGAwAAAAAAAAAAAAECAxEABAUSEyExMiJBUf/EABYBAQEBAAAAAAAAAAAAAAAAAAMAAf/EABgRAQADAQAAAAAAAAAAAAAAAAACESEx/9oADAMBAAIRAxEAPwCTNr9SZegA3Ot/MUcfwzXKo5YCyfrG8NhafZWNGb1o0PPnG6SGNXU0CCPGVsrGnTcwcpjoUPzJwkYbnY+1g4YYUSy4/9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "villa-at-madinaguda": {
+  "hero": {
+   "kind": "image",
+   "alt": "Bedroom wrapped in green timber with a floating white bed and a sliding wardrobe",
+   "poster": {
+    "src": "/projects/villa-at-madinaguda/02.jpg",
+    "width": 2048,
+    "height": 1424,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAIhAAAwACAAUFAAAAAAAAAAAAAQIDAAQSExQhIjFRYXGB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAXEQEAAwAAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwBX19+t6OLU6fmMBwv3Cj2GBs6aifOndmAb0Y9/rL9eMqbycU08D4gKAB+DNrcjKmq4easPkZEaaf/Z"
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Courtyard seen through carved timber columns, with a red and yellow floral floor",
+     "poster": {
+      "src": "/projects/villa-at-madinaguda/01.jpg",
+      "width": 514,
+      "height": 768,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAYCBAX/xAAhEAACAQQCAgMAAAAAAAAAAAABAgMABAURITESQSIycf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAGBEAAgMAAAAAAAAAAAAAAAAAAAEREzH/2gAMAwEAAhEDEQA/AFBIWf6q7fik0NA6AFkcA+ypFOeLurmK1uWhaIRiSVgSo2zb6791QzGXvZbZEcp8XDcRgaIbg0ZFBn4+a5VXZJggLNsEd7qF/JIU2z+WiKKKrWtBY8P/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Light well with beams of daylight falling on a stone wall and a small brass figure",
+     "poster": {
+      "src": "/projects/villa-at-madinaguda/03.jpg",
+      "width": 2048,
+      "height": 1363,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgQF/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQRBRIhMRNBcf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AMTSLqS0u/JFgttIAI4NLXbp7q5geTGWiBIHXZqGB2RiVJBx6o3Ts0sZYknYOT9NSD//2Q=="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "villa-at-myspace-courtyard": {
+  "hero": {
+   "kind": "image",
+   "alt": "Marble-floored entrance hall at night with the staircase, leaf discs and a circular light",
+   "poster": {
+    "src": "/projects/villa-at-myspace-courtyard/07.jpg",
+    "width": 2200,
+    "height": 1650,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQQFBv/EACEQAAIBAwMFAAAAAAAAAAAAAAECAwARIQQFURMjMUFh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8AMUsG4RvcBCmcH5zSwPVXsqAg9jNUNcqQQskMSIp4Wsy6+CCVNwcG1ShV/9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Staircase with black vertical balusters, leaf motif discs and a timber bench",
+     "poster": {
+      "src": "/projects/villa-at-myspace-courtyard/01.jpg",
+      "width": 2200,
+      "height": 3911,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAgMFAQT/xAAmEAABBAEDAQkAAAAAAAAAAAABAAIDEQQSIjETBQYhQWGBkbHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AGHJyms1ulk0XV+SyDNmlmjj6z93hd8pAa+fYHO0A3pPAVDCxWQTMddk2L9lguCHtjDiJunelmvpFJ3igMjXDpmuNxH4pzsSAE1GPhCMSA1cTeUxV//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Hallway with a large curved handle on a timber door, leading to a marble corridor",
+     "poster": {
+      "src": "/projects/villa-at-myspace-courtyard/02.jpg",
+      "width": 2200,
+      "height": 3911,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABgX/xAAkEAEAAQMDAgcAAAAAAAAAAAABAgARIQMEQQVREhMUImGxwf/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AI+0nNVhLwkcD80rbAK5bUZ6fpnpx5z90kY33ASAzAx2f2oUObaXl3CLKMm5bh7UoJR1NWGcRY3ofpSSAjl5pLtvbpAcl1pR/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "View down the staircase with leaf discs between the balusters and a timber bench below",
+     "poster": {
+      "src": "/projects/villa-at-myspace-courtyard/03.jpg",
+      "width": 2200,
+      "height": 3911,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMEBf/EACYQAAIBAwMEAQUAAAAAAAAAAAECAwAEERMhQRIiYXEUMmKBweH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBKRZPemo/MQwQPZ4ojaiPTWRQFckiOPZR5PJ/lWRFUQKAABwOPxSjNC0oKsNQ9o7hWCx0YzxxfIvlhb6j1sWDDjtA/dMu7JY83FpMWdd3Kp0qB9o8c+6uFvEEC6anBxvRw3BF1LaaaGLoJyc53HulP/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Cluster of amber stone pendant lights hanging from a timber-slatted ceiling",
+     "poster": {
+      "src": "/projects/villa-at-myspace-courtyard/04.jpg",
+      "width": 2200,
+      "height": 3911,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQMG/8QAJBAAAgEEAQIHAAAAAAAAAAAAAQIRAAMEIQUSsRMxU2FxcvD/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABgRAQEBAQEAAAAAAAAAAAAAAAEAEhEx/9oADAMBAAIRAxEAPwCmN0oCr6K+YP72FDcsnXfkbAECmMrFdrzFFMnUCjcxHKKPDKhVA2ZmontRtG14o5JgLuaI5MmQwdWVwCI+KTvbRvqe1AXzFu3Hpr2p4B7HV//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Empty hall with a curved ring of ceiling light and a grey plank floor",
+     "poster": {
+      "src": "/projects/villa-at-myspace-courtyard/05.jpg",
+      "width": 2200,
+      "height": 1650,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAgP/xAAgEAABBAICAwEAAAAAAAAAAAADAQIREgAEEyEFIjFx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AHouYfYXXQVXMmxK+q/i5PzI11OJvI1ykmvfaRgZuFBDRxEL9yRnuOKxFlbRhJ//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Double-height entrance with a timber screen, a round door and a staircase",
+     "poster": {
+      "src": "/projects/villa-at-myspace-courtyard/06.jpg",
+      "width": 2200,
+      "height": 2933,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUCAwT/xAAgEAACAQQCAwEAAAAAAAAAAAABAgMABBExEkETIVGB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwBgUByN/BWG0tyrE3DCBCo2w3TNfIEKyrzwxwc9fKVWtq6LyniErjSo64B/TWcVV011JLcrCDwzthuohgqAIoCjo+6KKDf/2Q=="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "villa-at-sainikpuri": {
+  "hero": {
+   "kind": "image",
+   "alt": "White house with terraces, a perforated screen and a patterned gate",
+   "poster": {
+    "src": "/projects/villa-at-sainikpuri/01.jpg",
+    "width": 1200,
+    "height": 800,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIEBf/EACIQAAICAQMEAwAAAAAAAAAAAAECAxESAAQhBRMUQSQxkf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAECEv/aAAwDAQACEQMRAD8AMQ3w2qkq6yLeQeBmsevrnVfU9zDtOlxSPD8goMkUEc17vWR5ExWE96S0QYnI8ad5GnvvESUOMxdfuoqoZR//2Q=="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Living room with a low white table, cream sofas and a framed panel on the wall",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/02.jpg",
+      "width": 667,
+      "height": 1000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAwACBf/EACEQAAICAgEEAwAAAAAAAAAAAAECAxEABCESE0FRFFJh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AEZ7hSPthSt21cnMhIghLtz9QPGMk0QNSLbX6vB2NhIonkZGqvC5DFXPSEbULCJ2idTYPu8ZNGTpHyNmR/xTQyyxtGP/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Pooja niche with a red panel, framed deities and a brass lamp",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/03.jpg",
+      "width": 667,
+      "height": 1000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAQX/xAAiEAACAQQCAQUAAAAAAAAAAAABAgMABBEhBTETEiRBUYH/xAAVAQEBAAAAAAAAAAAAAAAAAAABA//EABURAQEAAAAAAAAAAAAAAAAAAABB/9oADAMBAAIRAxEAPwBCPMkCu7AgA+s463VSXKXdoyM3kCsN5zUMkrrYSorMfIvQFL4wlbSRTomTr8qakdrjY/aKJAwIJ+SK2ezMr4BIUbDHHf0RRRQH/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining table and kitchen beside sliding glass doors that open to a pool",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/04.jpg",
+      "width": 1200,
+      "height": 800,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAABf/EACAQAQABBAICAwAAAAAAAAAAAAECAAMRIQQSBVEUYYH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABcRAAMBAAAAAAAAAAAAAAAAAAABAiH/2gAMAwEAAhEDEQA/AEZW1jJMTvYCDETPvLRvN+VC3LvaZOjrGWXdK+XA41pNIuE/KMsrIv8AZXfv6qdrRSf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Living area at the foot of a glass-railed staircase, with grey sofas and a red chair",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/05.jpg",
+      "width": 1200,
+      "height": 800,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBv/EAB4QAAICAgMBAQAAAAAAAAAAAAEDAiEABBEiMRKB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8ANbdDFkl8QD5CNn9OXKcljowE/rrzIEcXXAzMtiEbToq6iJq/KxiN3ZgQItkKycN//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Living room beneath a green leaf-patterned wall and a glass-railed stair",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/06.jpg",
+      "width": 667,
+      "height": 1000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAf/EACMQAAICAgECBwAAAAAAAAAAAAECAxEAEgRBUQUTFDFhgaH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAYEQADAQEAAAAAAAAAAAAAAAAAARECIf/aAAwDAQACEQMRAD8AYnIQULXvYrNSfaGibGK83xKRpNRq8JSyaog3h6iOPVAyWfYsa/MhoQhnmszHyRIG2tSvfoMu8bjHlRBJYnh5CrZ2XZG++h+MMMXpo8qH/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bathroom with a glass shower, teal tiles and a white vanity",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/07.jpg",
+      "width": 667,
+      "height": 1000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAiEAACAgIBAwUAAAAAAAAAAAABAgADERIEITFBEyJRYcH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAABABH/2gAMAwEAAhEDEQA/ANK119dKtACyE7fYgQXpC6Lkdtn/ACL8xXXl0vqdCpGR4lTXuuAoBw/uJ8LBKndzaVuWpwTjqxA7fEZs4dRCu4JIOw64hCSYFg6t/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a teal bed and a mosaic wall panel",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/08.jpg",
+      "width": 1200,
+      "height": 800,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAIRAAAgIBAgcAAAAAAAAAAAAAAQIDEQAEQQUTFCExYbH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAv/EABcRAAMBAAAAAAAAAAAAAAAAAAABAhH/2gAMAwEAAhEDEQA/AF+qSFSrWDdAD7mJNSsasHkBttveU4nGo0/OAqTxYOAaoloSxPcb4U6iapp4f//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "View down to the living and dining area past a green etched panel",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/09.jpg",
+      "width": 667,
+      "height": 1000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAv/EACEQAAIBBAICAwAAAAAAAAAAAAECEQADBBIhMQUTFCNh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDBP/EABURAQEAAAAAAAAAAAAAAAAAAAEA/9oADAMBAAIRAxEAPwBhj9Ss/brPfRqfctAgzzT3xCFCqIK8ATzWLmLGy+wbrEqf2syM8s967gu13GdtG5BDbLFSsjyd5slr4vFnaNjHBiiirBBv/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a striped bedspread, a grey armchair and a family photograph",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/10.jpg",
+      "width": 1200,
+      "height": 800,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQT/xAAeEAACAQQDAQAAAAAAAAAAAAABAgMABBEhBRITYf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAEx/9oADAMBAAIRAxEAPwBFrvzLRrCzIRoqucVBLycMWUa4niIO+gpSaNTk431oflIYxd25CDY39qU03//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Garden corner with a hanging chair and woven chairs on a lawn",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/11.jpg",
+      "width": 667,
+      "height": 1000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFAv/EACEQAAEEAgEFAQAAAAAAAAAAAAIBAwQRACExEhNBUZEU/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAID/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwCFFhnK4BwmrojAVKvmOltfpkkrEbs1ovGYiOOQTQyeNsSVFVQTevWVVmsO9duJarakvm8ZKJEgyeXfHq7xCtUmq+YYZnKl/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a lit wall niche and a built-in dressing area",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/12.jpg",
+      "width": 667,
+      "height": 1000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAQD/8QAIRAAAwACAQQDAQAAAAAAAAAAAQIDABEhBBIxQSJRgbH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDa+pKWCFkJ5I9ZlCiUoNBv3JqVssO8KCneQRvxz7yqU+pny86LM+dqAP7gkOlnOXxRQFJ2R9nKalmUaxjMT//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Chaise by a wall of family photographs",
+     "poster": {
+      "src": "/projects/villa-at-sainikpuri/13.jpg",
+      "width": 667,
+      "height": 1000,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQA/8QAIBAAAgEEAgMBAAAAAAAAAAAAAQIDAAQRIRIxIiNBUf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAA//EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AKLp1tlPPHIdLnZpI1WWMODkEUd7HbzXHtY8j1g00ZihVIUPQ0DvVZGpFvPGTpJlOccgAy1JPbyCRZJM+JOAp1v4f2tWpJ//2Q=="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "villa-at-jubilee-hills": {
+  "hero": {
+   "kind": "image",
+   "alt": "Front of the villa with a stone-clad entrance, steps and a lawn with stepping stones",
+   "poster": {
+    "src": "/projects/villa-at-jubilee-hills/06.jpg",
+    "width": 2200,
+    "height": 1470,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAEC/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQRBRIhsRNRkf/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAECAzH/2gAMAwEAAhEDEQA/AG3N/FbhSY2cPjaVI5z1Ui1iFpFUxlFPBbcDj5R7lQzqzgMwXILc91hIYtkZ8SZOckKPdQ9JnobP/9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining and kitchen area behind a screen of black horizontal bars, with red chairs and black floor tiles",
+     "poster": {
+      "src": "/projects/villa-at-jubilee-hills/01.jpg",
+      "width": 2200,
+      "height": 1464,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAIRAAAgIBBAIDAAAAAAAAAAAAAQIDEQAEEiEiBUETI3H/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFhEAAwAAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwBBdW8P2TSg81t95EeWafVrFEUVaG4MOwP5hsyL8UhNkh6sm/WZIek6leDd2MKE5D//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Living room with white curved sofas set beside a shallow pool with stepping stones",
+     "poster": {
+      "src": "/projects/villa-at-jubilee-hills/02.jpg",
+      "width": 2200,
+      "height": 1464,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAABP/EACMQAAIBAwIHAQAAAAAAAAAAAAECAwAEERIhBRMUFSNRkWH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABgRAAMBAQAAAAAAAAAAAAAAAAACEQEh/9oADAMBAAIRAxEAPwAk0V1aCLXEyktgEkfcUkXnRRnwLLJqxrxuPtMjcvdBnwxCbEj9o3EXbtpbYHmkZAHugtpVs4f/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Circular white sofa on a platform beside a pool of blue mosaic tiles",
+     "poster": {
+      "src": "/projects/villa-at-jubilee-hills/04.jpg",
+      "width": 2200,
+      "height": 1537,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAgT/xAAgEAACAQMEAwAAAAAAAAAAAAABAgMABBESISJRBRNB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAXEQADAQAAAAAAAAAAAAAAAAAAAQJB/9oADAMBAAIRAxEAPwBv4sEtNJIIvZk6FUtt0cVFfwTQsrW41AgYONPzo0o7mZE4yMOZFXsoVGYDlgbnc0ckVYf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Living and dining space divided by a screen of black bars, with skylights above",
+     "poster": {
+      "src": "/projects/villa-at-jubilee-hills/05.jpg",
+      "width": 2200,
+      "height": 1464,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAEF/8QAIhAAAgEEAgEFAAAAAAAAAAAAAQIDAAQREgUhEyIjMmGR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAYEQACAwAAAAAAAAAAAAAAAAAAAQIRIf/aAAwDAQACEQMRAD8AZbyR3HHJPHF2zHEZOCvVBhvJpdVt9I2GWcgfEVGuZjxk3uH0qcforDkkePx6Oy7rhsHGw+6nJbQovLP/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Stone path between red flowering plants and lit foliage",
+     "poster": {
+      "src": "/projects/villa-at-jubilee-hills/07.jpg",
+      "width": 2200,
+      "height": 1464,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAQME/8QAIBAAAgICAgIDAAAAAAAAAAAAAQIDBAAhBRESMUJRYf/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAIRISL/2gAMAwEAAhEDEQA/AJR3XmtV1YeCBvrRHe8ZeQno3JVRg6oSVDegD6zLWYiWDZ2CThy27a9/JB3+5KrzRcP/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Garage with a red motorcycle and a silver car under a grey ceiling",
+     "poster": {
+      "src": "/projects/villa-at-jubilee-hills/08.jpg",
+      "width": 2200,
+      "height": 1466,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAMG/8QAIRAAAgEEAQUBAAAAAAAAAAAAAQIDAAQRIRMFEiIjMWH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFhEBAQEAAAAAAAAAAAAAAAAAACEx/9oADAMBAAIRAxEAPwAQSC1VOS2Ve9AcugJBx83QxaSXLSNbBVAJAAUeR/B9rR3MSS9RPIocJGCoO8bqkgED+lQmRvAo5Sf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Outdoor seating under a pergola, with a round woven daybed and a green planter",
+     "poster": {
+      "src": "/projects/villa-at-jubilee-hills/09.jpg",
+      "width": 2200,
+      "height": 1465,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAX/xAAhEAACAQMDBQAAAAAAAAAAAAABAwIABBEFEiETIkGBsf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAECEjH/2gAMAwEAAhEDEQA/ADtBubdQiZdMDBAljBx5o+loBuGRWyUODE5j9pVkuB0+K9o2lvI9VYRaJGmsAhjtJ4JBqE2+Dyj/2Q=="
+     }
+    },
+    "layout": "full"
+   }
+  ]
  }
 };

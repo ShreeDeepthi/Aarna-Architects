@@ -99,3 +99,7 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] **Choose the admin username and password** and put them in `.env.local` (and in the Vercel settings): `ADMIN_USERNAME`, `ADMIN_PASSWORD`. Use a long password. Until both are set, `/admin` shows setup instructions.
 - [ ] **A database is needed on the live site** for the admin to save anything (`DATABASE_URL`, Neon). Without it, saving is switched off. Not created yet (needs approval).
 - [ ] Optionally set `ADMIN_SESSION_SECRET` to a random string.
+
+## Photos received 2026-11-30
+- [x] Photos added to 12 existing projects (see D-065). Projects with photos but no written description still show only the photos.
+- [ ] **Which project pages?** These folders have no matching project: **Apartment at Kondapur** (8 photos; same as "Apartment at Hitech City"?), **Farmhouse at Gopanpalli** (5; same as "Farmhouse at Hyderabad"?), **Powai** (17; a new project, Mumbai?), **Villa at Tellapur** (8; a new project, it already has a testimonial). Please confirm, and I will add them.

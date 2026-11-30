@@ -34,7 +34,7 @@ const p = (
   status: category === "ongoing" ? "Ongoing" : undefined,
   hero: still(`${title}, ${location}`, tone),
   gallery: gallery(title, tone),
-  placeholder: !oldProjectContent[slug]?.brief,
+  placeholder: !oldProjectContent[slug]?.brief && !newProjectMedia[slug],
   ...oldProjectContent[slug],
   ...newProjectMedia[slug],
   ...extra,
