@@ -2305,5 +2305,477 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
     "layout": "full"
    }
   ]
+ },
+ "apartment-at-kondapur": {
+  "hero": {
+   "kind": "image",
+   "alt": "Bedroom with a navy bed, timber wall panels and tall curtains",
+   "poster": {
+    "src": "/projects/apartment-at-kondapur/06.jpg",
+    "width": 1280,
+    "height": 853,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQSBhEhMRMUsf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAGBEBAQADAAAAAAAAAAAAAAAAAQARIUH/2gAMAwEAAhEDEQA/AJWFpbRyYytG7llOPRA35+0lcX8MdnDCCqyZAgDvEE0ZpaNHHkdQz5EbkVq1HDH6yShAJFOwYcEDmpBya53f/9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Armchair with a floral print beside a floor lamp and nested round coffee tables",
+     "poster": {
+      "src": "/projects/apartment-at-kondapur/01.jpg",
+      "width": 2200,
+      "height": 3298,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDBf/EACMQAAICAgECBwAAAAAAAAAAAAECAwQAIREFExIiMUFRcaH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAQL/xAAaEQACAwEBAAAAAAAAAAAAAAAAAQIDIREi/9oADAMBAAIRAxEAPwDa5Ca9pBF5S3sDrKKIksEh2HI195z7/UI537sMnPGgfj1xT6g1auryLzIxbYOv3CsjolcvJLdjYlPAGCpyQA2K8iSQ9iVGJ5O2OxjGba7pE+Yf/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining table with a cross-legged base under a branching chandelier, with blue armchairs beyond",
+     "poster": {
+      "src": "/projects/apartment-at-kondapur/02.jpg",
+      "width": 2200,
+      "height": 3298,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAf/EACIQAAICAgEDBQAAAAAAAAAAAAECAxEAEgQhMVFBQmFicf/EABYBAQEBAAAAAAAAAAAAAAAAAAMAAf/EABgRAAMBAQAAAAAAAAAAAAAAAAABAkER/9oADAMBAAIRAxEAPwCnCyou5FirrzmyNFKDQIPisn7RjisFM5mQKSwsmvjGElUcuFzsVRCLA9fthOdEVYL8tXTkFuOSAe6e09O+LwGZNVdd7NnYWQfH5hhmdJI//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Sitting area with blue armchairs, a marble-topped table and a carved relief wall",
+     "poster": {
+      "src": "/projects/apartment-at-kondapur/03.jpg",
+      "width": 2200,
+      "height": 3298,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAfEAADAAIBBQEAAAAAAAAAAAABAgMABBEhIjFhkUH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAERL/2gAMAwEAAhEDEQA/ALC7wsnIZWHo85zeg6EEfcl1Wc4yekqcqFXtB9+cY2H19q6wnNlaQ7mVfmFklZV9zbZBZS0/zjwR7x5tRZkNOfBI6kYYZir/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Pink-toned shelf with candles and a perforated panel above a white chest of drawers",
+     "poster": {
+      "src": "/projects/apartment-at-kondapur/05.jpg",
+      "width": 853,
+      "height": 1280,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAwABBf/EACUQAAEDBAECBwAAAAAAAAAAAAEAAgMEERMhMRJhIzNBUXGR0f/EABYBAQEBAAAAAAAAAAAAAAAAAAQAAv/EABYRAQEBAAAAAAAAAAAAAAAAAAARMf/aAAwDAQACEQMRAD8A6raSe3ng27uTU1NLHKHulBA9ASkzQ31ZvyULJZTU6LcXFvfujUnRNpDvx3/Q/FuBzHA5nHfHSNqUpl//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Blue armchair beside a large carved floral relief panel",
+     "poster": {
+      "src": "/projects/apartment-at-kondapur/07.jpg",
+      "width": 853,
+      "height": 1280,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFA//EACMQAAIBBAEDBQAAAAAAAAAAAAECAwAEERIFEyExIkFxgcH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgME/8QAFREBAQAAAAAAAAAAAAAAAAAAAQD/2gAMAwEAAhEDEQA/AHIZ7uWJpB0yFHutNcVO8zuzhRgYGPqpgv47WNUcMoYD1FTrn5qlxuFJx28/lZwrstd8Z1sAaqi9wuK2tQ8BIl1JPjUUUUoxb//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Grey wardrobe with lit glass niches holding small figurines",
+     "poster": {
+      "src": "/projects/apartment-at-kondapur/08.jpg",
+      "width": 853,
+      "height": 1280,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACIQAAEEAAUFAAAAAAAAAAAAAAEAAgMREiExUYEEIzIzQv/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AMbpY2ZEgK+RkJjya262UUTWBvs+b52Tzgwnu6NvnZRtVkZzLrQplkDxKEJD/9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "farmhouse-at-gopanpalli": {
+  "hero": {
+   "kind": "image",
+   "alt": "Front of the farmhouse by day, with a tiled gable roof, timber columns and steps up from the yard",
+   "poster": {
+    "src": "/projects/farmhouse-at-gopanpalli/05.jpg",
+    "width": 640,
+    "height": 480,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIDBf/EACEQAAIBAwQDAQAAAAAAAAAAAAECBAADEQYTITESI4GR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAwT/xAAXEQADAQAAAAAAAAAAAAAAAAAAARES/9oADAMBAAIRAxEAPwAz9QTbuVtDYQnAKjJP2pxtQTbTBLvvA4ywwf2t61AjqAgt8d9nNM0KOpK7SsD35c1PtjRH/9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Open hall under a timber-framed clay-tile roof with carved columns",
+     "poster": {
+      "src": "/projects/farmhouse-at-gopanpalli/01.jpg",
+      "width": 1087,
+      "height": 725,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAP/xAAiEAACAQMDBQEAAAAAAAAAAAABAhEAAyEEEmEFFBUiI3H/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwANvo94sPohEwJmOaj4+8c2ylyRuEOBjOc/lP0TM11AxJBek6i2i97CgbCAvHsaI21//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Hall with patterned floor tiles, a tiled roof and warm wall lights",
+     "poster": {
+      "src": "/projects/farmhouse-at-gopanpalli/02.jpg",
+      "width": 640,
+      "height": 480,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAX/xAAgEAACAQQCAwEAAAAAAAAAAAABAgMABBESITETIkGB/8QAFAEBAAAAAAAAAAAAAAAAAAAABP/EABcRAQADAAAAAAAAAAAAAAAAAAABEUH/2gAMAwEAAhEDEQA/ADy2dikUrxGTOoKhgOT9ohtEhnUrI4b2xwD0OxSp5PHDIFRRlE/KnyMdtgcEDujXJWP/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Front of the farmhouse at night with a stone plinth, steps and a tiled gable roof",
+     "poster": {
+      "src": "/projects/farmhouse-at-gopanpalli/03.jpg",
+      "width": 640,
+      "height": 480,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAgX/xAAhEAABBAEDBQAAAAAAAAAAAAABAgMREgAEIVEFExUxkf/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAYEQADAQEAAAAAAAAAAAAAAAAAARExAv/aAAwDAQACEQMRAD8Ajs9L0/cRZ9JbJ3UBJ+Y/GaUvEF+G7RYDeOYyY065aAtQA9QcalruJWozycKdXRU1MP/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Veranda at night with carved timber columns and a patterned stone border",
+     "poster": {
+      "src": "/projects/farmhouse-at-gopanpalli/04.jpg",
+      "width": 640,
+      "height": 480,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMEBf/EAB8QAAICAgIDAQAAAAAAAAAAAAECAxEABBIhBSIxYf/EABQBAQAAAAAAAAAAAAAAAAAAAAT/xAAYEQADAQEAAAAAAAAAAAAAAAAAARICIf/aAAwDAQACEQMRAD8Awj47nKElZVPG7H3GbPitbUkp5XYdV60TgwSM8qhj96y3ZiVTYLXxB7P7ha0uCZR//9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "apartment-at-powai": {
+  "hero": {
+   "kind": "image",
+   "alt": "Living room with a timber pole-and-shelf column, a rust-red cabinet and a sofa by a bright window",
+   "poster": {
+    "src": "/projects/apartment-at-powai/01.jpg",
+    "width": 2200,
+    "height": 1448,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAwT/xAAfEAABBAIDAQEAAAAAAAAAAAABAgMRIQAEBRIxQVH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFREBAQAAAAAAAAAAAAAAAAAAAEH/2gAMAwEAAhEDEQA/AG4sy0ghXUlyJI8ECccvtN7CkL2EFNRX38rB41AbaZ6V2VdzkqmGlbTgKEwDIrzBh6//2Q=="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Living room with a cane-backed chair, a stone-look stool and the shelf column beside a window",
+     "poster": {
+      "src": "/projects/apartment-at-powai/02.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAgT/xAAgEAACAgICAgMAAAAAAAAAAAABAgMRAAQxQRITIlFh/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwA6cXmXBphfPXIyrXiUzz+xiVU/AX+Y114YlLRxqp+xkTyM+7EGNiyK6OHC1//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Cane-fronted cabinet with framed photographs beside the slim timber shelf column",
+     "poster": {
+      "src": "/projects/apartment-at-powai/03.jpg",
+      "width": 2200,
+      "height": 3099,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQADBP/EACAQAAIBBAMAAwAAAAAAAAAAAAECEQADBBIhIkExUXH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAA//EABkRAAEFAAAAAAAAAAAAAAAAAAABAgMhMf/aAAwDAQACEQMRAD8A3VV+FbkeTXbitaVLZuQDB7RPv3RWM1vdwNtyI5WAaXwFBsdoP6Kk1LKuwDx90yTFvqpIBLCmsO1tYCuoHBMzJFVVI7US4f/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Armchair with a woven throw next to a cane-doored cabinet and a pale blue frame",
+     "poster": {
+      "src": "/projects/apartment-at-powai/04.jpg",
+      "width": 2200,
+      "height": 3239,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwX/xAAfEAADAAICAgMAAAAAAAAAAAABAgMAERIhBDETQaH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABcRAAMBAAAAAAAAAAAAAAAAAAABAhH/2gAMAwEAAhEDEQA/AM63ahoiqTrrJ+VVLFV7Y7OdHxhP5HLkAczjPMGrKmimiOvvr3klJV0T0gFsWmWVTo6P7jRK2JWa0PH2xOGGKVoaeH//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Reading corner with a timber dining table, panelled storage and a frosted glass door",
+     "poster": {
+      "src": "/projects/apartment-at-powai/05.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAv/EACAQAAIBBAIDAQAAAAAAAAAAAAECAwAREiEEEzFBUWH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAGREBAAMBAQAAAAAAAAAAAAAAAQACIRES/9oADAMBAAIRAxEAPwDU3HwIUNZvQO6ULydqxsx2bWPiqrrdoTr5UiZJGlDptFc5H8oLmR6PWV265WVIyxx9E7NLNwJYzlFl5vaiikKiQvTVyf/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining table and bench against timber panelling with a pale blue door",
+     "poster": {
+      "src": "/projects/apartment-at-powai/07.jpg",
+      "width": 2200,
+      "height": 3134,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQBAwX/xAAjEAACAgEDAwUAAAAAAAAAAAABAgARBAMFIRITQSIxQlFh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAZEQACAwEAAAAAAAAAAAAAAAAAAQIREjH/2gAMAwEAAhEDEQA/AHc/J7PtdE2PwiVpnsA7qLs3x4kbmtNphRYHNRHUN9JApR8gfP1J9lRXkbNbLxRq6q0xHSKFcRVtsYoEB9KigLhCLKYNNH//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Cane-fronted cabinet with a blue frame below a pole of round shelves",
+     "poster": {
+      "src": "/projects/apartment-at-powai/08.jpg",
+      "width": 2200,
+      "height": 3132,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQA/8QAIBAAAgICAgIDAAAAAAAAAAAAAQIDEQAEEkEFUSGRwf/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAGBEAAgMAAAAAAAAAAAAAAAAAAAEREiL/2gAMAwEAAhEDEQA/AGg2X4mSzz7B/MrgleQBmYj0LyKLiwNiiPYxtNleawGNLQPWCMpjnTQEHjJ4lKlwbv5ynS09qA0eDr9HNmy1QbM//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Timber dining table and bench in front of a curved timber storage wall",
+     "poster": {
+      "src": "/projects/apartment-at-powai/09.jpg",
+      "width": 2200,
+      "height": 3192,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAwABAv/EACEQAAIBBAICAwAAAAAAAAAAAAECAwAEETESIRRhQXHB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAP/xAAaEQADAQADAAAAAAAAAAAAAAAAAQISESEx/9oADAMBAAIRAxEAPwBrieRbjioyFOR9UkcxMeljPs7oJWbymPEkHRA3XYZXXsaP5U4Wq4KW8xo2eznMTJle9H5HeaKG2lRcE5IG8+6qqeMLtH//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Shelf column with a hanging plant above a cane-fronted cabinet",
+     "poster": {
+      "src": "/projects/apartment-at-powai/10.jpg",
+      "width": 2200,
+      "height": 2987,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAC/8QAIBAAAgMAAQQDAAAAAAAAAAAAAQIAAxEEEiFBYQUxMv/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAGREBAAIDAAAAAAAAAAAAAAAAAAECESFB/9oADAMBAAIRAxEAPwDdfLvtRu+ARSguSdXQEU7vmD8fpLt2ODcPuPU2V11YzYehfHqTxtTgej4yxSSl2D7wjYgnGZiDZZmAfmUo1gWl/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining nook with a pale blue arched door beside curved timber panelling",
+     "poster": {
+      "src": "/projects/apartment-at-powai/11.jpg",
+      "width": 2200,
+      "height": 3060,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAv/EAB8QAAICAgIDAQAAAAAAAAAAAAECAxEABBNRBSFxgf/EABYBAQEBAAAAAAAAAAAAAAAAAAMAAf/EABgRAAMBAQAAAAAAAAAAAAAAAAACEQEx/9oADAMBAAIRAxEAPwBk+3MJ2UoSFtburxi7B4hx0nSk3mt6SZpChYNGApVaqvRs/uLjKmKyKIsYa5WgrNFpTtePLQKgZWN2Sw+5IdRljYBgrdjDDLmmdw//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a banana-leaf mural, a rust-red bed and a black and white check throw",
+     "poster": {
+      "src": "/projects/apartment-at-powai/12.jpg",
+      "width": 2200,
+      "height": 1482,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAIF/8QAHxAAAgIDAAIDAAAAAAAAAAAAAQIDEQAEIQUSMYGh/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABcRAQEBAQAAAAAAAAAAAAAAAAECADH/2gAMAwEAAhEDEQA/AFS7CBmEjgAcH2ct5zFqLImwa9jy+fPMxfOOw1jTHstH9wUMrxUkbkKT0XeFQzmWub//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a leaf mural, rust-red headboard cushions and a patterned bedspread",
+     "poster": {
+      "src": "/projects/apartment-at-powai/13.jpg",
+      "width": 2200,
+      "height": 3017,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAhEAACAQQCAgMAAAAAAAAAAAABAgMABDFBBRITIRQikv/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAFxEBAAMAAAAAAAAAAAAAAAAAAAERMf/aAAwDAQACEQMRAD8ArHs5IBG9VwZgs4iJ+5XtjVSY+cEZPXZ3inbe7S5kWbygsUYdVwfealFbXw4Nxp+RSXIWYint5oCsYJKsAufVFFKcGNf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Study corner with a grey sofa, a white brick wall and a spotted rug",
+     "poster": {
+      "src": "/projects/apartment-at-powai/14.jpg",
+      "width": 2200,
+      "height": 3228,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgMF/8QAIxAAAQQBAwQDAAAAAAAAAAAAAQACAxEEEiExBRMUQRUygf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAXEQEBAQEAAAAAAAAAAAAAAAABABEh/9oADAMBAAIRAxEAPwDqy9QJy2Y2g25t36VMvIdjw6gAbcGnY7D2l/Nk0E9qiBwSlJM+LIHjvOh5eb5IQhk7T8bBX2l/ZCs5enRwuEjBThySbO6EJTkD2//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a blue headboard, a curved timber wall detail and framed paintings",
+     "poster": {
+      "src": "/projects/apartment-at-powai/15.jpg",
+      "width": 2200,
+      "height": 2891,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAEDBP/EACIQAAICAgIABwAAAAAAAAAAAAECAxEABBITFCIjMUFRUv/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwC2wx9LqccXaicpFLC0gQPyb6GIGGkjZZBRJUutWcWkg8axH5OElOxrfVjkA7PNXtfxkU01gcywuymiKY8hhhlpf//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a pill-shaped timber panel holding a hanging glass lamp above a blue headboard",
+     "poster": {
+      "src": "/projects/apartment-at-powai/16.jpg",
+      "width": 2200,
+      "height": 2965,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgb/xAAgEAADAAEEAgMAAAAAAAAAAAABAgMABBESISJhE5Gx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAB/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAIR/9oADAMBAAIRAxEAPwC5LRdwi8tz0PHEQThfVELueeMWk0BrOK7TJBPzHb895qOolqJGiKFZuyMOFqpkQA+C/Wcya0jq7TVjxVuvWGGbSl//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bathroom with a vessel basin, terrazzo counter and ochre wall tiles",
+     "poster": {
+      "src": "/projects/apartment-at-powai/17.jpg",
+      "width": 2200,
+      "height": 3097,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBf/EACMQAAEEAQQBBQAAAAAAAAAAAAEAAgMRMQQSExQFUWFxseH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAGBEBAAMBAAAAAAAAAAAAAAAAAQACETH/2gAMAwEAAhEDEQA/ALu6bEja3DPuPRVQzGdu6MEirWfp9JqWxckwtuTi/wBWh4d7TFNWNp+yiquuxLYBFc89RjWOO0DJyl4YrdxAsbXxZQhNbkM7P//Z"
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "villa-at-tellapur": {
+  "hero": {
+   "kind": "image",
+   "alt": "Living room with a grey sofa, red accent chairs and a timber ceiling panel with a ring chandelier",
+   "poster": {
+    "src": "/projects/villa-at-tellapur/06.jpg",
+    "width": 1280,
+    "height": 845,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAX/xAAfEAABBAIDAQEAAAAAAAAAAAABAgMREgAEBSFBUYH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQADAAAAAAAAAAAAAAAAAAARIUH/2gAMAwEAAhEDEQA/AFt77W0wwaLSXU3AmfY8xSuQZToOv0dCWzBlPZ78+jD8ika5lkBFaxXzLJaQrSDSkihRFfzJizj/2Q=="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Nursery with a canopied white cot, a red heart rug and a butterfly wall detail",
+     "poster": {
+      "src": "/projects/villa-at-tellapur/01.jpg",
+      "width": 2200,
+      "height": 1460,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAIF/8QAIRAAAgEDAwUAAAAAAAAAAAAAAQIRAAMSBBMhIjFBcYH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDQG3Ch3thmOI6vMTRNQVViMweeIPeqe2rXixEmAPlC1ACE4gCTPHujSmP/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining room with a white table, tulip chairs and sheer curtains",
+     "poster": {
+      "src": "/projects/villa-at-tellapur/02.jpg",
+      "width": 2200,
+      "height": 1465,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQL/xAAhEAACAQMDBQAAAAAAAAAAAAABAwIAITEEERIFExWRsf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFxEBAAMAAAAAAAAAAAAAAAAAAAExQf/aAAwDAQACEQMRAD8Aa05UpR7jeMhLiBvmqaqJ0cnsPIi43Ns0Vp5GUVgnLb+qQ6nI+EffEB9FSKNf/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Landing with brown armchairs, a shag rug and a glass balustrade, with a timber screen beyond",
+     "poster": {
+      "src": "/projects/villa-at-tellapur/03.jpg",
+      "width": 2200,
+      "height": 1500,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQQG/8QAHxAAAgMAAgIDAAAAAAAAAAAAAQIDBBEAEgUhFDGB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8Aam7OfkwTsFVNxTqt95yTyVq1NWpvRkdSZgszAZgAG/m8PoVopbRV1JUzkEdjme+aNEUIYgoCK2BQPQ5MNf/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Pooja niche with a framed painting and brass bells under a slatted timber frame",
+     "poster": {
+      "src": "/projects/villa-at-tellapur/04.jpg",
+      "width": 1848,
+      "height": 2784,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAwACBf/EACMQAAICAgECBwAAAAAAAAAAAAECAxEABBIFExUiMUFCUXH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAP/xAAYEQADAQEAAAAAAAAAAAAAAAAAEUEBIf/aAAwDAQACEQMRAD8AB+rrNrce0DKCQOYsL7WDir1bW19QJHGe5fxTiCfvCn0IoxyVhHykcEsxoVga+tHJqzTNTtE68aYlT+4KarEd7XKHW2UejZegVs+pzO+F8I7cIBPlWlSiTRyyyfQqn//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining area and black kitchen with lime-green wall panels and teal vases",
+     "poster": {
+      "src": "/projects/villa-at-tellapur/05.jpg",
+      "width": 2200,
+      "height": 1464,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAE/8QAHxAAAgICAgMBAAAAAAAAAAAAAQIDEQASBDEFIWGh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAXEQEBAQEAAAAAAAAAAAAAAAABABEC/9oADAMBAAIRAxEAPwBVJmipVXe+yTWZ5vIF5ngZQiA67nYEn56r9xeKJH4yqy2KvKaNZOMyONlI6OQ86ZK3/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Glass-walled bathroom with a freestanding basin and a lounger in the adjoining room",
+     "poster": {
+      "src": "/projects/villa-at-tellapur/07.jpg",
+      "width": 2200,
+      "height": 1460,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAwQFBv/EABsQAAMBAQEBAQAAAAAAAAAAAAECAxEAIRIx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAWEQEBAQAAAAAAAAAAAAAAAAABABH/2gAMAwEAAhEDEQA/ALL2s8bGoMimYyk/nnJK9KKxnarfJBJDbnaIAYfOC8pzDGaKpPpwZvSEJt//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "View down a stairwell to large white fabric pendant lights",
+     "poster": {
+      "src": "/projects/villa-at-tellapur/08.jpg",
+      "width": 2200,
+      "height": 1460,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIDBP/EACEQAAIBAwQDAQAAAAAAAAAAAAECAwAREgQFIUETMlFx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCOyiCXcvJIM1QE2v3+d1l3BI21cj6dSkOQsL0I2ZdO7qSGSPJSOLEtyaaZy5YsfbEm3HypL//Z"
+     }
+    },
+    "layout": "full"
+   }
+  ]
  }
 };

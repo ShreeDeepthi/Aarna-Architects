@@ -25,12 +25,12 @@ describe("testimonials (client wording, content flags)", () => {
     expect(testimonials.find((t) => t.id === "the-peak")!.paragraphs).toEqual(testimonials.find((t) => t.id === "tellapur")!.paragraphs);
   });
 
-  it("links only to project pages that exist; Elegance and Tellapur stay unlinked", () => {
+  it("links only to project pages that exist; Elegance stays unlinked", () => {
     for (const t of testimonials) {
       if (t.projectSlug) expect(projects.some((p) => p.slug === t.projectSlug)).toBe(true);
     }
     expect(testimonials.find((t) => t.id === "elegance")!.projectSlug).toBeUndefined();
-    expect(testimonials.find((t) => t.id === "tellapur")!.projectSlug).toBeUndefined();
+    expect(testimonials.find((t) => t.id === "tellapur")!.projectSlug).toBe("villa-at-tellapur");
   });
 
   it("defaults the featured testimonial to the first by order", () => {

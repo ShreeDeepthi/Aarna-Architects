@@ -65,6 +65,11 @@ export const projects: Project[] = [
     designIntent:
       "Inside, pale walls, warm timber and woven cane keep the rooms calm and bright. Hand-painted art, brass figures, carved timber furniture and a hanging swing add character, bathrooms pair dark and patterned stone with plants, and a small tiled-roof cabin in the garden echoes the house.",
   }),
+  // Photos supplied 2026-11-30 for projects not in the old list. Category and location are assumed: CLIENT TO CONFIRM.
+  p("apartment-at-kondapur", "Apartment at Kondapur", "residential", "Hyderabad", 6),
+  p("farmhouse-at-gopanpalli", "Farmhouse at Gopanpalli", "residential", "Hyderabad", 7),
+  p("apartment-at-powai", "Apartment at Powai", "residential", "Mumbai", 0),
+  p("villa-at-tellapur", "Villa at Tellapur", "residential", "Hyderabad", 1),
   // Commercial
   p("kurage", "Kurage: Advertising and Media House", "commercial", "Bengaluru", 3),
   p("the-atelier", "THE ATELIER: Architecture Design Studio", "commercial", "Hyderabad", 4),

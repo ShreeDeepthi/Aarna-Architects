@@ -3,7 +3,7 @@ import type { Award, Detail, MediaData, Publication, TeamMember, Testimonial } f
 import { projects } from "./projects";
 
 // ---- Testimonials: verbatim from content/testimonials.json ----
-// Which testimonials have a project page. Tellapur and Elegance have none in the project lists.
+// Which testimonials have a project page. Elegance has none in the project lists.
 const slugFor: Record<string, string | undefined> = {
   kurage: "kurage",
   elemmentz: "elemmentz",
@@ -13,6 +13,7 @@ const slugFor: Record<string, string | undefined> = {
   cosmos: "apartment-at-cosmos-madhapur",
   tirumala: "guest-house-at-tirumala",
   vihanga: "apartment-at-my-home-vihanga",
+  tellapur: "villa-at-tellapur",
 };
 
 export const testimonials: Testimonial[] = (testimonialData.testimonials as Array<Record<string, unknown>>)

@@ -39,7 +39,7 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [x] All **10** testimonials are now in (the last four, Tile Box, Apartment at Cosmos, Guest House at Tirumala and My Home Vihanga, were recovered from the old site). Verbatim, typos included.
 - [ ] **The Peak:** the text duplicates Tellapur word for word and says "villa", **on the old site too** (so it is the client's own data issue). It stays hidden (`hidden: true`) until the real text arrives. Tellapur is shown.
 - [ ] **"Elegance"** has no matching project: which project is it? Shown unlinked.
-- [ ] **"Villa at Tellapur"** is also not in any project list, so it is unlinked too. Is there a Tellapur project page to add?
+- [ ] **"Villa at Tellapur"** is also not in any project list, so it is unlinked too. (Now added; see the 2026-11-30 section.)
 - [ ] **Featured testimonial:** client chooses; defaults to the first (Tellapur).
 - [ ] Testimonial text is verbatim, typos and double spaces included. Approve before any correction.
 
@@ -102,4 +102,5 @@ The contact form returns "temporarily unavailable" until at least the database *
 
 ## Photos received 2026-11-30
 - [x] Photos added to 12 existing projects (see D-065). Projects with photos but no written description still show only the photos.
-- [ ] **Which project pages?** These folders have no matching project: **Apartment at Kondapur** (8 photos; same as "Apartment at Hitech City"?), **Farmhouse at Gopanpalli** (5; same as "Farmhouse at Hyderabad"?), **Powai** (17; a new project, Mumbai?), **Villa at Tellapur** (8; a new project, it already has a testimonial). Please confirm, and I will add them.
+- [x] The four remaining folders were added as **new project pages**: Apartment at Kondapur, Farmhouse at Gopanpalli, Apartment at Powai (Mumbai) and Villa at Tellapur (its testimonial now links to it).
+- [ ] **Confirm:** all four are assumed residential; Powai's city (Mumbai) is assumed. Is Kondapur the same as "Apartment at Hitech City", and Gopanpalli the same as "Farmhouse at Hyderabad"? If so, merge.
