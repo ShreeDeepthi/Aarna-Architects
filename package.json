@@ -15,7 +15,7 @@
   "dependencies": {
     "@gsap/react": "2.1.2",
     "@mux/mux-player-react": "3.14.1",
-    "@neondatabase/serverless": "1.2.0",
+    "@neondatabase/serverless": "1.2.1",
     "@sanity/client": "7.28.0",
     "@sanity/image-url": "1.2.0",
     "@upstash/ratelimit": "2.2.0",
