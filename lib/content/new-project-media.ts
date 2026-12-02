@@ -3431,5 +3431,647 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
     "layout": "full"
    }
   ]
+ },
+ "e-thames-business-school": {
+  "hero": {
+   "kind": "image",
+   "alt": "Design render of a library with a curving timber desk, bookshelves and blue and green lounge seating",
+   "poster": {
+    "src": "/projects/e-thames-business-school/03.jpg",
+    "width": 1920,
+    "height": 1080,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwEF/8QAIxAAAgIAAwkAAAAAAAAAAAAAAQIAAwQyNAUREiExYXJ0sv/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAATH/2gAMAwEAAhEDEQA/AAsUJiBWFc8XNQo69or4M0qzWUWMhG/Nlkp11Hsn5M1doaK3xhMNf//Z"
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a library with a stepped timber seating platform and a blue wall lettered ETHAMES",
+     "poster": {
+      "src": "/projects/e-thames-business-school/01.jpg",
+      "width": 1878,
+      "height": 915,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAIABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAID/8QAHxAAAQMDBQAAAAAAAAAAAAAAAQACAxESIQQFFEFx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAWEQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhEDEQA/AMOLpg51LgCMCnauPbnSwmSJxcG4tItr4iIGrRf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of the stepped timber seating platform below the lettered blue wall",
+     "poster": {
+      "src": "/projects/e-thames-business-school/02.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAED/8QAIxAAAQQBAQkAAAAAAAAAAAAAAQACAxEEEhQhIjRCUWJxsf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEAAwAAAAAAAAAAAAAAAAAAAQIS/9oADAMBAAIRAxEAPwA2w0Xva5gjoUXHhPcKSY1NOiSMnxG6/iVm8vje1h0IRY8v/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a sweeping timber ceiling and shelf feature above a reading lounge",
+     "poster": {
+      "src": "/projects/e-thames-business-school/04.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAwQFBv/EACEQAAIBAwMFAAAAAAAAAAAAAAECAwAEERIhMgZxgbHB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABURAQEAAAAAAAAAAAAAAAAAAAEA/9oADAMBAAIRAxEAPwAES2rocyDWGwADtjzTKWryNpRXaM7ZBB9VJh5GtH01xue6/aJNL//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a reception with a timber-slatted ceiling, hanging planters and a pale timber desk",
+     "poster": {
+      "src": "/projects/e-thames-business-school/05.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIDBf/EACAQAAIBBAEFAAAAAAAAAAAAAAECBAADERIhMnGBwdH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFhEBAQEAAAAAAAAAAAAAAAAAABES/9oADAMBAAIRAxEAPwBGWCsUOrlHOeNs58GhFsxJK7PduFkXJUMBWN9q1rrHb1R0mX//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a reception with a curved timber screen and green lounge chairs",
+     "poster": {
+      "src": "/projects/e-thames-business-school/06.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAMF/8QAIBAAAQQBBAMAAAAAAAAAAAAAAQACAxEEEiEiMTRBcf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAABABH/2gAMAwEAAhEDEQA/AByY8AcNbJGuuuY2PxUaMQR0HAm+x6Tc7xVguRXJht//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a waiting lounge with brown sofas under a ring of lights and vertical timber slats",
+     "poster": {
+      "src": "/projects/e-thames-business-school/07.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwEE/8QAIhAAAgEDAgcAAAAAAAAAAAAAAQIDAAQREjEyM1Fxc7HB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAASH/2gAMAwEAAhEDEQA/AMATErRtHmMtpZlXp9p4ILRJzoLFgp4xjFJZc1/I/urfbN2qZhr/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a reception counter with a marble and black front under a timber canopy",
+     "poster": {
+      "src": "/projects/e-thames-business-school/08.jpg",
+      "width": 1350,
+      "height": 820,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAMF/8QAIBAAAgAGAgMAAAAAAAAAAAAAAQIAAwQREiEUMUJxsf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCTUVHhLaYrWcAAkauR2YFw5PJKOAAo2y7HrUbsgnjSt+I+QesVcLYi3fUEn//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a lounge with leather sofas, a world-map artwork and hanging planter lights",
+     "poster": {
+      "src": "/projects/e-thames-business-school/09.jpg",
+      "width": 1350,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwIF/8QAHhAAAgICAgMAAAAAAAAAAAAAAQIDEQAEEiEFMVH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AMteG3SAFTGpN+yR8xdXx4laOTmSgeiCKxdbUjVmeJpEI6vllkSLsoTKzUQe8MKv/9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "woxsen-curated-dining": {
+  "hero": {
+   "kind": "image",
+   "alt": "Design render of the main entrance with a woven brass canopy column and the university sign at dusk",
+   "poster": {
+    "src": "/projects/woxsen-curated-dining/07.jpg",
+    "width": 1820,
+    "height": 1080,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwEF/8QAIhAAAQIGAQUAAAAAAAAAAAAAAQIRAAMEBRIhURMUMUHB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAP/xAAYEQACAwAAAAAAAAAAAAAAAAAAARESUf/aAAwDAQACEQMRAD8ACRdZ6EKSLj3KiSWMlyNenPMKbhhiqqqEpBD49Mb1yHjGHyISW8xSr0Sf/9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a glazed dining deck beside a sunken pool",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/01.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAUG/8QAIRAAAgIBAgcAAAAAAAAAAAAAAQIAAwQFMRIhNDVxgrH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABcRAQEBAQAAAAAAAAAAAAAAAAEAIQL/2gAMAwEAAhEDEQA/AG5aHiZUXmAPAmby7yjWVWB1LblhuJY1DvNfr8MJrvRyY6E+jFv/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of the dining pavilion seen across a paved forecourt",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/02.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAAC/8QAIhAAAQMDAwUAAAAAAAAAAAAAAQACAwQREiE1cQUTIjKx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABgRAQADAQAAAAAAAAAAAAAAAAEAAiER/9oADAMBAAIRAxEAPwDNPkNvjZJp53uGA2+psbq/tOIpqYOI0yeQArpW2w8FLPqeESyZ2JqOz//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a dining hall with a curved timber ceiling, red pendants and brick banquette seating",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/03.jpg",
+      "width": 1057,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAQABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQEC/8QAIBAAAgEEAgMBAAAAAAAAAAAAAQIDAAQRIQVBEiNScf/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAXEQADAQAAAAAAAAAAAAAAAAAAAhEh/9oADAMBAAIRAxEAPwAmCw37T4n5OjW7myMKh0IKnrOxS17yl2SyvaxTRnWHTOaljLFIqrLx8CISdjRX9HdHGouQ/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a food counter and brick banquette seating under a timber ceiling",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/04.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAIF/8QAIhAAAQQBAgcAAAAAAAAAAAAAAQACAxEEEnIFEyEyNKGx/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABcRAQEBAQAAAAAAAAAAAAAAAAEAAhH/2gAMAwEAAhEDEQA/AE8QZhz3GX8t2qqHWlkZBhieImvcQBRqPSfdpGV50m4/VOR2naUecjKvL//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a dining hall with a botanical mural, a red canopy and terracotta seating",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/05.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAG/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQRBRJCcTRy0f/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAFxEBAQEBAAAAAAAAAAAAAAAAAREAAv/aAAwDAQACEQMRAD8Ap7C4MO0AllBzgE57oloZolbfIyqeIX7W0h84+lA6hy6o8gl1OmM3/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of the dining hall with a wall screen and brick banquettes",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/06.jpg",
+      "width": 1886,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAG/8QAIRAAAgEEAAcAAAAAAAAAAAAAAQMCAAUSMREhNXFykaH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABcRAQEBAQAAAAAAAAAAAAAAAAERAAL/2gAMAwEAAhEDEQA/AJlveVCB4kxHPEE/KJkhqssmyESdCO/dbNPUR4UFcNz7UeQS6nTGb//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a turquoise mocktail bar beneath a woven ceiling sculpture and a steel-framed window",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/08.jpg",
+      "width": 1554,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMEBf/EACEQAAIBBAAHAAAAAAAAAAAAAAECAwAEESESEyIxMkGh/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABYRAQEBAAAAAAAAAAAAAAAAAAEAIf/aAAwDAQACEQMRAD8AdItpBGA/mzZwDionEF5cJbo5hEjYL9zofKznHGqs3Ux9mitTy72Nk0QdGgE2/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of an outdoor deck at night with a glass-fronted dining hall and planted edge",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/09.jpg",
+      "width": 1738,
+      "height": 1011,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAABf/EACAQAAEDAwUBAAAAAAAAAAAAAAECAxEABBIFITJywTH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAA//EABgRAQADAQAAAAAAAAAAAAAAAAEAAhEh/9oADAMBAAIRAxEAPwAtyxbQ8EXNyyDMKS3KiPBSTeMAtpChljCRISPm80UzxX2pTSub3U+VFuvGKBuT/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of outdoor seating on a timber deck with trees and a long counter at night",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/10.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgMF/8QAIBAAAQMEAgMAAAAAAAAAAAAAAgEDBAAFERIhMzFyc//EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAECEUH/2gAMAwEAAhEDEQA/AM52DCcdwwJImPG+eaolvjwn9XxISUdkQiTHNJzvH1Sje+yP8ko7p9LiP//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of outdoor seating beside a glazed hall and a large tree at night",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/11.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAEDBf/EACEQAAICAgAHAQAAAAAAAAAAAAECAxEABCEiMTRBctHw/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAYEQACAwAAAAAAAAAAAAAAAAAAARExQf/aAAwDAQACEQMRAD8Az5k0jJGyawCljfLxIr7ii1UaRwi0y1aswBs4RdIv3nI7ve7HsMi0Owf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a timber-fin pavilion facing a lawn and paved court",
+     "poster": {
+      "src": "/projects/woxsen-curated-dining/12.jpg",
+      "width": 1920,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgME/8QAJRAAAgAEAwkAAAAAAAAAAAAAAQMAAgQRBRIhFDNBYXFygaGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAZEQADAAMAAAAAAAAAAAAAAAAAAhEBEjH/2gAMAwEAAhEDEQA/AFR7YumWteQgC9mSi49w3vxBKpjLTqZztqPAOsaabcSdo+RXgekQjtOjriH/2Q=="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "villa-at-jabel-ali": {
+  "hero": {
+   "kind": "image",
+   "alt": "Design render of a lounge with a white sectional, a circular wall ornament and an inlaid marble floor",
+   "poster": {
+    "src": "/projects/villa-at-jabel-ali/03.jpg",
+    "width": 1920,
+    "height": 1077,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAAD/8QAIhAAAQMDAwUAAAAAAAAAAAAAAQACAwUREgQhQTEzcYLB/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwBlNk1D6dGX3yDerhuVqTO6TBwOG/Fktvb9SqTnz8RQj//Z"
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a carved sliding door opening onto a lit corridor",
+     "poster": {
+      "src": "/projects/villa-at-jabel-ali/01.jpg",
+      "width": 1346,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgEE/8QAIBAAAgIBAwUAAAAAAAAAAAAAAQIREgADITEEEyNBUf/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAWEQEBAQAAAAAAAAAAAAAAAAABABH/2gAMAwEAAhEDEQA/AN2oqkslyrmKwTtl0k8KhjY8En3ifp7qTdgTHEbRhRO3phQxIX7ggy7f/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a lift lobby with a sunburst chandelier and mirrored panels",
+     "poster": {
+      "src": "/projects/villa-at-jabel-ali/02.jpg",
+      "width": 932,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAATABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAAFBv/EACIQAAIBBAIBBQAAAAAAAAAAAAECEQADBCESMVEFFCMyQf/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A1i9oEAOA0Tw5fnmhZV8rKjmIdQCBqNd0drl3IX4bZuCPsOqFmFjmvcLwZWVII8VJV0fQ1qgesKPY3nIHJVlTGxuqqkP/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a long corridor with bronze-framed doors and a lit ceiling",
+     "poster": {
+      "src": "/projects/villa-at-jabel-ali/04.jpg",
+      "width": 1364,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAIRAAAgEDBAMBAAAAAAAAAAAAAQIDABIhBAURMTJxcsH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AGh1lzGV7S4XJGC+D3VqSKzxSEAnJrP26JDuIiA4VEv+j1SlzDrmhXxVjx67/aCGf//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a bedroom with an owl mural, a circular mirror and a round rug",
+     "poster": {
+      "src": "/projects/villa-at-jabel-ali/05.jpg",
+      "width": 1920,
+      "height": 1074,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQMEBf/EACAQAAICAQQDAQAAAAAAAAAAAAEDAhEABSExcQQSFDT/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AOhtdMN2mFijQjtxmi3yD8jWJMpVGgfWqOL0j8SusubwesMj/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a bedroom with an upholstered headboard wall, a bench and a marble-inlaid floor",
+     "poster": {
+      "src": "/projects/villa-at-jabel-ali/06.jpg",
+      "width": 1920,
+      "height": 1071,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAABP/EACMQAAIBAgQHAAAAAAAAAAAAAAECEQADBRIhcQQTIjIzYbH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AVhkNwedLbgCJVTrMUkvcZbRCMBzOvNoY90PBfC+4+U252DeiI//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a bathroom with a bathtub, a glass shower and stone-effect wall tiles",
+     "poster": {
+      "src": "/projects/villa-at-jabel-ali/07.jpg",
+      "width": 1484,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAID/8QAIRAAAgEDAwUAAAAAAAAAAAAAAQIRAAMhBBITBQYUMYH/xAAUAQEAAAAAAAAAAAAAAAAAAAAD/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AbuBtKUMAj0BOam4ycdvkaRtkzgTW+ijwLTEAlsk0buDSWb/SXdl2tZEqVx8NGR//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a bedroom with a blossom-branch wall panel and a chandelier",
+     "poster": {
+      "src": "/projects/villa-at-jabel-ali/08.jpg",
+      "width": 1917,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQL/xAAgEAABBAIBBQAAAAAAAAAAAAABAAIDEQQhMkFCYXHR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBHNyjDOy9RmMgb7r+I5uTkucCLkYxxJIdqq8pY9VEvA+ipk//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a sitting room with a stone feature wall, a ring chandelier and sofas",
+     "poster": {
+      "src": "/projects/villa-at-jabel-ali/09.jpg",
+      "width": 1845,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBf/EACIQAAEEAQIHAAAAAAAAAAAAAAIAAQMEEQUSEyEyM0FRcf/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8AaLVWGrXCITIwEXPDeMKW7qtmThRxPJHuPJc8OQ+ndadPtN8ZFrpQ0sf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a twin-bed room with a ceiling fan and a built-in wardrobe",
+     "poster": {
+      "src": "/projects/villa-at-jabel-ali/10.jpg",
+      "width": 1693,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAwT/xAAhEAEAAgEDBAMAAAAAAAAAAAABAgMEAAURISIjYUGRsf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwAaNxrlcwzDxQiEEh6Pn70t2Tg2UzKRkkV7hNQ4oObQPU7Pw0l0R3G0Q45l049aJP/Z"
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "villa-a-north-star-allura": {
+  "hero": {
+   "kind": "image",
+   "alt": "Design render of an entrance hall with a curved timber console, a floating staircase and a stone Buddha",
+   "poster": {
+    "src": "/projects/villa-a-north-star-allura/01.jpg",
+    "width": 1920,
+    "height": 1079,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAwT/xAAiEAABBAECBwAAAAAAAAAAAAACAAEDBBESIjM0QVJxcsH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AWmIm4kMee7D4Q2ZbQ2GYICGLW27PRUxcFvb4ig5UvJIk/9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of the staircase with a Buddha niche and a long sofa",
+     "poster": {
+      "src": "/projects/villa-a-north-star-allura/02.jpg",
+      "width": 1920,
+      "height": 1076,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAIBAAAgICAQUBAAAAAAAAAAAAAQIDBAARcgUTNDWxwf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwClJ3kqtLFH3C42hBAOBUksvZkNgBYyuggYEb2MTo/q5OTfTmQnlWOf7hJ//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a kitchen with an island, beige cabinetry and a glass and brass screen",
+     "poster": {
+      "src": "/projects/villa-a-north-star-allura/03.jpg",
+      "width": 1509,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAwT/xAAdEAEAAgIDAQEAAAAAAAAAAAABAgMAEQQhMRJR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBuXY03oSs+etkAXw/cSqwZmmyYpE+tep35lXLrg0bYm1FcLjxCiPXlhrJL/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a living room with a grey sectional and a circular shelf niche",
+     "poster": {
+      "src": "/projects/villa-a-north-star-allura/04.jpg",
+      "width": 1920,
+      "height": 1077,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBv/EACAQAAIBAwQDAAAAAAAAAAAAAAECAwAEEQUSQXEhMjP/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8ARpscSKqTQPkEluPFTXeVlbfEEBYGNeQM1rLT1bqi9+Y6NBf/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a pooja niche with a brass idol and a printed storage unit",
+     "poster": {
+      "src": "/projects/villa-a-north-star-allura/05.jpg",
+      "width": 811,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwX/xAAjEAEAAQMDAwUAAAAAAAAAAAABAgADBBESIQUTIkFRYaGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8A6WdbhK8y5OIjop70uHbjDLtcqE+fLX0an6jkAXI7tJeKfdZ9Nyd2zc+e8/Goqk2TAuZd6SoiHD8UsIdu5bkKpMeaKKD/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a library lounge with a shelving screen and blue armchairs",
+     "poster": {
+      "src": "/projects/villa-a-north-star-allura/06.jpg",
+      "width": 1920,
+      "height": 1077,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMEBf/EAB8QAAIBBAIDAAAAAAAAAAAAAAECAwAEERIxcSEyQf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AITK1w4iiJOx11XPmkRTX4UNexsBtjAXA5+4rUg4Xuq39G6oU/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a bedroom with a green fluted headboard and a lounge chair",
+     "poster": {
+      "src": "/projects/villa-a-north-star-allura/07.jpg",
+      "width": 800,
+      "height": 450,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACAQAAICAQMFAAAAAAAAAAAAAAEDAhEAEiFxBRMVNEP/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwAHUQssZNTe3qoGto4vyi2NlPRKaVizUa35zfl65yX5z4OSD//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a child bedroom with a bunk bed and colourful wall shelves",
+     "poster": {
+      "src": "/projects/villa-a-north-star-allura/08.jpg",
+      "width": 1920,
+      "height": 1076,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAIRAAAQQBAwUAAAAAAAAAAAAAAQIDBBEABRJxMzRhgbH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwCiLPabLbbjAUiharqvOHK1RCZKhGDYRtIB3WfWHD6Y4zBHeHk/MmmP/9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "villa-b-north-star-allura": {
+  "hero": {
+   "kind": "image",
+   "alt": "Design render of an entrance hall with a teal bench, a pink curved wall and a seascape artwork",
+   "poster": {
+    "src": "/projects/villa-b-north-star-allura/01.jpg",
+    "width": 1777,
+    "height": 1080,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAHxAAAgEEAgMAAAAAAAAAAAAAAQIDABESISIyQYGR/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/ANWaaNdF/dxUYlDcXTE2JGu1HMi53xHymTcIB8Cgv//Z"
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a console with a botanical print front and wall-mounted bird sculptures",
+     "poster": {
+      "src": "/projects/villa-b-north-star-allura/02.jpg",
+      "width": 1539,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAQF/8QAIBAAAgEEAgMBAAAAAAAAAAAAAQIDABESIQQFMUKBwf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8A0YcI+TKsZA38p2LkKAx0wt51U0cKNMxOV7n2NOxhReOGGV1OruT+0Sr/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a dining area and teal kitchen beside a botanical-print console",
+     "poster": {
+      "src": "/projects/villa-b-north-star-allura/03.jpg",
+      "width": 1756,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAID/8QAIRABAAEEAgEFAAAAAAAAAAAAAQIDBBEhACISEyMxQWH/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AVKrAuasEiS2xxGQr+vxzS2qeo9amHxFzlB++EuO15veFN8i59urSafRUFjrPAv/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a kitchen with a teal island and a pink and grey column",
+     "poster": {
+      "src": "/projects/villa-b-north-star-allura/04.jpg",
+      "width": 1913,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAID/8QAIRAAAgEDAwUAAAAAAAAAAAAAAQIDAAQREjNREyExgYL/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AFGWRxqj7MAMDT5GeKqC5WUOOorSJwuMUm13Pms5dx/dBr//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a pooja space behind a brass lattice screen",
+     "poster": {
+      "src": "/projects/villa-b-north-star-allura/05.jpg",
+      "width": 1892,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAABP/EACEQAAIBAwMFAAAAAAAAAAAAAAEDAgAEERIxcjM1QWGx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABYRAAMAAAAAAAAAAAAAAAAAAAABMf/aAAwDAQACEQMRAD8AQ1JRcuDZiUYZ0gDajyuUxKwdQlM+8b+aYjut1yP2hXnTdzoVjiP/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a lounge with a sketched wall mural, built-in seating and a peach bar counter",
+     "poster": {
+      "src": "/projects/villa-b-north-star-allura/06.jpg",
+      "width": 1920,
+      "height": 1074,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIDBf/EAB4QAAIBBAMBAAAAAAAAAAAAAAECAAMEERIhMTOB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAABACH/2gAMAwEAAhEDEQA/AEWrXt6urqyIeRkkGaNrfEMuznnIGe5NPT5DX6MlIO3/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of the lounge and bar with open shelving",
+     "poster": {
+      "src": "/projects/villa-b-north-star-allura/07.jpg",
+      "width": 1920,
+      "height": 1077,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIDBf/EAB4QAAICAgIDAAAAAAAAAAAAAAECABEDBBIxMnGB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AIrlz6+Xi6lUJsWTc0NXeKuvJyCbr3EXz+Qy9GTCV//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of an open living and dining space with a patterned teal floor and sheer curtains",
+     "poster": {
+      "src": "/projects/villa-b-north-star-allura/08.jpg",
+      "width": 1920,
+      "height": 1074,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAH/xAAkEAABAwMBCQAAAAAAAAAAAAABAgMRAAQFEyEiMTQ1cXOBwf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AGDJMvWylXKAsTuQjbPqguX9sNZDctBaSBKCJMcKuP6fc+MfKPk+VPc1KP/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a dining table and chairs in front of a marbled art panel",
+     "poster": {
+      "src": "/projects/villa-b-north-star-allura/09.jpg",
+      "width": 1097,
+      "height": 1080,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAQABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAP/xAAeEAACAgIDAQEAAAAAAAAAAAABAgMEABESITFRMv/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBQlQWJEkkCDxSfuFtS7pSOrfk65Ae9jvIxbshpkYOrn1zobHwYavcM1aRJAjIX1xY6JwL/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Design render of a bedroom with a padded grey headboard wall and round wall plates",
+     "poster": {
+      "src": "/projects/villa-b-north-star-allura/10.jpg",
+      "width": 2200,
+      "height": 1637,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAECBf/EAB8QAAICAQQDAAAAAAAAAAAAAAECAwQAERIhURNBcf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A0rtySFgylSnZPrIq33ncAMv0Y5KscsUAYtoORzglOKGXyLu39k5Jf//Z"
+     }
+    },
+    "layout": "full"
+   }
+  ]
  }
 };
