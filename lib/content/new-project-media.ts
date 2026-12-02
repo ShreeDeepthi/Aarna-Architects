@@ -2777,5 +2777,659 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
     "layout": "full"
    }
   ]
+ },
+ "atri-consultancy": {
+  "hero": {
+   "kind": "image",
+   "alt": "Meeting room with a long patterned-tile table, a wall screen and glass partitions",
+   "poster": {
+    "src": "/projects/atri-consultancy/03.jpg",
+    "width": 2200,
+    "height": 1466,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAUG/8QAHRAAAwACAwEBAAAAAAAAAAAAAQIDABEEEiExwf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8Aa9uQa2nMDsoLIu/rfmDve6x3ZSrlNsF9G/fMqchQFkRsFn0x39zPcWtLV5KVo7qpPUFj5hDX/9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Glass-partitioned office with a timber and tile-topped table and a woven ceiling feature",
+     "poster": {
+      "src": "/projects/atri-consultancy/01.jpg",
+      "width": 2200,
+      "height": 1466,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAABP/EACAQAAICAQMFAAAAAAAAAAAAAAECAxEABBIhBRMxUWH/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AcsskcjHts1qBx65w+t6vEjMh4kaqUrj9OoXcQK3R0fuA1sMZDMVBavJwL//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Passage beside a glass wall with wall-mounted planters and a large potted plant",
+     "poster": {
+      "src": "/projects/atri-consultancy/02.jpg",
+      "width": 2200,
+      "height": 3298,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAwb/xAAkEAACAQQBAgcAAAAAAAAAAAABAgMABBESMSFBBRMiIzJRYv/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AtwXEE0KurrgjueKVurq3PtpKm5OCQfiKx8Li2tlP5YdeM56VGNpLHeMjyL5rHOPok8VKnUgrAmqLhR2FKzMJG9OgYnIYqMiiig//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Detail of the tiled meeting table with a timber slatted base and desks beyond",
+     "poster": {
+      "src": "/projects/atri-consultancy/04.jpg",
+      "width": 2200,
+      "height": 3297,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQDBQb/xAAjEAACAgEDAwUAAAAAAAAAAAABAgADBAUSIRExQRMUMkJS/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABcRAQEBAQAAAAAAAAAAAAAAAAEAAjH/2gAMAwEAAhEDEQA/AK9rMqlBZvdWVQB17mR3XZGGCWdWNg5Pmaar2+Ug9Nufye8VzqcAcWqr2D6p8oBJuUmtOwjQXF20qV6CLnT9t9th2gMeAPAhCIAiq9v/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Glass and cane partitions along a grey-floored corridor with a desk in the distance",
+     "poster": {
+      "src": "/projects/atri-consultancy/05.jpg",
+      "width": 2200,
+      "height": 3297,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQBAwX/xAAhEAACAgEEAgMAAAAAAAAAAAABAgMRAAQSEyEFMUFRYf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEB/9oADAMBAAIRAxEAPwDchZWij4yUJcK191ifkJ2EoWOa1AFnaPvFdFq3OoaEG1DbgK+aGR5CXlealCjZQ/T3d5O2KyU7HpOLaTOzlewPQyjXxLJRDte2j2MMMQ//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Timber window seat running below a wide window onto trees",
+     "poster": {
+      "src": "/projects/atri-consultancy/06.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIDBP/EACAQAAICAgEFAQAAAAAAAAAAAAEDAgQAESESFDFRcaL/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/8QAFxEBAAMAAAAAAAAAAAAAAAAAAAERIf/aAAwDAQACEQMRAD8AK7yFpQsSjsLiJb3wdDxlF3q8mRgyY6SSN8j5mOtSrlI2v9HH7OvGR0sceyThUnH/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Waiting area with floral-cushioned armchairs, a cane bench and a screen of round plates",
+     "poster": {
+      "src": "/projects/atri-consultancy/07.jpg",
+      "width": 2200,
+      "height": 3293,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFBP/EACMQAAEDAwQCAwAAAAAAAAAAAAEAAgMEERIhQVFxBRMxgZH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEQH/2gAMAwEAAhEDEQA/AKoq4365EcXTGsfKAWDIHfZR46plO6RtgWx2IHPX6qFL5CONmHqkyB5tl1dFajE6Bt9GA/SSKVgLnEWJ+d0IRMV1/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Seating area with a cane sofa, round tables and pendant lights beside glass partitions",
+     "poster": {
+      "src": "/projects/atri-consultancy/08.jpg",
+      "width": 2200,
+      "height": 1468,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAHhAAAQQDAAMAAAAAAAAAAAAAAQIDERIABCEFMVH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFREBAQAAAAAAAAAAAAAAAAAAEQD/2gAMAwEAAhEDEQA/AN2s/rJcsVCFCQKzOVc2Wkb7QvVsosQR74cD8cyhwKCwSPknH9NltLZQEipkwe4FmF//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Corridor lined with a steel-framed screen of round woven plates",
+     "poster": {
+      "src": "/projects/atri-consultancy/09.jpg",
+      "width": 2200,
+      "height": 3295,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAiEAACAgEEAQUAAAAAAAAAAAABAgMRAAQSIUExExRDcXL/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABAhH/2gAMAwEAAhEDEQA/AOkyzPGzmYoKIKEA9dHJ9KobTMWQBvUA5FmvvNylvcsoQFGFG/ziJJjFLHCiKkZKEgNdmsmkxxQJU8157PGRapQ+rjkXdS7fj2jxhhhq8Mj/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Corridor with a grey storage wall and cane-panelled glass partitions",
+     "poster": {
+      "src": "/projects/atri-consultancy/10.jpg",
+      "width": 2200,
+      "height": 1474,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwIE/8QAIhAAAgAFAwUAAAAAAAAAAAAAAQIAAwQRMQUTIRJCUaGx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AGapJ1eWu4ejwcE2MRTzZe2iutwxIIycxjQ31OVfni/owtMxEtQD3H7AX//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Workstations with a curved cane-lattice panel behind a long desk and plants",
+     "poster": {
+      "src": "/projects/atri-consultancy/11.jpg",
+      "width": 2200,
+      "height": 1468,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAIF/8QAIBAAAgEEAQUAAAAAAAAAAAAAAQMCAAQREiEiIzFCUf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAFREBAQAAAAAAAAAAAAAAAAAAAEH/2gAMAwEAAhEDEQA/AJtWwlayIn3AQI6/KUlyIrYXtO4HTnPFYlpIy1BPnk0hgEWjHsMHPNTpx//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Terracotta herringbone tile wall with an arched brass pendant and a bench",
+     "poster": {
+      "src": "/projects/atri-consultancy/12.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMCBAUG/8QAIxAAAQQCAQMFAAAAAAAAAAAAAgABAxEEEiEFEzEyQUJS0f/EABQBAQAAAAAAAAAAAAAAAAAAAAT/xAAYEQADAQEAAAAAAAAAAAAAAAAAAQISMf/aAAwDAQACEQMRAD8ARJ3SmlBpC13fi+FBophApANxZuHok3esuZr+bq9GLFjG1+7Id00OmU0c6GXJLkEbR+onfytRupTQjEEUYa6Wd/a/ykISsoJuuH//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Cabin with a timber desk, cane-fronted storage and two leather chairs",
+     "poster": {
+      "src": "/projects/atri-consultancy/13.jpg",
+      "width": 2200,
+      "height": 3296,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUDBP/EACIQAAICAQQBBQAAAAAAAAAAAAECAxEABAUhURMSIjFBcf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwCi76eNSUkQADMGmsWnuHYODIonMgWoVJtuhnLqNzgWbxopJviuB8111zk9UxUk0mnRDHAvoX7WrB/ckaja18hdFrmxyQRjGKDX/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Wall panel inscribed with Sanskrit verses beside a cane-fronted cabinet",
+     "poster": {
+      "src": "/projects/atri-consultancy/14.jpg",
+      "width": 2200,
+      "height": 3296,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAD/xAAjEAACAQMDBAMAAAAAAAAAAAABAgMABBEFIUESEyIxMlKh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAP/xAAYEQEBAQEBAAAAAAAAAAAAAAABABECQf/aAAwDAQACEQMRAD8AXHeWh8g5hY/YbUpLhiXHT8DgmgxaXcSKAYmXHLHGP2kR3UaTzg5I7hyRxtUxajyeTmlMoK7lT7HqjNpNtMchCjHlSRVVQdiYX//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Cane-fronted chest of drawers and a lamp against a botanical tile wall",
+     "poster": {
+      "src": "/projects/atri-consultancy/15.jpg",
+      "width": 2200,
+      "height": 3298,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAwb/xAAjEAACAgEDAwUAAAAAAAAAAAABAgADIQQRQQUSMhMiMUNR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAYEQADAQEAAAAAAAAAAAAAAAAAASECMf/aAAwDAQACEQMRAD8Ao2A94wPIczNrhZbaiHcIQDjmVW0aOwIxkYnP+sKrbWU07u/u3c8Y/JNQo6P6XqVt/UKalclS25AA+AIm5buOX8z9yjmEIc8FuM//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "View into a cabin with a timber desk and a botanical tile wall",
+     "poster": {
+      "src": "/projects/atri-consultancy/16.jpg",
+      "width": 2200,
+      "height": 3296,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACQQAAIABgIABwAAAAAAAAAAAAECAAMEBRExEiEUIjJRYXGB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhEDEQA/AH2KcgtdMkzkueWGx1swXVlLU6rkgFuz9CJbJX01Jb1FTLZvJkEjK7OofdHR2pZkv0uGYD21EtVTMZ1tt/iLcp5HD7/CYuuxEtKQHA4KVz8YEEENEf/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Planted passage beside a glass wall, with a floor in dappled light",
+     "poster": {
+      "src": "/projects/atri-consultancy/17.jpg",
+      "width": 2200,
+      "height": 3297,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAQP/xAAiEAACAQMEAgMAAAAAAAAAAAABAgMABBEFITFBEhMikeH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABYRAQEBAAAAAAAAAAAAAAAAAAABEf/aAAwDAQACEQMRAD8Aa0y8SaL5DDDY7Vt/qNvEpjVgZOMY4rlo0Q9cbBOR5MfsVP1awMV6XLO5c5yF2A6qZdVV31wwLhEAwOf2lp5w+VJKjvuiikP/2Q=="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "dream-ville": {
+  "hero": {
+   "kind": "image",
+   "alt": "Lounge with a yellow chair, a grey sofa and a mural of snowy peaks",
+   "poster": {
+    "src": "/projects/dream-ville/03.jpg",
+    "width": 2200,
+    "height": 1467,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQT/xAAfEAACAQQCAwAAAAAAAAAAAAABAgMABBESITFRUnH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFxEBAAMAAAAAAAAAAAAAAAAAABIhQf/aAAwDAQACEQMRAD8ASmkgjUEoE4HBfqi73WdSrOSPVWwKOluJYkUo5U7EZ+dVJcSPLl3Ys3mhcix//9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Entrance hall with a painted fluted mural wall and a lounge of blue and yellow seats",
+     "poster": {
+      "src": "/projects/dream-ville/01.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQMFBv/EACEQAQEAAgECBwAAAAAAAAAAAAIBAAMhBAUREhMiMUFh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAXEQADAQAAAAAAAAAAAAAAAAAAARFB/9oADAMBAAIRAxEAPwBXbKDqjthps92Uer7hdWtvp2NhJt8379cZnC1NkMth8PjD6jCpCpN4snGBXSjmH//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Blue floor seat and a painted round table in front of a mountain mural",
+     "poster": {
+      "src": "/projects/dream-ville/02.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAv/EACEQAAEEAQQDAQAAAAAAAAAAAAEAAgMEERIhIkETMXEU/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQME/8QAGxEAAgIDAQAAAAAAAAAAAAAAAQIAAxEhQRL/2gAMAwEAAhEDEQA/AKXV7VrU6zKYoh7bHtt99rUFWtEWlxYD0c/Efrrua7Q4EDskgkpYs1OJPjOSMkjPYTscho9kF6rYhs5IgOTlpIyQmCZ74yyVsR6PDZCFlSw2orNLeQhOJ//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Shelves forming a lettered wall feature above a low black console",
+     "poster": {
+      "src": "/projects/dream-ville/04.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAMF/8QAIRAAAgEEAgIDAAAAAAAAAAAAAQIDAAQRIRJBBTEUIuH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwBN2J/lTizhjdB6JJ03fdTtnu4ZMz2670FUn7noe9VhyE3EatMSzcmOc47/ACkeMUJcKq54sykjOd0SKf/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dining table with a navy fluted base against a grey patterned wall",
+     "poster": {
+      "src": "/projects/dream-ville/05.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBf/EACMQAAIBAwQBBQAAAAAAAAAAAAECAwAEEQUSITETMkFRcYH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERAiH/2gAMAwEAAhEDEQA/ALriZbYZc99Ae9Sx3jzzoqjauR+1Nd3MbrxOpUM3GOaWxnRZDIzDauCTRy3OiYr6Pcy3A2KGBGN3QH3WqNG22oj8h9OD8UUU4E//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Dark fluted wall with open shelves and a copper wall-hung basin",
+     "poster": {
+      "src": "/projects/dream-ville/06.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgAE/8QAIhAAAQQCAgEFAAAAAAAAAAAAAgABAxEEBRIxISJBQ2Fx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGBEBAAMBAAAAAAAAAAAAAAAAAAEhQTH/2gAMAwEAAhEDEQA/ANG7E4cUMmEuBjQ3V+HR4ttnD8ov98WSjdNepd+6MUVKApRfgNuL+f1K1bwh2WWE2JJHfpAxbvt/dHjGI3JisafpSlmekP/Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a framed artwork, a dark marble floor and a white bed",
+     "poster": {
+      "src": "/projects/dream-ville/07.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAhEAACAgICAQUAAAAAAAAAAAABAwIRAAQSMSETImGBof/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERAiH/2gAMAwEAAhEDEQA/AJJaZiJlAjl1RvGlmHOjIA10TlK2a6ghTJGEz0JAi/GNJlrw3VsZwFRIJPfxgoLph+g3aeGnWkTdj20P3F5scp4WCxVHzEmwPo4YZOeiz//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Child room with an arched green alcove, a herringbone floor and a low bookshelf",
+     "poster": {
+      "src": "/projects/dream-ville/08.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwAF/8QAHhAAAgEFAQEBAAAAAAAAAAAAAQIDAAQREiEiMUH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABcRAAMBAAAAAAAAAAAAAAAAAAABEiH/2gAMAwEAAhEDEQA/ANG3S3ULtIEVlJ79or1UbVIn2jz1gMDGKh4h8c5+UkDsxCMcqw6DUbwbR//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Arched alcove bed with soft toys between white cupboards with coloured dots",
+     "poster": {
+      "src": "/projects/dream-ville/09.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAAF/8QAIhAAAgIBAwQDAAAAAAAAAAAAAQIAAxEEEzEFIUFhElGR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAEhAv/aAAwDAQACEQMRAD8A0KXa6p2cAfFiO3qAfUvax2uyjz9xwBXp+owMZLkn8gNKo2gCMH3DjJWNqpr01DU5Lo3I4lZXRepUuyE+eZSmdwZZ/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Child room with an arched alcove, dotted cupboards and book shelves",
+     "poster": {
+      "src": "/projects/dream-ville/10.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQMEBf/EAB4QAAICAgMBAQAAAAAAAAAAAAECAxEABBIhQTFR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAYEQACAwAAAAAAAAAAAAAAAAAAAQIREv/aAAwDAQACEQMRAD8A0OOoqKq7Ad6Fj737idq49SR64sFJFefmTa7ExCzfWCUlY2o1YyLlY8n/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom corner with a large plant, a framed painting and a woven ceiling panel",
+     "poster": {
+      "src": "/projects/dream-ville/11.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAUA/8QAIhAAAgIBAwQDAAAAAAAAAAAAAQIDEQAFEjEEEyEiMkGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAXEQEBAQEAAAAAAAAAAAAAAAABABES/9oADAMBAAIRAxEAPwCk2lTbzU0YW/HoSf3EQaWw+XUtzfqgGD1OaZdTRVZ1jVdx23XB5yhpk5liYvL3DfNV9ZAG1dNCm69+6xDsLFVeHn1WWMxMSzUTfnNmxYL/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a timber-framed woven ceiling, a pink bed and floral curtains",
+     "poster": {
+      "src": "/projects/dream-ville/12.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAAG/8QAHhABAQACAgIDAAAAAAAAAAAAAQIDBAAREhMhMVH/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAFB/9oADAMBAAIRAxEAPwC0MOvs+DLcC/dJxOU1o1ypuffMJ4svM/sZ8prqXQidfPESuTI1aqSh3+dcJDj/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a framed painting, a large plant and a timber-lined ceiling",
+     "poster": {
+      "src": "/projects/dream-ville/13.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAwX/xAAgEAACAgICAgMAAAAAAAAAAAABAgMEABEFEiGBIlFx/8QAFAEBAAAAAAAAAAAAAAAAAAAAA//EABcRAQADAAAAAAAAAAAAAAAAAAABIUH/2gAMAwEAAhEDEQA/AFqcdXsRh4ZX0U7DsB96xY6MSOpFqMufiVHvJLzSR8dCyMVY6JI/co2STJWbflV2PeBFEx//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bathroom with a printed vanity and a stone basin against large grey tiles",
+     "poster": {
+      "src": "/projects/dream-ville/14.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFAQT/xAAjEAACAQQCAAcAAAAAAAAAAAABAgMABBIhEUEFEyIxMlFh/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwCWISqsy6I7FbFFmwUDY2T90wZBGXtjxrdU7CzjaIzxk4jj5Hk0ElfDvMjOchVj7MOq6bFblIZYWUaIORPpI/KKKKX/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Wall-hung timber vanity with a black stone top and a dark basin",
+     "poster": {
+      "src": "/projects/dream-ville/15.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAE/8QAIxAAAgAFBAIDAAAAAAAAAAAAAQIAAwQRExIxQWEyUSFCcf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAERIf/aAAwDAQACEQMRAD8AFq6VZNTdk1LyPcZ3EzGFZiUGwPEM1qioBC+R2goZNJWYtxfyG0KYNC9JVTKYmaJWRLWYckde4xzJzVLaiuOT9Vt8nvr8iiiZtKrkP//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Terrace with a vertical garden, a brass peacock and a cane chair",
+     "poster": {
+      "src": "/projects/dream-ville/16.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAv/EACIQAAEDAwQDAQAAAAAAAAAAAAECAxEABBITITFBBSJRgf/EABUBAQEAAAAAAAAAAAAAAAAAAAED/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAECESEDMf/aAAwDAQACEQMRAD8AkVe3bKyMgsA8GqW/JOvA6I0QDBVyo/vVIuEjNwkgQdh9kxTbBgptHXipEZkxO/NS5O/Qd2zVvaNPtLUvJSphUqO/dNcbWW9PL1+QKKKpDYoIvD//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Living area with floral armchairs, a cream sofa and a woven rug",
+     "poster": {
+      "src": "/projects/dream-ville/17.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQMG/8QAIBAAAgEEAgMBAAAAAAAAAAAAAQIDAAQREiFBEzFRcf/EABQBAQAAAAAAAAAAAAAAAAAAAAP/xAAWEQEBAQAAAAAAAAAAAAAAAAABACH/2gAMAwEAAhEDEQA/AELhkinVY3GmDvnoj5Rd5c3LTssRYW+md1Tv9rStaQct4xsc81GOJEZgowD7GaNdkDL/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom with a framed artwork and a polished dark marble floor",
+     "poster": {
+      "src": "/projects/dream-ville/18.jpg",
+      "width": 2200,
+      "height": 3300,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMCBAX/xAAhEAACAgIBBAMAAAAAAAAAAAABAgMRAAQSEzFBYSEiUf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwC00xUrSWWNd6xsUjPyHDiVNd78Y7ahiTpNwalNnipPg5HUlg2I3m13DqW8ehiYVgvsExxq5tqomrxevKumhWPkVJ+6j4J/CPYwwyK//9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "elemmentz": {
+  "hero": {
+   "kind": "image",
+   "alt": "Bedroom display with a red lacquered wardrobe wall, a timber headboard and a desk",
+   "poster": {
+    "src": "/projects/elemmentz/03.jpg",
+    "width": 2200,
+    "height": 1467,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQID/8QAIBAAAQMEAgMAAAAAAAAAAAAAAQIDEQAEEjEUISJRYf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAYEQEBAAMAAAAAAAAAAAAAAAABAAIhQf/aAAwDAQACEQMRAD8AJbu3FQgt7MEx1UcEOFOOIyVEJE9e6QtG0uvFLgyASSB9rYKNuohnwncDdE3PNOF//9k="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Entrance passage in copper-toned timber leading to a blue reception wall",
+     "poster": {
+      "src": "/projects/elemmentz/01.jpg",
+      "width": 2200,
+      "height": 3298,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQBAwX/xAAfEAACAgEFAQEAAAAAAAAAAAABAgADEQQSITGhMlH/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABgRAQADAQAAAAAAAAAAAAAAAAEAAhIR/9oADAMBAAIRAxEAPwDCUGhsWKw5wOO5NlgtY1oh3nyMNVbfYdqM2M9HyWNpLqqzbZQyH5DQFTOom7rMf0C3VneG2lucY6jWva1tM1RKktg9/kISYvJVqdn/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Display corner with two perforated metal chairs, an oval mirror and potted plants",
+     "poster": {
+      "src": "/projects/elemmentz/02.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMEBf/EAB4QAAICAgIDAAAAAAAAAAAAAAECAxEABCExEkGR/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwAIoNSWBFNK90byRdSBtaQiQSME+d84/RjSbWcSDy4B7r3mls60KpSxKBVcCsDH/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Rose-coloured wardrobe wall beside a dressing unit with fluted glass doors",
+     "poster": {
+      "src": "/projects/elemmentz/04.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwIE/8QAIhAAAgIBAgcBAAAAAAAAAAAAAQIDEQATIQQSIjEyUWFx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABcRAAMBAAAAAAAAAAAAAAAAAAABEQL/2gAMAwEAAhEDEQA/AMUPKkqjV00IumFgYnEIrCU9Rrxsbn9wYt0ViAT7OXMLhY73Vd/uGj0qz//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom display with a red wardrobe wall and a steel-framed glass partition",
+     "poster": {
+      "src": "/projects/elemmentz/05.jpg",
+      "width": 2200,
+      "height": 1468,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQIE/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQhERMxQSJRkf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEBAQEAAAAAAAAAAAAAAAABAAJB/9oADAMBAAIRAxEAPwAPeWcBZYRxyamS1MahkBII64+06tvEqDSNc+81muGJTbJ8BkL1RCe9Dy//2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bed in front of a glass-framed bathroom display with a lit mirror and navy vanity",
+     "poster": {
+      "src": "/projects/elemmentz/06.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAMF/8QAHxABAAEEAQUAAAAAAAAAAAAAAQIAAwQhERNBQqHw/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABcRAAMBAAAAAAAAAAAAAAAAAAABERL/2gAMAwEAAhEDEQA/AMzGwLWROAKRfVUtYNhvSiMyQkeU8vijQ1CPCmuzScS/d65BmsUdO6OYhWs//9k="
+     }
+    },
+    "layout": "full"
+   }
+  ]
+ },
+ "kurage": {
+  "hero": {
+   "kind": "image",
+   "alt": "Lounge with a tan sofa and a ceiling of black linear light fittings",
+   "poster": {
+    "src": "/projects/kurage/01.jpg",
+    "width": 2200,
+    "height": 1439,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQG/8QAHxAAAwACAgIDAAAAAAAAAAAAAQIDBBEAIRMiMUJR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAwT/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8AVqYtpM0WeaqQGBG9HXAjOPkOrq1NH0Cn4/d80GLGSYihJooI7AUDfJcyU54/oir39Rrk1pn/2Q=="
+   }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Glass door set in a timber frame with a line of light along the floor",
+     "poster": {
+      "src": "/projects/kurage/02.jpg",
+      "width": 2200,
+      "height": 3312,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAECAwT/xAAhEAACAgEEAgMAAAAAAAAAAAABAgARAwQSITFBUXGBsf/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAGhEAAgIDAAAAAAAAAAAAAAAAAAERIQIxQf/aAAwDAQACEQMRAD8AznM/AoFRxVejBwjBTTAnxu6kUNqPv9jyGgPgQ5KpKncC05U4lO8H2K83K9ZkCr2KrqEIXsfD/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Black and white linear lights hanging at different heights from the ceiling",
+     "poster": {
+      "src": "/projects/kurage/03.jpg",
+      "width": 2200,
+      "height": 1461,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAQF/8QAIBAAAgIBAwUAAAAAAAAAAAAAAQIAAxEEEjETQVFhkf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEh/9oADAMBAAIRAxEAPwC6uu1H2KuV7eo1VTorBBtUcBvE0VYlayeSMn5AJ6knCuP/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Vertical green wall inside a glass-walled room beneath linear ceiling lights",
+     "poster": {
+      "src": "/projects/kurage/04.jpg",
+      "width": 2200,
+      "height": 1461,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgMF/8QAIhAAAgEEAgEFAAAAAAAAAAAAAQIDAAQFERIhIjFBUWFx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAVEQEBAAAAAAAAAAAAAAAAAAAAQf/aAAwDAQACEQMRAD8A0LiYR2i3EkfFdAeJ79aFrcR5ONERCrKORH1uoZTww8cak8dA9nfv80MLBGqQTqCJCWUnkex+VAq//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Window seat with timber storage beneath a window onto treetops",
+     "poster": {
+      "src": "/projects/kurage/05.jpg",
+      "width": 2200,
+      "height": 3296,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACMQAAIBAwMEAwAAAAAAAAAAAAEDAgAEERITIgUhQXEVMVH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAP/xAAYEQEAAwEAAAAAAAAAAAAAAAAAAQIRIf/aAAwDAQACEQMRAD8A2t2IK8Uxz4lRHmpUhRgkygzVpyTnGePupL+4iq3a1RlqgO0Scge6zm2cOwxD8hZDnvrA8/YpUupOlbtVKUZRYeWR3z+0UVF//9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Desk by plant shelving with a computer and an office chair",
+     "poster": {
+      "src": "/projects/kurage/06.jpg",
+      "width": 2200,
+      "height": 1403,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQP/xAAhEAACAQQCAgMAAAAAAAAAAAABAgQAAxESBSEjMTJBkf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAAQD/2gAMAwEAAhEDEQA/ALcTLMCIVmMNixOruAw/aTF5JMbdRgHv3mgUtpd5byIr4x8hml7Q1juB0M/VQIX/2Q=="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Designers working at a faceted black desk in a bright office with large windows",
+     "poster": {
+      "src": "/projects/kurage/07.jpg",
+      "width": 2200,
+      "height": 1469,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIDBf/EACEQAAEEAQQDAQAAAAAAAAAAAAECAwQRABMhQWEFBhJR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQADAQAAAAAAAAAAAAAAAAAAAhEB/9oADAMBAAIRAxEAPwCyfIR4aUJdaOuqgR9UK5PeLL9gZMYGNSl2AUDjf9w7PRhqgKNVZGZAjtMLJbQAaPeQrCTD/9k="
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Open shelving beside a window seat under linear ceiling lights",
+     "poster": {
+      "src": "/projects/kurage/08.jpg",
+      "width": 2200,
+      "height": 1461,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAwX/xAAfEAACAgICAwEAAAAAAAAAAAABAgMEABEhMQUSIpH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAv/EABURAQEAAAAAAAAAAAAAAAAAAAEA/9oADAMBAAIRAxEAPwCnWZJDMgkXUb+v0u9YFx6xQmS2kIDsgJPBIA4H7j1/GU7ZLWIFkKuwGyet5QSpXroI4YY0QEkAL1kjG//Z"
+     }
+    },
+    "layout": "full"
+   },
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Office with a large ring pendant light above workstations and black chairs",
+     "poster": {
+      "src": "/projects/kurage/09.jpg",
+      "width": 1600,
+      "height": 2400,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIFA//EAB8QAAICAgMAAwAAAAAAAAAAAAECAxEAMQQSIQUiQf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AYIZIbQMbGwNYqwP1UdWvXo3lOTiKhkKi6aip1dbxeMg6sEWmXdjwZFYTTTQQyQT32eQKCH7E2a2f33I3A5MnH+WaJJpSqllIZvq1A1eGGB//2Q=="
+     }
+    },
+    "layout": "full"
+   }
+  ]
  }
 };
