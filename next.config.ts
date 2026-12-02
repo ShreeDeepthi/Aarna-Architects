@@ -69,14 +69,14 @@ const nextConfig: NextConfig = {
     // Every other old project address (found in the Internet Archive copy of the old site) -> its new page.
     const oldProjects: Record<string, string> = {
       "apartment-at-cosmosmadhapur-hyderabad": "apartment-at-cosmos-madhapur",
-      "apartment-at-hitech-city-hyderabad": "apartment-at-hitech-city",
+      "apartment-at-hitech-city-hyderabad": "apartment-at-kondapur",
       "apartment-at-my-home-vihanga-hyderabad": "apartment-at-my-home-vihanga",
       "apartment-at-the-peak-hyderabad": "apartment-at-the-peak",
       "atri-consultancy-corporate-office-hyderabad": "atri-consultancy",
       "dsr-the-first-hyderabad": "dsr-the-first",
       "e-thames-business-school-hyderabad": "e-thames-business-school",
       "elemmentz-hyderabad": "elemmentz",
-      "farmhouse-at-shankarpalli-hyderabad": "farmhouse-at-shankarpalli",
+      "farmhouse-at-shankarpalli-hyderabad": "home-in-a-mango-orchard",
       "guest-house-at-tirumala-andhra-pradesh": "guest-house-at-tirumala",
       "jenugudu-mysore-independent-multi-user-residence": "jenugudu",
       "kurage-advertising-and-media-house-bengaluru": "kurage",

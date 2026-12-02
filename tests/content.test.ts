@@ -72,7 +72,7 @@ describe("old-site content", () => {
   });
 
   it("covers every redirect target in the spec (section 11) with a real project page", () => {
-    for (const slug of ["dream-ville", "biophilic-workspace", "woxsen-curated-dining", "hillridge-springs-apartment"]) {
+    for (const slug of ["dream-ville", "atri-consultancy", "woxsen-curated-dining", "hillridge-springs-apartment"]) {
       expect(projects.some((p) => p.slug === slug)).toBe(true);
     }
   });
@@ -83,7 +83,7 @@ describe("recovered old-site project text", () => {
     const by = (s: string) => projects.find((p) => p.slug === s)!;
     expect(by("aikyam").brief).toContain("The home we were tasked to design");
     expect(by("aikyam").sections?.[0]?.body.length).toBeGreaterThan(3000);
-    expect(by("apartment-at-hitech-city").area).toBe("1600 sq.ft");
+    expect(by("apartment-at-kondapur").area).toBe("1600 sq.ft");
     expect(by("villa-at-madinaguda").area).toBe("3500 sqft");
     expect(by("jenugudu").area).toBe("2500 sqft");
     expect(by("jenugudu").brief).not.toContain("OLYMPUS"); // image caption noise removed
@@ -120,7 +120,7 @@ describe("redirects (spec 11)", () => {
     expect(rules.every((r) => r.statusCode === 301)).toBe(true);
     const map = Object.fromEntries(rules.map((r) => [r.source.replace("{/}?", ""), r.destination]));
     expect(map["/projects/dream-ville-apartment-at-hyderabad"]).toBe("/projects/dream-ville");
-    expect(map["/projects/biophilic-workspace-hyderabad"]).toBe("/projects/biophilic-workspace");
+    expect(map["/projects/biophilic-workspace-hyderabad"]).toBe("/projects/atri-consultancy");
     expect(map["/projects/woxsen-fine-dining-curated-dining-experience-hyderabad"]).toBe("/projects/woxsen-curated-dining");
     expect(map["/projects/apartment-at-hillridge-springs-hyderabad"]).toBe("/projects/hillridge-springs-apartment");
     expect(map["/awards-honours"]).toBe("/recognitions/awards");

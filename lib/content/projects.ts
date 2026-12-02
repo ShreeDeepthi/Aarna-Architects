@@ -46,12 +46,10 @@ export const projects: Project[] = [
   p("villa-at-myspace-courtyard", "Villa at Myspace Courtyard", "residential", "Hyderabad", 1),
   p("apartment-at-the-peak", "Apartment at The Peak", "residential", "Hyderabad", 2),
   p("apartment-at-my-home-vihanga", "Apartment at My Home Vihanga", "residential", "Hyderabad", 3),
-  p("apartment-at-hitech-city", "Apartment at Hitech City", "residential", "Hyderabad", 4),
   p("apartment-at-cosmos-madhapur", "Apartment at Cosmos, Madhapur", "residential", "Hyderabad", 5),
   p("villa-at-sainikpuri", "Villa at Sainikpuri", "residential", "Secunderabad", 6),
   p("villa-at-jubilee-hills", "Villa at Jubilee Hills", "residential", "Hyderabad", 7),
   p("villa-at-madinaguda", "Villa at Madinaguda", "residential", "Hyderabad", 0),
-  p("farmhouse-at-hyderabad", "Farmhouse at Hyderabad", "residential", "Hyderabad", 1),
   p("dream-ville", "Dream Ville", "residential", "Apartment at Hyderabad", 2),
   // Found on the old site (Internet Archive) but not in the client's project list. CLIENT TO CONFIRM.
   p("jenugudu", "Jenugudu: Independent Multi-user Residence", "residential", "Mysore", 3),
@@ -75,7 +73,6 @@ export const projects: Project[] = [
   p("the-atelier", "THE ATELIER: Architecture Design Studio", "commercial", "Hyderabad", 4),
   p("elemmentz", "ELEMMENTZ", "commercial", "Hyderabad", 5),
   p("tile-box", "TILE BOX", "commercial", "Hyderabad", 6),
-  p("biophilic-workspace", "Biophilic Workspace", "commercial", "Hyderabad", 7),
   // Title taken from the old site's page address only; category (institution) is a guess. CLIENT TO CONFIRM.
   p("rose-school", "Rose School: Rotary Own School Education Program", "commercial", "Hyderabad", 0),
   p("sthree-shakthi-hastakala", "Sthree Shakthi Hastakala", "commercial", "Hyderabad", 6, {
@@ -90,7 +87,6 @@ export const projects: Project[] = [
   }),
   // Ongoing (the old site's "Upcoming")
   p("guest-house-at-tirumala", "Guest House at Tirumala", "ongoing", "Andhra Pradesh", 0),
-  p("farmhouse-at-shankarpalli", "Farmhouse at Shankarpalli", "ongoing", "Hyderabad", 1),
   p("villa-a-north-star-allura", "Villa A at North Star Allura", "ongoing", "Kokapet, Hyderabad", 2),
   p("villa-b-north-star-allura", "Villa B at North Star Allura", "ongoing", "Kokapet, Hyderabad", 3),
   p("atri-consultancy", "Atri Consultancy: Corporate Office", "ongoing", "Hyderabad", 4),
@@ -123,7 +119,7 @@ export const projectBySlug = (slug: string) => projects.find((x) => x.slug === s
 /** The six "Selected works" on Home. CLIENT TO APPROVE the selection. */
 export const selectedSlugs = [
   "aikyam",
-  "biophilic-workspace",
+  "atri-consultancy",
   "dream-ville",
   "woxsen-curated-dining",
   "hillridge-springs-apartment",

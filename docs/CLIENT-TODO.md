@@ -66,7 +66,7 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] **Hero captions** (spec 8.1): "Divine through Design." / "Good design gives divinity to space and dignity to those who live in it." / "Usefulness. Beauty. Delight." / "We design the spaces that choose us." / "Small, steady steps build a lasting forest."
 - [ ] **Why Us** rewrite (typos fixed, French fragment translated, no claims changed). Includes the claims "global exposure over the last two decades" and "four out of every five projects ... nominated": the client should confirm both are still true.
 - [ ] **Category intros** (Residential, Commercial) corrected for typos and spelling.
-- [ ] **Selected works** (Home): AIKYAM, Biophilic Workspace, Dream Ville, Woxsen, Hillridge Springs, The Atelier.
+- [ ] **Selected works** (Home): AIKYAM, Atri Consultancy (replaced Biophilic Workspace, see D-069), Dream Ville, Woxsen, Hillridge Springs, The Atelier.
 - [ ] Short UI text I wrote: portal blurbs ("Homes shaped around the way you live." etc.), projects intro, Details intro, "For career enquiries, please write to the email address above.", the thank-you line.
 - [ ] 404 copy is from the spec ("This path leads nowhere. Return to the grove.").
 - [ ] "Ongoing" is used for the old site's "Upcoming" projects.
@@ -90,7 +90,7 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] **Confirm:** the "Waltz to the graceful tune of this Hyderabad haven" article (Architect and Interiors India) is assumed to be **Aikyam**. That site blocks automated reads, so I could not check it. Also, the paste mentioned an **"Aikyam - TAD link"** (The Architects Diary) but the link itself did not come through; please resend it. Same for the **"Elemmentz - link"** label with no URL (I used the Architects Diary Elemmentz article, which is the one that came through).
 - [ ] **Headlines** of the two Architect and Interiors India articles are taken from their link addresses; please check the wording.
 - [x] Three new projects added: **Sthree Shakthi Hastakala** (Hyderabad), **Office of Sai Green Mobility** (Hyderabad), **Home in a Mango Orchard** (Shankarpalli, Hyderabad). Their **category, status, year and area are not known** (Sai Green Mobility's description is drafted from its photos, like the other two): please confirm (assumed: Sthree Shakthi Hastakala and Sai Green Mobility are commercial, the Mango Orchard home is residential).
-- [ ] **Possible duplicate:** "Home in a Mango Orchard, Shankarpalli" may be the same project as the old list's **"Farmhouse at Shankarpalli"** (currently shown under Ongoing). Keep both, or merge?
+- [x] Duplicate resolved (D-069): "Farmhouse at Shankarpalli" was removed; Home in a Mango Orchard is the same project.
 - [x] Photos downloaded from the Drive folders for **Home in a Mango Orchard** (42 photos) and **Sthree Shakthi Hastakala** (10 photos). Web-sized copies (2200px, EXIF/GPS stripped) are in the site; originals are kept out of the project.
 - [x] **Sai Green Mobility photos** received in the project's assets folder (11 photos) and added. The Drive link itself still returns 404, but it is no longer needed.
 - [ ] **Security:** the paste includes "aarna-architects.com/wp-content/form-submissions-logs.html", the **public log of everyone who used the old contact form**. I deliberately did not open it (it is personal data). It should be deleted from the old site immediately, and the old site's admin passwords changed.
@@ -103,4 +103,4 @@ The contact form returns "temporarily unavailable" until at least the database *
 ## Photos received 2026-11-30
 - [x] Photos added to 12 existing projects (see D-065). Projects with photos but no written description still show only the photos.
 - [x] The four remaining folders were added as **new project pages**: Apartment at Kondapur, Farmhouse at Gopanpalli, Apartment at Powai (Mumbai) and Villa at Tellapur (its testimonial now links to it).
-- [ ] **Confirm:** all four are assumed residential; Powai's city (Mumbai) is assumed. Is Kondapur the same as "Apartment at Hitech City", and Gopanpalli the same as "Farmhouse at Hyderabad"? If so, merge.
+- [ ] **Confirm:** all four are assumed residential; Powai's city (Mumbai) is assumed. (Kondapur = Hitech City and Gopanpalli = Farmhouse at Hyderabad were confirmed as duplicates, see D-069.)
