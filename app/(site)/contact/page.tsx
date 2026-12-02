@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import ContactForm from "@/components/contact/ContactForm";
 import Media from "@/components/ui/Media";
+import { photo } from "@/lib/content/static";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -32,7 +33,7 @@ export default function Contact() {
         {/* Image with the overlapping dark info card (reference layout) */}
         <div className="relative pb-6 md:pb-24" data-reveal>
           <div className="relative aspect-[432/486] w-[78%]">
-            <Media media={{ kind: "image", alt: "A window flooding a dark room with light, placeholder artwork", tone: 4 }} className="absolute inset-0 [&_img]:grayscale" sizes="432px" />
+            <Media media={photo("/projects/the-atelier/05.jpg")} className="absolute inset-0 [&_img]:grayscale" sizes="432px" />
           </div>
           <div className="on-dark relative -mt-24 ml-auto w-[94%] max-w-[364px] bg-charcoal p-6 text-white sm:p-8 md:absolute md:bottom-0 md:right-0 md:mt-0 md:w-[84%]">
             <div className="flex gap-4">

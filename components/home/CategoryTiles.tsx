@@ -1,11 +1,12 @@
 import TransitionLink from "@/components/motion/TransitionLink";
 import Media from "@/components/ui/Media";
+import { photo } from "@/lib/content/static";
 import type { MediaData } from "@/lib/content/types";
 
 const tiles: { label: string; href: string; media: MediaData }[] = [
-  { label: "Residential", href: "/projects/residential", media: { kind: "image", alt: "Residential, placeholder artwork", tone: 2 } },
-  { label: "Commercial", href: "/projects/commercial", media: { kind: "image", alt: "Commercial, placeholder artwork", tone: 5 } },
-  { label: "Details", href: "/details", media: { kind: "image", alt: "Details, placeholder artwork", tone: 6 } },
+  { label: "Residential", href: "/projects/residential", media: photo("/projects/aikyam/01.jpg") },
+  { label: "Commercial", href: "/projects/commercial", media: photo("/projects/the-atelier/01.jpg") },
+  { label: "Details", href: "/details", media: photo("/projects/tile-box/20.jpg") },
 ];
 
 /** Three tall tiles (reference). On desktop the hovered tile widens while its neighbours narrow. */

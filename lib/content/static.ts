@@ -1,6 +1,18 @@
 import testimonialData from "@/content/testimonials.json";
 import type { Award, Detail, MediaData, Publication, TeamMember, Testimonial } from "./types";
+import { newProjectMedia } from "./new-project-media";
 import { projects } from "./projects";
+
+/** A real project photograph by its web path (`/projects/<slug>/NN.jpg`), taken from the project photo sets. */
+export const photo = (src: string): MediaData => {
+  for (const m of Object.values(newProjectMedia)) {
+    if (m.hero.poster?.src === src) return m.hero;
+    const g = m.gallery.find((x) => x.media.poster?.src === src);
+    if (g) return g.media;
+  }
+  throw new Error(`No project photograph at ${src}`);
+};
+const heroOf = (slug: string): MediaData | undefined => newProjectMedia[slug]?.hero;
 
 // ---- Testimonials: verbatim from content/testimonials.json ----
 // Which testimonials have a project page. Elegance has none in the project lists.
@@ -22,6 +34,7 @@ export const testimonials: Testimonial[] = (testimonialData.testimonials as Arra
     order: t.order as number,
     project: t.project as string,
     projectSlug: slugFor[t.id as string],
+    thumb: slugFor[t.id as string] ? heroOf(slugFor[t.id as string]!) : undefined,
     author: t.author as string,
     authorTitle: t.authorTitle as string | undefined,
     paragraphs: t.paragraphs as string[],
@@ -167,33 +180,29 @@ export const team: TeamMember[] = [
 ];
 
 // ---- Details gallery: placeholder subjects from spec 1 and 6.3 (no project attribution yet) ----
-const d = (caption: string, aspect: Detail["aspect"], tone: number): Detail => ({
-  caption,
-  aspect,
-  media: { kind: "image", alt: `${caption} (placeholder)`, tone },
-});
+const d = (caption: string, aspect: Detail["aspect"], src: string): Detail => ({ caption, aspect, media: photo(src) });
 export const details: Detail[] = [
-  d("Rattan drawer front", "tall", 0),
-  d("Mandala partition", "square", 1),
-  d("Botanical wallpaper", "tall", 2),
-  d("Terracotta brick wall", "wide", 3),
-  d("Teak slat screen", "square", 4),
-  d("E=MC² shelf", "tall", 5),
-  d("Stepped window bench", "wide", 6),
-  d("Courtyard shadow pattern", "square", 7),
-  d("Cane and rattan", "tall", 1),
+  d("Rattan drawer front", "tall", "/projects/atri-consultancy/15.jpg"),
+  d("Mandala partition", "square", "/projects/atri-consultancy/09.jpg"),
+  d("Botanical wallpaper", "tall", "/projects/guest-house-at-tirumala/05.jpg"),
+  d("Terracotta brick wall", "wide", "/projects/atri-consultancy/12.jpg"),
+  d("Teak slat screen", "square", "/projects/aikyam/04.jpg"),
+  d("E=MC² shelf", "tall", "/projects/dream-ville/04.jpg"),
+  d("Stepped window bench", "wide", "/projects/atri-consultancy/06.jpg"),
+  d("Courtyard shadow pattern", "square", "/projects/atri-consultancy/02.jpg"),
+  d("Cane and rattan", "tall", "/projects/apartment-at-my-home-vihanga/01.jpg"),
 ];
 
 export const heroSlides: { caption: string; media: MediaData }[] = [
   // CLIENT TO APPROVE: proposed captions (spec 8.1), drawn from Aarna's own ethos.
-  { caption: "Divine through Design.", media: { kind: "image", alt: "Placeholder forest light study", tone: 0 } },
+  { caption: "Divine through Design.", media: heroOf("home-in-a-mango-orchard")! },
   {
     caption: "Good design gives divinity to space and dignity to those who live in it.",
-    media: { kind: "image", alt: "Placeholder forest light study", tone: 1 },
+    media: heroOf("villa-residence-at-oorjita-istana")!,
   },
-  { caption: "Usefulness. Beauty. Delight.", media: { kind: "image", alt: "Placeholder forest light study", tone: 2 } },
-  { caption: "We design the spaces that choose us.", media: { kind: "image", alt: "Placeholder forest light study", tone: 3 } },
-  { caption: "Small, steady steps build a lasting forest.", media: { kind: "image", alt: "Placeholder forest light study", tone: 4 } },
+  { caption: "Usefulness. Beauty. Delight.", media: heroOf("aikyam")! },
+  { caption: "We design the spaces that choose us.", media: heroOf("tile-box")! },
+  { caption: "Small, steady steps build a lasting forest.", media: heroOf("the-atelier")! },
 ];
 
 export const projectCount = projects.length;

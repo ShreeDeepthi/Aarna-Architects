@@ -47,6 +47,8 @@ export type Testimonial = {
   signOff?: string;
   hidden: boolean;
   featured?: boolean;
+  /** Small round picture beside the quote: the hero photograph of the testimonial's project, when it has a page. */
+  thumb?: MediaData;
 };
 
 export type Award = { year: number; person: string; body: string; detail: string };

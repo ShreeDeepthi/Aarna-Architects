@@ -74,7 +74,13 @@ export default function TestimonialsSlider({ items }: { items: Testimonial[] }) 
               </span>
               <div className="flex items-center gap-5">
                 <div className="h-[90px] w-[90px] shrink-0 overflow-hidden rounded-full">
-                  <Media media={{ kind: "image", alt: "", tone: k + 1 }} className="h-full w-full" sizes="90px" />
+                  {t.thumb?.poster ? (
+                    <Media media={{ ...t.thumb, alt: "" }} className="h-full w-full" sizes="90px" />
+                  ) : (
+                    <span aria-hidden="true" className="flex h-full w-full items-center justify-center bg-charcoal font-heading text-[32px] font-medium text-white">
+                      {t.author.trim().charAt(0).toUpperCase()}
+                    </span>
+                  )}
                 </div>
                 <figcaption>
                   <p className="font-heading text-[20px] font-medium text-ink">{t.author}</p>

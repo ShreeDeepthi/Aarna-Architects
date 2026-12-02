@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Button from "@/components/ui/Button";
 import Media from "@/components/ui/Media";
+import { photo } from "@/lib/content/static";
 
 /** Intro (reference: title with a tan accent word, short text, READ MORE, overlapping image squares). */
 export default function AboutIntro() {
@@ -35,11 +36,11 @@ export default function AboutIntro() {
 
         <div className="relative mx-auto aspect-[555/590] w-full max-w-[555px]" data-reveal style={{ "--d": "0.15s" } as CSSProperties}>
           <div className="absolute left-0 top-[37%] h-[61%] w-[65%] bg-charcoal">
-            <Media media={{ kind: "image", alt: "", tone: 6 }} className="absolute inset-0 opacity-60 [&_img]:grayscale" sizes="360px" />
+            <Media media={{ ...photo("/projects/apartment-at-the-peak/04.jpg"), alt: "" }} className="absolute inset-0 opacity-60 [&_img]:grayscale" sizes="360px" />
             <span aria-hidden="true" className="absolute inset-y-0 left-0 flex w-[16%] rotate-180 items-center justify-center font-heading text-[clamp(0.8rem,2.2vw,1.5rem)] font-semibold tracking-[0.22em] text-white [writing-mode:vertical-rl]">AARNA</span>
           </div>
           <div className="absolute right-0 top-0 h-[80%] w-[84%] bg-charcoal">
-            <Media media={{ kind: "image", alt: "A circular brass partition glowing from within, placeholder artwork", tone: 5 }} className="absolute inset-0 [&_img]:grayscale" sizes="468px" />
+            <Media media={photo("/projects/aikyam/02.jpg")} className="absolute inset-0 [&_img]:grayscale" sizes="468px" />
           </div>
         </div>
       </div>
