@@ -105,7 +105,7 @@ const nextConfig: NextConfig = {
       ...Object.entries(oldProjects).map(([from, to]) => r(`/projects/${from}{/}?`, `/projects/${to}`)),
       ...oldSections.map(([from, to]) => r(`${from}{/}?`, to)),
       r("/projects/dream-ville-apartment-at-hyderabad{/}?", "/projects/dream-ville"),
-      r("/projects/biophilic-workspace-hyderabad{/}?", "/projects/biophilic-workspace"),
+      r("/projects/biophilic-workspace-hyderabad{/}?", "/projects/atri-consultancy"),
       r(
         "/projects/woxsen-fine-dining-curated-dining-experience-hyderabad{/}?",
         "/projects/woxsen-curated-dining",
