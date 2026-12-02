@@ -122,7 +122,7 @@ export const selectedSlugs = [
   "atri-consultancy",
   "dream-ville",
   "woxsen-curated-dining",
-  "hillridge-springs-apartment",
+  "tile-box",
   "the-atelier",
 ];
 

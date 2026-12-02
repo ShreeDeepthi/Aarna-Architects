@@ -66,7 +66,7 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] **Hero captions** (spec 8.1): "Divine through Design." / "Good design gives divinity to space and dignity to those who live in it." / "Usefulness. Beauty. Delight." / "We design the spaces that choose us." / "Small, steady steps build a lasting forest."
 - [ ] **Why Us** rewrite (typos fixed, French fragment translated, no claims changed). Includes the claims "global exposure over the last two decades" and "four out of every five projects ... nominated": the client should confirm both are still true.
 - [ ] **Category intros** (Residential, Commercial) corrected for typos and spelling.
-- [ ] **Selected works** (Home): AIKYAM, Atri Consultancy (replaced Biophilic Workspace, see D-069), Dream Ville, Woxsen, Hillridge Springs, The Atelier.
+- [ ] **Selected works** (Home): AIKYAM, Atri Consultancy (replaced Biophilic Workspace, see D-069), Dream Ville, Woxsen, Tile Box (replaced Hillridge Springs, which has no photos), The Atelier.
 - [ ] Short UI text I wrote: portal blurbs ("Homes shaped around the way you live." etc.), projects intro, Details intro, "For career enquiries, please write to the email address above.", the thank-you line.
 - [ ] 404 copy is from the spec ("This path leads nowhere. Return to the grove.").
 - [ ] "Ongoing" is used for the old site's "Upcoming" projects.

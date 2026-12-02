@@ -58,6 +58,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
   const [p, all] = await Promise.all([getProject(slug), getProjects()]);
   if (!p) notFound();
+  const hasPhotos = Boolean(p.hero.poster || p.hero.mp4);
+  const photos = p.gallery.filter((g) => g.media.poster);
   const next = all[(all.findIndex((x) => x.slug === p.slug) + 1) % all.length]!;
 
   const meta = [
@@ -84,14 +86,16 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
       <PageTitle ghost="WORKS" title={p.title} quote={`${categoryLabel(p.category)} · ${p.location}`} />
 
-      <section className="wrap mt-12">
-        <div className="relative aspect-[16/8]" data-reveal>
-          <Media media={p.hero} className="absolute inset-0" priority sizes="(min-width:1180px) 1140px, 100vw" />
-        </div>
-        <div className="mt-6 text-center">
-          <FilmButton media={p.hero} />
-        </div>
-      </section>
+      {hasPhotos && (
+        <section className="wrap mt-12">
+          <div className="relative aspect-[16/8]" data-reveal>
+            <Media media={p.hero} className="absolute inset-0" priority sizes="(min-width:1180px) 1140px, 100vw" />
+          </div>
+          <div className="mt-6 text-center">
+            <FilmButton media={p.hero} />
+          </div>
+        </section>
+      )}
 
       <section className="wrap pt-14">
         <dl className="grid grid-cols-2 gap-x-6 gap-y-6 border-y border-line py-8 text-center md:grid-cols-4 lg:grid-cols-6" data-reveal="list">
@@ -150,10 +154,12 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
         </div>
       ) : null}
 
-      <section className="wrap pb-[90px] pt-8">
-        <h2 className="sr-only-x">Gallery</h2>
-        <ProjectGallery items={p.gallery} />
-      </section>
+      {photos.length > 0 && (
+        <section className="wrap pb-[90px] pt-8">
+          <h2 className="sr-only-x">Gallery</h2>
+          <ProjectGallery items={photos} />
+        </section>
+      )}
 
       {p.credits?.length ? (
         <section className="bg-snow py-[70px]">
@@ -174,8 +180,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       ) : null}
 
       <TransitionLink href={`/projects/${next.slug}`} className="hover-tile on-dark block h-[320px]">
-        <div className="zoom absolute inset-0">
-          <Media media={next.hero} className="h-full w-full [&_img]:grayscale" />
+        <div className="zoom absolute inset-0 bg-[#2b2b2b]">
+          {next.hero.poster && <Media media={next.hero} className="h-full w-full [&_img]:grayscale" />}
         </div>
         <div aria-hidden="true" className="absolute inset-0 bg-black/55" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-white">
