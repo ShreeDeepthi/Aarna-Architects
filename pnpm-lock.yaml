@@ -200,11 +200,11 @@ importers:
         specifier: 1.3.27
         version: 1.3.27(react@19.2.9)
       next:
-        specifier: 15.5.28
-        version: 15.5.28(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)
+        specifier: 16.4.6
+        version: 16.4.6(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)
       next-sanity:
         specifier: 11.6.13
-        version: 11.6.13(@sanity/client@7.28.0)(@sanity/icons@3.8.0(react@19.2.9))(@sanity/types@4.22.1(@types/react@19.3.0))(next@15.5.28(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(react-dom@19.2.9(react@19.2.9))(react-is@19.3.1)(react@19.2.9)(sanity@4.22.1(@emotion/is-prop-valid@1.4.0)(@portabletext/sanity-bridge@1.2.14(@types/react@19.3.0)(supports-color@8.1.1))(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(bare-buffer@3.7.1)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.1))(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(typescript@5.9.3)
+        version: 11.6.13(@sanity/client@7.28.0)(@sanity/icons@3.8.0(react@19.2.9))(@sanity/types@4.22.1(@types/react@19.3.0))(next@16.4.6(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(react-dom@19.2.9(react@19.2.9))(react-is@19.3.1)(react@19.2.9)(sanity@4.22.1(@emotion/is-prop-valid@1.4.0)(@portabletext/sanity-bridge@1.2.14(@types/react@19.3.0)(supports-color@8.1.1))(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(bare-buffer@3.7.1)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.1))(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(typescript@5.9.3)
       react:
         specifier: 19.2.9
         version: 19.2.9
@@ -1717,60 +1717,60 @@ packages:
   '@next/bundle-analyzer@15.5.28':
     resolution: {integrity: sha512-UFkdV8LBt6mfSO2V55an2zVIRkUJeGhPU+t/jzNYh44tBcZIiA5tU73pYU6WKDVTd4aDR7LjL6pWKijoJitfUQ==}
 
-  '@next/env@15.5.28':
-    resolution: {integrity: sha512-xxW5EBI8fMPuVTPBW7LL980IRbuDXlbkUAwp9DDhtb4Lnich3nJ13uYpvrX4VE74hWPf6AvHHAMmGCidcHjbfg==}
+  '@next/env@16.4.6':
+    resolution: {integrity: sha512-SunBjJ6t+oBtecS3dTjdVuMhUogP5wD/vrGL5EVuQYM1iS4O5ilL51HkiJ3sPjMzRHiCChvr4dbaSJbR7F3lxA==}
 
   '@next/eslint-plugin-next@15.5.28':
     resolution: {integrity: sha512-EsR/G+skBFfu8Z35P6V/yuu4IV8zkZXIssGOgIRD0ZXqB4CTEuEHQC1ySOQi31u4xjmgHVAdG1RT3QAasRmcZA==}
 
-  '@next/swc-darwin-arm64@15.5.28':
-    resolution: {integrity: sha512-dPoQYXcfSIqx5o+TOXVXO7kONK5qbtNRDeiTfII0bT3puGIT6VF5e0QwmxNZfEZ5Zety5f3m9P/p4xqwfiLlPg==}
+  '@next/swc-darwin-arm64@16.4.6':
+    resolution: {integrity: sha512-kJ4VVZkley17xKaJx72QN2IBqjrj7zenCQZaUF0l9ShS/1Mt2kW4+Z5KGG6vgr3L/J562xTOizVyM1iA/u5nlg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@next/swc-darwin-x64@15.5.28':
-    resolution: {integrity: sha512-RgCJ7buBivTH+6sddqaVm+/v8kwMHlFkobvdt3DfETutws5HrxnToMIWSN9X3MZ3aAi7BbKrGZZWUDQLEycXqw==}
+  '@next/swc-darwin-x64@16.4.6':
+    resolution: {integrity: sha512-eIPGZIqC+8JKaeZmvnCANJQF4xWkkHqSnAAajtFxgwDMAOnCgxNvP52SeWZ41PyVwoe+Le/NQuZSaQ8j7YshSA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-linux-arm64-gnu@15.5.28':
-    resolution: {integrity: sha512-OHXQe13olE59aKe++zHavGcJPh5SLHXi6Anret3BBeq1+qhSuOJDNAli/EDDfxs6UTqA4Qddo4uyYry2slyjiQ==}
+  '@next/swc-linux-arm64-gnu@16.4.6':
+    resolution: {integrity: sha512-9nI6O8vvczH2D9ZNdMGqb/3NuT15T9ksOZnAmx9/gjF2cOi74+xxyf1Hk96uIMfm14c9y6wHeBq6SH8g6udvcA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-arm64-musl@15.5.28':
-    resolution: {integrity: sha512-nTB7bB6vfn4ezCJNYP43ukt2o8L3+WxKF/sTcTxepdXsJh3SM9RhlU7wrZYbH7L4HO5M87dqDTwm8587vAkCiw==}
+  '@next/swc-linux-arm64-musl@16.4.6':
+    resolution: {integrity: sha512-7/qPhTxDp2ScluOJOhLuhWmlA17o1yZ0SIgpISBCpBxXgtnK4+KGywBpFkfLPiU1rnSM1faFGzYkH6i7JdTrqA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-linux-x64-gnu@15.5.28':
-    resolution: {integrity: sha512-WXCfVI32rW3xCusoUX1RpZKtyChWU2Zwe27JUDmM3KrXwcDNc9vV4zEq0GKFAURnuQ/Ouo/XqPvB0yh445XZCg==}
+  '@next/swc-linux-x64-gnu@16.4.6':
+    resolution: {integrity: sha512-oOpbNa8XOW1qCGd9VvzC4fbkkRxEls7/WI6tz+YHC0xRA7KpV1U7DrAnCPjzVyOk/karzWEepCOcTIDmwK8FwQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-x64-musl@15.5.28':
-    resolution: {integrity: sha512-Miq+NDb/HWsXuxseYxMM6fuEOQXgTziarkKIRpVKCn8W69cEfhQaQr+90pO+u4q2CbJR2wzXmUuCFyZaJs/Nng==}
+  '@next/swc-linux-x64-musl@16.4.6':
+    resolution: {integrity: sha512-aM8CZ+OR2EwXaAYw7KGkW2GDmNDsLBIRe1MMRZCJPTdw/xhTD0IMUVO4sf3KqrzuRouGzwwLZn34+gFeVXiUQA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-win32-arm64-msvc@15.5.28':
-    resolution: {integrity: sha512-5LR79lemgDlgxvG7MQJ+zHCkVcrUoQuO7CiIvq3I58vNW4goSOE2b+19Z6FujRWMouvni4gvudYFuFuNxolGWA==}
+  '@next/swc-win32-arm64-msvc@16.4.6':
+    resolution: {integrity: sha512-U0p7/tEtqvHX2crhd841CDwKtp5CFkKXVjOhmfccR3Pvp64sj8KBwRqsvltqLOwVBbj0NtkxwXSDpEHYGbxeXQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@next/swc-win32-x64-msvc@15.5.28':
-    resolution: {integrity: sha512-GNipvXUYROSTf4PXEyH95FrWImIB5zdaK6uEOg0RP1/X2drnvoMwiBkJ0VWdzX7w3iiBm3y5g2TxkKDGVTOQcg==}
+  '@next/swc-win32-x64-msvc@16.4.6':
+    resolution: {integrity: sha512-3ZG15/5WIdlTQsIEvc9sPTTSL5XFrlLklIKmfF4fwsDnoAhu6NcBDXsk3mbGxNyo6aVLEGex+fHCv2MahY7a9g==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -2310,8 +2310,8 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@swc/helpers@0.5.15':
-    resolution: {integrity: sha512-JQ5TuMi45Owi4/BIMAJBoSQoOJu12oOk/gADqlcUL9JEdHB8vyjUSsxqeNXnmXHjYKMi2WcYtezGEEhqUI/E2g==}
+  '@swc/helpers@0.5.23':
+    resolution: {integrity: sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw==}
 
   '@tailwindcss/node@4.3.3':
     resolution: {integrity: sha512-/T8IKEsf9VTU6tLjgC7+sv2mOPtQxzE2jMw7u4Tt40Tx+QSZxpzh95/H6cMKoja9XuW7iMdLJYBB0o9G1CaAgg==}
@@ -4974,9 +4974,9 @@ packages:
       sanity: ^4.22.0 || ^5
       styled-components: ^6.1
 
-  next@15.5.28:
-    resolution: {integrity: sha512-JjhLBBY1PNnuwPtcZ7t8yxVeJVYvD2Jyp633J+gRCNbzSt7N0E+xqCf6uQiff3+3qmUkwcF/ksfSsK1xsZ76Tw==}
-    engines: {node: ^18.18.0 || ^19.8.0 || >= 20.0.0}
+  next@16.4.6:
+    resolution: {integrity: sha512-QZJiYhaZLJMo2KpkQGQIwvmd79WVsAWeYIU554a8d7zArS3si/IRy3lBNV/rtYhE70oLwdLYhPAXLPx8HwcwtA==}
+    engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
       '@opentelemetry/api': ^1.1.0
@@ -5281,8 +5281,8 @@ packages:
   postcss-value-parser@4.2.0:
     resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
 
-  postcss@8.4.31:
-    resolution: {integrity: sha512-PS08Iboia9mts/2ygV3eLpY5ghnUcfLV/EXTOW1E2qYxJKGGBUtNjN76FYHnMs36RmARn41bC0AZmn+rR0OVpQ==}
+  postcss@8.5.23:
+    resolution: {integrity: sha512-g50586zr4bZmwFiTlflMu8E0bDTb5I5gertgwAKmsdUlTQIhZtunzUlD1WSzwcVWPoAVpsrA6vlfCD7oXvRwgg==}
     engines: {node: ^10 || ^12 || >=14}
 
   postcss@8.5.32:
@@ -8076,34 +8076,34 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@next/env@15.5.28': {}
+  '@next/env@16.4.6': {}
 
   '@next/eslint-plugin-next@15.5.28':
     dependencies:
       fast-glob: 3.3.1
 
-  '@next/swc-darwin-arm64@15.5.28':
+  '@next/swc-darwin-arm64@16.4.6':
     optional: true
 
-  '@next/swc-darwin-x64@15.5.28':
+  '@next/swc-darwin-x64@16.4.6':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@15.5.28':
+  '@next/swc-linux-arm64-gnu@16.4.6':
     optional: true
 
-  '@next/swc-linux-arm64-musl@15.5.28':
+  '@next/swc-linux-arm64-musl@16.4.6':
     optional: true
 
-  '@next/swc-linux-x64-gnu@15.5.28':
+  '@next/swc-linux-x64-gnu@16.4.6':
     optional: true
 
-  '@next/swc-linux-x64-musl@15.5.28':
+  '@next/swc-linux-x64-musl@16.4.6':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@15.5.28':
+  '@next/swc-win32-arm64-msvc@16.4.6':
     optional: true
 
-  '@next/swc-win32-x64-msvc@15.5.28':
+  '@next/swc-win32-x64-msvc@16.4.6':
     optional: true
 
   '@noble/ed25519@3.2.0': {}
@@ -8848,7 +8848,7 @@ snapshots:
     optionalDependencies:
       '@sanity/types': 4.22.1(@types/react@19.3.0)
 
-  '@sanity/visual-editing@4.0.3(@sanity/client@7.28.0)(@sanity/types@4.22.1(@types/react@19.3.0))(next@15.5.28(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(react-dom@19.2.9(react@19.2.9))(react-is@19.3.1)(react@19.2.9)(sanity@4.22.1(@emotion/is-prop-valid@1.4.0)(@portabletext/sanity-bridge@1.2.14(@types/react@19.3.0)(supports-color@8.1.1))(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(bare-buffer@3.7.1)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.1))(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(typescript@5.9.3)':
+  '@sanity/visual-editing@4.0.3(@sanity/client@7.28.0)(@sanity/types@4.22.1(@types/react@19.3.0))(next@16.4.6(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(react-dom@19.2.9(react@19.2.9))(react-is@19.3.1)(react@19.2.9)(sanity@4.22.1(@emotion/is-prop-valid@1.4.0)(@portabletext/sanity-bridge@1.2.14(@types/react@19.3.0)(supports-color@8.1.1))(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(bare-buffer@3.7.1)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.1))(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(typescript@5.9.3)':
     dependencies:
       '@sanity/comlink': 4.0.3
       '@sanity/icons': 3.8.0(react@19.2.9)
@@ -8870,7 +8870,7 @@ snapshots:
       xstate: 5.33.4
     optionalDependencies:
       '@sanity/client': 7.28.0
-      next: 15.5.28(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)
+      next: 16.4.6(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)
     transitivePeerDependencies:
       - '@sanity/types'
       - sanity
@@ -8915,7 +8915,7 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@swc/helpers@0.5.15':
+  '@swc/helpers@0.5.23':
     dependencies:
       tslib: 2.9.1
 
@@ -11562,18 +11562,18 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next-sanity@11.6.13(@sanity/client@7.28.0)(@sanity/icons@3.8.0(react@19.2.9))(@sanity/types@4.22.1(@types/react@19.3.0))(next@15.5.28(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(react-dom@19.2.9(react@19.2.9))(react-is@19.3.1)(react@19.2.9)(sanity@4.22.1(@emotion/is-prop-valid@1.4.0)(@portabletext/sanity-bridge@1.2.14(@types/react@19.3.0)(supports-color@8.1.1))(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(bare-buffer@3.7.1)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.1))(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(typescript@5.9.3):
+  next-sanity@11.6.13(@sanity/client@7.28.0)(@sanity/icons@3.8.0(react@19.2.9))(@sanity/types@4.22.1(@types/react@19.3.0))(next@16.4.6(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(react-dom@19.2.9(react@19.2.9))(react-is@19.3.1)(react@19.2.9)(sanity@4.22.1(@emotion/is-prop-valid@1.4.0)(@portabletext/sanity-bridge@1.2.14(@types/react@19.3.0)(supports-color@8.1.1))(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(bare-buffer@3.7.1)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.1))(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(typescript@5.9.3):
     dependencies:
       '@portabletext/react': 6.2.0(react@19.2.9)
       '@sanity/client': 7.28.0
       '@sanity/comlink': 4.0.3
       '@sanity/presentation-comlink': 2.2.3(@sanity/types@4.22.1(@types/react@19.3.0))
       '@sanity/preview-url-secret': 3.0.0(@sanity/client@7.28.0)(@sanity/icons@3.8.0(react@19.2.9))(sanity@4.22.1(@emotion/is-prop-valid@1.4.0)(@portabletext/sanity-bridge@1.2.14(@types/react@19.3.0)(supports-color@8.1.1))(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(bare-buffer@3.7.1)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.1))
-      '@sanity/visual-editing': 4.0.3(@sanity/client@7.28.0)(@sanity/types@4.22.1(@types/react@19.3.0))(next@15.5.28(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(react-dom@19.2.9(react@19.2.9))(react-is@19.3.1)(react@19.2.9)(sanity@4.22.1(@emotion/is-prop-valid@1.4.0)(@portabletext/sanity-bridge@1.2.14(@types/react@19.3.0)(supports-color@8.1.1))(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(bare-buffer@3.7.1)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.1))(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(typescript@5.9.3)
+      '@sanity/visual-editing': 4.0.3(@sanity/client@7.28.0)(@sanity/types@4.22.1(@types/react@19.3.0))(next@16.4.6(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(react-dom@19.2.9(react@19.2.9))(react-is@19.3.1)(react@19.2.9)(sanity@4.22.1(@emotion/is-prop-valid@1.4.0)(@portabletext/sanity-bridge@1.2.14(@types/react@19.3.0)(supports-color@8.1.1))(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(bare-buffer@3.7.1)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.1))(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(typescript@5.9.3)
       dequal: 2.0.3
       groq: 4.22.1
       history: 5.3.0
-      next: 15.5.28(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)
+      next: 16.4.6(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)
       react: 19.2.9
       react-dom: 19.2.9(react@19.2.9)
       sanity: 4.22.1(@emotion/is-prop-valid@1.4.0)(@portabletext/sanity-bridge@1.2.14(@types/react@19.3.0)(supports-color@8.1.1))(@types/node@22.20.5)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(bare-buffer@3.7.1)(jiti@2.7.0)(lightningcss@1.32.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(styled-components@6.6.0(react-dom@19.2.9(react@19.2.9))(react@19.2.9))(supports-color@8.1.1)(typescript@5.9.3)(yaml@2.9.1)
@@ -11590,24 +11590,25 @@ snapshots:
       - svelte
       - typescript
 
-  next@15.5.28(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9):
+  next@16.4.6(@babel/core@7.29.13(supports-color@8.1.1))(@types/node@22.20.5)(react-dom@19.2.9(react@19.2.9))(react@19.2.9):
     dependencies:
-      '@next/env': 15.5.28
-      '@swc/helpers': 0.5.15
+      '@next/env': 16.4.6
+      '@swc/helpers': 0.5.23
+      baseline-browser-mapping: 2.11.35
       caniuse-lite: 1.0.30001823
-      postcss: 8.4.31
+      postcss: 8.5.23
       react: 19.2.9
       react-dom: 19.2.9(react@19.2.9)
       styled-jsx: 5.1.6(@babel/core@7.29.13(supports-color@8.1.1))(react@19.2.9)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 15.5.28
-      '@next/swc-darwin-x64': 15.5.28
-      '@next/swc-linux-arm64-gnu': 15.5.28
-      '@next/swc-linux-arm64-musl': 15.5.28
-      '@next/swc-linux-x64-gnu': 15.5.28
-      '@next/swc-linux-x64-musl': 15.5.28
-      '@next/swc-win32-arm64-msvc': 15.5.28
-      '@next/swc-win32-x64-msvc': 15.5.28
+      '@next/swc-darwin-arm64': 16.4.6
+      '@next/swc-darwin-x64': 16.4.6
+      '@next/swc-linux-arm64-gnu': 16.4.6
+      '@next/swc-linux-arm64-musl': 16.4.6
+      '@next/swc-linux-x64-gnu': 16.4.6
+      '@next/swc-linux-x64-musl': 16.4.6
+      '@next/swc-win32-arm64-msvc': 16.4.6
+      '@next/swc-win32-x64-msvc': 16.4.6
       sharp: 0.35.5(@types/node@22.20.5)
     transitivePeerDependencies:
       - '@babel/core'
@@ -11921,7 +11922,7 @@ snapshots:
 
   postcss-value-parser@4.2.0: {}
 
-  postcss@8.4.31:
+  postcss@8.5.23:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
