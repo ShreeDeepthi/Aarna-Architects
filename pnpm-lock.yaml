@@ -176,8 +176,8 @@ importers:
         specifier: 3.14.1
         version: 3.14.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)
       '@neondatabase/serverless':
-        specifier: 1.2.0
-        version: 1.2.0
+        specifier: 1.2.1
+        version: 1.2.1
       '@sanity/client':
         specifier: 7.28.0
         version: 7.28.0
@@ -192,7 +192,7 @@ importers:
         version: 1.40.0
       drizzle-orm:
         specifier: 0.45.4
-        version: 0.45.4(@neondatabase/serverless@1.2.0)(@upstash/redis@1.40.0)
+        version: 0.45.4(@neondatabase/serverless@1.2.1)(@upstash/redis@1.40.0)
       gsap:
         specifier: 3.15.0
         version: 3.15.0
@@ -1710,8 +1710,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@neondatabase/serverless@1.2.0':
-    resolution: {integrity: sha512-tnaqgixUengZQNd9ZrS3ytQfamJzLKY8QxgqWQTNHHtB+KrFQWk77JTbbpg4RD+J3qE4eO2lVytvGDX5Kj6FdQ==}
+  '@neondatabase/serverless@1.2.1':
+    resolution: {integrity: sha512-PI2JjuyEFE7oZDTkV/s6WP4KEceCwnjQHClfunhysuIATtvcVTBLdA4UgHTnJo7C0mkK+OZ6U7SV1NDnYa0HgA==}
     engines: {node: '>=19.0.0'}
 
   '@next/bundle-analyzer@15.5.28':
@@ -8067,7 +8067,7 @@ snapshots:
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
 
-  '@neondatabase/serverless@1.2.0': {}
+  '@neondatabase/serverless@1.2.1': {}
 
   '@next/bundle-analyzer@15.5.28':
     dependencies:
@@ -10017,9 +10017,9 @@ snapshots:
     dependencies:
       is-obj: 2.0.0
 
-  drizzle-orm@0.45.4(@neondatabase/serverless@1.2.0)(@upstash/redis@1.40.0):
+  drizzle-orm@0.45.4(@neondatabase/serverless@1.2.1)(@upstash/redis@1.40.0):
     optionalDependencies:
-      '@neondatabase/serverless': 1.2.0
+      '@neondatabase/serverless': 1.2.1
       '@upstash/redis': 1.40.0
 
   dunder-proto@1.0.1:
