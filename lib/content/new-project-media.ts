@@ -3838,12 +3838,12 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
    }
   ]
  },
- "villa-a-north-star-allura": {
+ "villa-14-north-star-allura": {
   "hero": {
    "kind": "image",
    "alt": "Design render of an entrance hall with a curved timber console, a floating staircase and a stone Buddha",
    "poster": {
-    "src": "/projects/villa-a-north-star-allura/01.jpg",
+    "src": "/projects/villa-14-north-star-allura/01.jpg",
     "width": 1920,
     "height": 1079,
     "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAwT/xAAiEAABBAECBwAAAAAAAAAAAAACAAEDBBESIjM0QVJxcsH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AWmIm4kMee7D4Q2ZbQ2GYICGLW27PRUxcFvb4ig5UvJIk/9k="
@@ -3855,7 +3855,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of the staircase with a Buddha niche and a long sofa",
      "poster": {
-      "src": "/projects/villa-a-north-star-allura/02.jpg",
+      "src": "/projects/villa-14-north-star-allura/02.jpg",
       "width": 1920,
       "height": 1076,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAIBAAAgICAQUBAAAAAAAAAAAAAQIDBAARcgUTNDWxwf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwClJ3kqtLFH3C42hBAOBUksvZkNgBYyuggYEb2MTo/q5OTfTmQnlWOf7hJ//9k="
@@ -3868,7 +3868,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a kitchen with an island, beige cabinetry and a glass and brass screen",
      "poster": {
-      "src": "/projects/villa-a-north-star-allura/03.jpg",
+      "src": "/projects/villa-14-north-star-allura/03.jpg",
       "width": 1509,
       "height": 1080,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAwT/xAAdEAEAAgIDAQEAAAAAAAAAAAABAgMAEQQhMRJR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBuXY03oSs+etkAXw/cSqwZmmyYpE+tep35lXLrg0bYm1FcLjxCiPXlhrJL/9k="
@@ -3881,7 +3881,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a living room with a grey sectional and a circular shelf niche",
      "poster": {
-      "src": "/projects/villa-a-north-star-allura/04.jpg",
+      "src": "/projects/villa-14-north-star-allura/04.jpg",
       "width": 1920,
       "height": 1077,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBv/EACAQAAIBAwQDAAAAAAAAAAAAAAECAwAEEQUSQXEhMjP/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8ARpscSKqTQPkEluPFTXeVlbfEEBYGNeQM1rLT1bqi9+Y6NBf/2Q=="
@@ -3894,7 +3894,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a pooja niche with a brass idol and a printed storage unit",
      "poster": {
-      "src": "/projects/villa-a-north-star-allura/05.jpg",
+      "src": "/projects/villa-14-north-star-allura/05.jpg",
       "width": 811,
       "height": 1080,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwX/xAAjEAEAAQMDAwUAAAAAAAAAAAABAgADBBESIQUTIkFRYaGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8A6WdbhK8y5OIjop70uHbjDLtcqE+fLX0an6jkAXI7tJeKfdZ9Nyd2zc+e8/Goqk2TAuZd6SoiHD8UsIdu5bkKpMeaKKD/2Q=="
@@ -3907,7 +3907,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a library lounge with a shelving screen and blue armchairs",
      "poster": {
-      "src": "/projects/villa-a-north-star-allura/06.jpg",
+      "src": "/projects/villa-14-north-star-allura/06.jpg",
       "width": 1920,
       "height": 1077,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAgMEBf/EAB8QAAIBBAIDAAAAAAAAAAAAAAECAwAEERIxcSEyQf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AITK1w4iiJOx11XPmkRTX4UNexsBtjAXA5+4rUg4Xuq39G6oU/9k="
@@ -3920,7 +3920,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a bedroom with a green fluted headboard and a lounge chair",
      "poster": {
-      "src": "/projects/villa-a-north-star-allura/07.jpg",
+      "src": "/projects/villa-14-north-star-allura/07.jpg",
       "width": 800,
       "height": 450,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACAQAAICAQMFAAAAAAAAAAAAAAEDAhEAEiFxBRMVNEP/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwAHUQssZNTe3qoGto4vyi2NlPRKaVizUa35zfl65yX5z4OSD//Z"
@@ -3933,7 +3933,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a child bedroom with a bunk bed and colourful wall shelves",
      "poster": {
-      "src": "/projects/villa-a-north-star-allura/08.jpg",
+      "src": "/projects/villa-14-north-star-allura/08.jpg",
       "width": 1920,
       "height": 1076,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAIRAAAQQBAwUAAAAAAAAAAAAAAQIDBBEABRJxMzRhgbH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwCiLPabLbbjAUiharqvOHK1RCZKhGDYRtIB3WfWHD6Y4zBHeHk/MmmP/9k="
@@ -3943,12 +3943,12 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
    }
   ]
  },
- "villa-b-north-star-allura": {
+ "villa-29-north-star-allura": {
   "hero": {
    "kind": "image",
    "alt": "Design render of an entrance hall with a teal bench, a pink curved wall and a seascape artwork",
    "poster": {
-    "src": "/projects/villa-b-north-star-allura/01.jpg",
+    "src": "/projects/villa-29-north-star-allura/01.jpg",
     "width": 1777,
     "height": 1080,
     "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAHxAAAgEEAgMAAAAAAAAAAAAAAQIDABESISIyQYGR/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/ANWaaNdF/dxUYlDcXTE2JGu1HMi53xHymTcIB8Cgv//Z"
@@ -3960,7 +3960,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a console with a botanical print front and wall-mounted bird sculptures",
      "poster": {
-      "src": "/projects/villa-b-north-star-allura/02.jpg",
+      "src": "/projects/villa-29-north-star-allura/02.jpg",
       "width": 1539,
       "height": 1080,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAQF/8QAIBAAAgEEAgMBAAAAAAAAAAAAAQIDABESIQQFMUKBwf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8A0YcI+TKsZA38p2LkKAx0wt51U0cKNMxOV7n2NOxhReOGGV1OruT+0Sr/2Q=="
@@ -3973,7 +3973,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a dining area and teal kitchen beside a botanical-print console",
      "poster": {
-      "src": "/projects/villa-b-north-star-allura/03.jpg",
+      "src": "/projects/villa-29-north-star-allura/03.jpg",
       "width": 1756,
       "height": 1080,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAID/8QAIRABAAEEAgEFAAAAAAAAAAAAAQIDBBEhACISEyMxQWH/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AVKrAuasEiS2xxGQr+vxzS2qeo9amHxFzlB++EuO15veFN8i59urSafRUFjrPAv/Z"
@@ -3986,7 +3986,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a kitchen with a teal island and a pink and grey column",
      "poster": {
-      "src": "/projects/villa-b-north-star-allura/04.jpg",
+      "src": "/projects/villa-29-north-star-allura/04.jpg",
       "width": 1913,
       "height": 1080,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAID/8QAIRAAAgEDAwUAAAAAAAAAAAAAAQIDAAQREjNREyExgYL/xAAUAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AFGWRxqj7MAMDT5GeKqC5WUOOorSJwuMUm13Pms5dx/dBr//2Q=="
@@ -3999,7 +3999,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a pooja space behind a brass lattice screen",
      "poster": {
-      "src": "/projects/villa-b-north-star-allura/05.jpg",
+      "src": "/projects/villa-29-north-star-allura/05.jpg",
       "width": 1892,
       "height": 1080,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAABP/EACEQAAIBAwMFAAAAAAAAAAAAAAEDAgAEERIxcjM1QWGx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABYRAAMAAAAAAAAAAAAAAAAAAAABMf/aAAwDAQACEQMRAD8AQ1JRcuDZiUYZ0gDajyuUxKwdQlM+8b+aYjut1yP2hXnTdzoVjiP/2Q=="
@@ -4012,7 +4012,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a lounge with a sketched wall mural, built-in seating and a peach bar counter",
      "poster": {
-      "src": "/projects/villa-b-north-star-allura/06.jpg",
+      "src": "/projects/villa-29-north-star-allura/06.jpg",
       "width": 1920,
       "height": 1074,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIDBf/EAB4QAAIBBAMBAAAAAAAAAAAAAAECAAMEERIhMTOB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAABACH/2gAMAwEAAhEDEQA/AEWrXt6urqyIeRkkGaNrfEMuznnIGe5NPT5DX6MlIO3/2Q=="
@@ -4025,7 +4025,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of the lounge and bar with open shelving",
      "poster": {
-      "src": "/projects/villa-b-north-star-allura/07.jpg",
+      "src": "/projects/villa-29-north-star-allura/07.jpg",
       "width": 1920,
       "height": 1077,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIDBf/EAB4QAAICAgIDAAAAAAAAAAAAAAECABEDBBIxMnGB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AIrlz6+Xi6lUJsWTc0NXeKuvJyCbr3EXz+Qy9GTCV//Z"
@@ -4038,7 +4038,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of an open living and dining space with a patterned teal floor and sheer curtains",
      "poster": {
-      "src": "/projects/villa-b-north-star-allura/08.jpg",
+      "src": "/projects/villa-29-north-star-allura/08.jpg",
       "width": 1920,
       "height": 1074,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAJABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAH/xAAkEAABAwMBCQAAAAAAAAAAAAABAgMRAAQFEyEiMTQ1cXOBwf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AGDJMvWylXKAsTuQjbPqguX9sNZDctBaSBKCJMcKuP6fc+MfKPk+VPc1KP/Z"
@@ -4051,7 +4051,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a dining table and chairs in front of a marbled art panel",
      "poster": {
-      "src": "/projects/villa-b-north-star-allura/09.jpg",
+      "src": "/projects/villa-29-north-star-allura/09.jpg",
       "width": 1097,
       "height": 1080,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAQABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABAP/xAAeEAACAgIDAQEAAAAAAAAAAAABAgMEABESITFRMv/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBQlQWJEkkCDxSfuFtS7pSOrfk65Ae9jvIxbshpkYOrn1zobHwYavcM1aRJAjIX1xY6JwL/2Q=="
@@ -4064,7 +4064,7 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
      "kind": "image",
      "alt": "Design render of a bedroom with a padded grey headboard wall and round wall plates",
      "poster": {
-      "src": "/projects/villa-b-north-star-allura/10.jpg",
+      "src": "/projects/villa-29-north-star-allura/10.jpg",
       "width": 2200,
       "height": 1637,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAECBf/EAB8QAAICAQQDAAAAAAAAAAAAAAECAwQAERIhURNBcf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A0rtySFgylSnZPrIq33ncAMv0Y5KscsUAYtoORzglOKGXyLu39k5Jf//Z"

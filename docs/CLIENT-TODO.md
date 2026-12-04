@@ -108,3 +108,5 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] **Approve drafted descriptions:** 22 project descriptions were written from the pictures alone (`lib/content/drafted-briefs.ts`, D-072). Please check each, and send text for Kushi, Rose School, DSR: The First and Hillridge Springs.
 
 - [ ] **Cosmos testimonial:** it is labelled "Apartment at Cosmos, Madhapur" (Dr. Alekya & Dr. Ashwini). After the renaming, which flat is it about: Apartment at Madhapur (linked now) or Apartment at Cosmos, Hitech City? And should the label change?
+
+- [x] North Star villas confirmed: Villa A = **Villa 14**, Villa B = **Villa 29** (D-075).

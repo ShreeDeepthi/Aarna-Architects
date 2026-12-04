@@ -84,8 +84,8 @@ const nextConfig: NextConfig = {
       "rose-school-rotary-own-school-education-program-hyderabad": "rose-school",
       "the-atelier-architecture-design-studio-hyderabad": "the-atelier",
       "tile-box-hyderabad": "tile-box",
-      "villa-a-at-north-star-allura-kokapet-hyderabad": "villa-a-north-star-allura",
-      "villa-b-at-north-star-allura-kokapet-hyderabad": "villa-b-north-star-allura",
+      "villa-a-at-north-star-allura-kokapet-hyderabad": "villa-14-north-star-allura",
+      "villa-b-at-north-star-allura-kokapet-hyderabad": "villa-29-north-star-allura",
       "villa-at-jabel-ali-dubai": "villa-at-jabel-ali",
       "villa-at-jubilee-hills-hyderabad": "villa-at-jubilee-hills",
       "villa-at-madinaguda-hyderabad": "villa-at-madinaguda",
@@ -108,6 +108,8 @@ const nextConfig: NextConfig = {
       // Renamed 2026-12-04: the addresses these two pages had on this site.
       r("/projects/apartment-at-cosmos-madhapur{/}?", "/projects/apartment-at-madhapur"),
       r("/projects/apartment-at-kondapur{/}?", "/projects/apartment-at-cosmos-hitech-city"),
+      r("/projects/villa-a-north-star-allura{/}?", "/projects/villa-14-north-star-allura"),
+      r("/projects/villa-b-north-star-allura{/}?", "/projects/villa-29-north-star-allura"),
       r("/projects/biophilic-workspace-hyderabad{/}?", "/projects/atri-consultancy"),
       r(
         "/projects/woxsen-fine-dining-curated-dining-experience-hyderabad{/}?",

@@ -5,7 +5,7 @@
  */
 import { mergeProjects, mergeTestimonials, listAdminProjects, listAdminTestimonials } from "./admin-merge";
 import { loadFromSanity } from "./sanity";
-import { projects as staticProjects, projectBySlug, selectedSlugs } from "./projects";
+import { projects as staticProjects, selectedSlugs } from "./projects";
 import {
   awards as staticAwards,
   awardNames,
@@ -32,13 +32,17 @@ const baseProjects = async (): Promise<Project[]> => (await loadFromSanity<Proje
 const baseTestimonials = async (): Promise<Testimonial[]> =>
   (await loadFromSanity<Testimonial[]>("testimonials")) ?? allStaticTestimonials;
 
+/** Every list of projects is alphabetical by title (capitals ignored, numbers in numeric order). */
+const byTitle = <T extends { title: string }>(list: T[]) =>
+  [...list].sort((a, b) => a.title.localeCompare(b.title, "en", { sensitivity: "base", numeric: true }));
+
 export async function getProjects(): Promise<Project[]> {
-  return mergeProjects(await baseProjects(), await adminRecords("project"));
+  return byTitle(mergeProjects(await baseProjects(), await adminRecords("project")));
 }
 
 export async function getProject(slug: string): Promise<Project | undefined> {
   const all = await getProjects();
-  return all.find((p) => p.slug === slug) ?? (all === staticProjects ? projectBySlug(slug) : undefined);
+  return all.find((p) => p.slug === slug);
 }
 
 export async function getSelectedProjects(): Promise<Project[]> {
@@ -71,7 +75,7 @@ export const getDetails = async () => details;
 
 /* ---- for the admin screens (includes items hidden from the site) ---- */
 export async function getAdminProjectList() {
-  return listAdminProjects(await baseProjects(), await adminRecords("project"));
+  return byTitle(listAdminProjects(await baseProjects(), await adminRecords("project")));
 }
 export async function getAdminTestimonialList() {
   return listAdminTestimonials(await baseTestimonials(), await adminRecords("testimonial"));

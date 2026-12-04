@@ -90,8 +90,8 @@ export const projects: Project[] = [
   }),
   // Ongoing (the old site's "Upcoming")
   p("guest-house-at-tirumala", "Guest House at Tirumala", "ongoing", "Andhra Pradesh", 0),
-  p("villa-a-north-star-allura", "Villa A at North Star Allura", "ongoing", "Kokapet, Hyderabad", 2),
-  p("villa-b-north-star-allura", "Villa B at North Star Allura", "ongoing", "Kokapet, Hyderabad", 3),
+  p("villa-14-north-star-allura", "Villa 14 at North Star Allura", "ongoing", "Kokapet, Hyderabad", 2),
+  p("villa-29-north-star-allura", "Villa 29 at North Star Allura", "ongoing", "Kokapet, Hyderabad", 3),
   p("atri-consultancy", "Atri Consultancy: Corporate Office", "ongoing", "Hyderabad", 4),
   p("dsr-the-first", "DSR: The First", "ongoing", "Hyderabad", 5),
   p("villa-residence-at-oorjita-istana", "Villa Residence at Oorjita Istana", "ongoing", "Hyderabad", 6),

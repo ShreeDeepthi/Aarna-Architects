@@ -35,9 +35,9 @@ export const draftedBriefs: Record<string, string> = {
     "A tile showroom designed as a series of rooms to walk through. Black steel frames hold bathroom, pooja, counter and lounge settings, a slate staircase carries a seated sculpture, and woven ceiling panels, patterned tile walls and warm light show the materials in use.",
   "guest-house-at-tirumala":
     "A guest house with composed, richly finished interiors. A patterned ceiling and arched niches greet the entrance, the living and dining rooms combine marble, mirror panelling and soft seating, and the bedrooms are set off by a deep blue headboard wall and palm-leaf wallcovering.",
-  "villa-a-north-star-allura":
+  "villa-14-north-star-allura":
     "A villa interior design in a restrained palette of stone, timber and brass. A floating staircase with a Buddha below it, a curved console and sculptural lights open the living space, followed by an island kitchen, a library lounge, a pooja niche, a green-headboard bedroom and a children's bunk room.",
-  "villa-b-north-star-allura":
+  "villa-29-north-star-allura":
     "A villa interior design in grey, terracotta pink and teal. Botanical prints and bird sculptures mark the dining area, a teal kitchen sits beside it, a brass lattice screens the pooja space, and an upper lounge with a sketched mural and patterned floor includes a bar counter.",
   "atri-consultancy":
     "A corporate office that brings timber, cane, terracotta and planting into the working day. Black-framed glass partitions keep the rooms open to daylight, with a tile-topped meeting table, a waiting lounge with a screen of woven plates, a timber window seat and cabins with botanical walls.",
