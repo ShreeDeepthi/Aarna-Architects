@@ -68,8 +68,8 @@ const nextConfig: NextConfig = {
     const r = (source: string, destination: string) => ({ source, destination, statusCode: 301 as const });
     // Every other old project address (found in the Internet Archive copy of the old site) -> its new page.
     const oldProjects: Record<string, string> = {
-      "apartment-at-cosmosmadhapur-hyderabad": "apartment-at-cosmos-madhapur",
-      "apartment-at-hitech-city-hyderabad": "apartment-at-kondapur",
+      "apartment-at-cosmosmadhapur-hyderabad": "apartment-at-madhapur",
+      "apartment-at-hitech-city-hyderabad": "apartment-at-cosmos-hitech-city",
       "apartment-at-my-home-vihanga-hyderabad": "apartment-at-my-home-vihanga",
       "apartment-at-the-peak-hyderabad": "apartment-at-the-peak",
       "atri-consultancy-corporate-office-hyderabad": "atri-consultancy",
@@ -105,6 +105,9 @@ const nextConfig: NextConfig = {
       ...Object.entries(oldProjects).map(([from, to]) => r(`/projects/${from}{/}?`, `/projects/${to}`)),
       ...oldSections.map(([from, to]) => r(`${from}{/}?`, to)),
       r("/projects/dream-ville-apartment-at-hyderabad{/}?", "/projects/dream-ville"),
+      // Renamed 2026-12-04: the addresses these two pages had on this site.
+      r("/projects/apartment-at-cosmos-madhapur{/}?", "/projects/apartment-at-madhapur"),
+      r("/projects/apartment-at-kondapur{/}?", "/projects/apartment-at-cosmos-hitech-city"),
       r("/projects/biophilic-workspace-hyderabad{/}?", "/projects/atri-consultancy"),
       r(
         "/projects/woxsen-fine-dining-curated-dining-experience-hyderabad{/}?",

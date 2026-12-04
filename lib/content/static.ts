@@ -22,7 +22,7 @@ const slugFor: Record<string, string | undefined> = {
   aikyam: "aikyam",
   "the-peak": "apartment-at-the-peak",
   "tile-box": "tile-box",
-  cosmos: "apartment-at-cosmos-madhapur",
+  cosmos: "apartment-at-madhapur",
   tirumala: "guest-house-at-tirumala",
   vihanga: "apartment-at-my-home-vihanga",
   tellapur: "villa-at-tellapur",

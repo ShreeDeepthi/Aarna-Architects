@@ -106,3 +106,5 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] **Confirm:** all four are assumed residential; Powai's city (Mumbai) is assumed. (Kondapur = Hitech City and Gopanpalli = Farmhouse at Hyderabad were confirmed as duplicates, see D-069.)
 
 - [ ] **Approve drafted descriptions:** 22 project descriptions were written from the pictures alone (`lib/content/drafted-briefs.ts`, D-072). Please check each, and send text for Kushi, Rose School, DSR: The First and Hillridge Springs.
+
+- [ ] **Cosmos testimonial:** it is labelled "Apartment at Cosmos, Madhapur" (Dr. Alekya & Dr. Ashwini). After the renaming, which flat is it about: Apartment at Madhapur (linked now) or Apartment at Cosmos, Hitech City? And should the label change?

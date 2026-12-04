@@ -11,7 +11,7 @@ export const draftedBriefs: Record<string, string> = {
     "A spacious apartment with open living and dining areas, polished pale floors and linear ceiling lights. Grey wall panels laid in a diagonal grid, timber-slatted ceilings, a floral mural beside the dining table and a calm, panelled bedroom tie the rooms together.",
   "apartment-at-my-home-vihanga":
     "A warm home built on timber, cane and brick. A cane-backed daybed, bird-shaped wall hooks, a carved console and an angled timber bookshelf beside the stair sit alongside a brick feature wall, a bright shared bedroom and a softly lit master bedroom.",
-  "apartment-at-cosmos-madhapur":
+  "apartment-at-madhapur":
     "An apartment that pairs light rooms with crafted detail. A foyer with star-patterned floor tiles and carved timber furniture leads to a relaxed living room with a scooter sculpture on the wall, quiet bedrooms with cane pendant lamps and a children's room with a loft bed.",
   "villa-at-sainikpuri":
     "A white villa with deep terraces and a perforated screen to the street. Inside, double-height living spaces, a glass-railed staircase and wide sliding doors to a pool keep the house open and bright, with a pooja niche, bold accents of red, teal and green and a planted sit-out.",

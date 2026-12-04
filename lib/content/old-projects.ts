@@ -12,7 +12,7 @@ export const oldProjectContent: Record<string, Partial<Pick<Project, "area" | "b
       }
     ]
   },
-  "apartment-at-kondapur": {
+  "apartment-at-cosmos-hitech-city": {
     "area": "1600 sq.ft",
     "brief": "Apartment with a hint of an eclectic style.\n\nThe objective was to optimize the light intake in the apartment which made us opt for light-coloured and light-shaded flooring while keeping the usage of dark-shaded and dark-colored furniture to a minimum. Predominantly in urban settings, there is the usual cliché with a lot of standardization, which is why we opted for elements like printed tiles, wall brackets, regional art, etc. which break the monotony while giving us that blend we sought to bring about the eclectic sense.\n\nThe flush of white in the kid’s room brings in a lot of positivity. Also acting as a canvas to personalize the space. The character of the space is brought forward with the kid’s artwork, the monkey bar, their little wooden toys, bedding, and more."
   },

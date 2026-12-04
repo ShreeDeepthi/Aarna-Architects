@@ -44,7 +44,7 @@ describe("testimonials (client wording, content flags)", () => {
     expect(testimonials).toHaveLength(10);
     const cosmos = testimonials.find((x) => x.id === "cosmos")!;
     expect(cosmos.paragraphs[0]).toContain("lt’s rare treat"); // client typo kept
-    expect(cosmos.projectSlug).toBe("apartment-at-cosmos-madhapur");
+    expect(cosmos.projectSlug).toBe("apartment-at-madhapur");
     expect(visibleTestimonials()).toHaveLength(9); // The Peak stays hidden
   });
 });
@@ -83,7 +83,7 @@ describe("recovered old-site project text", () => {
     const by = (s: string) => projects.find((p) => p.slug === s)!;
     expect(by("aikyam").brief).toContain("The home we were tasked to design");
     expect(by("aikyam").sections?.[0]?.body.length).toBeGreaterThan(3000);
-    expect(by("apartment-at-kondapur").area).toBe("1600 sq.ft");
+    expect(by("apartment-at-cosmos-hitech-city").area).toBe("1600 sq.ft");
     expect(by("villa-at-madinaguda").area).toBe("3500 sqft");
     expect(by("jenugudu").area).toBe("2500 sqft");
     expect(by("jenugudu").brief).not.toContain("OLYMPUS"); // image caption noise removed
