@@ -110,3 +110,5 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] **Cosmos testimonial:** it is labelled "Apartment at Cosmos, Madhapur" (Dr. Alekya & Dr. Ashwini). After the renaming, which flat is it about: Apartment at Madhapur (linked now) or Apartment at Cosmos, Hitech City? And should the label change?
 
 - [x] North Star villas confirmed: Villa A = **Villa 14**, Villa B = **Villa 29** (D-075).
+
+- [ ] **Confirm:** DSR: The First was filed under Residential when marked completed (D-076). Is that right?

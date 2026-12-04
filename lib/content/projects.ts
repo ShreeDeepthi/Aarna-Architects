@@ -89,14 +89,14 @@ export const projects: Project[] = [
       "An office in Hyderabad where timber, cane and planting soften a working interior. A sunlit lounge with tall windows, grey sofas and cane-backed chairs opens off corridors lined with a green mosaic wall; the cabins and the meeting room use warm timber and a row of V-shaped pendant lamps, while planted light-courts, painted folk-art plates and a small pooja niche with brass idols bring the garden and the home inside.",
   }),
   // Ongoing (the old site's "Upcoming")
-  p("guest-house-at-tirumala", "Guest House at Tirumala", "ongoing", "Andhra Pradesh", 0),
+  p("guest-house-at-tirumala", "Guest House at Tirumala", "residential", "Andhra Pradesh", 0, { status: "Completed" }),
   p("villa-14-north-star-allura", "Villa 14 at North Star Allura", "ongoing", "Kokapet, Hyderabad", 2),
   p("villa-29-north-star-allura", "Villa 29 at North Star Allura", "ongoing", "Kokapet, Hyderabad", 3),
-  p("atri-consultancy", "Atri Consultancy: Corporate Office", "ongoing", "Hyderabad", 4),
-  p("dsr-the-first", "DSR: The First", "ongoing", "Hyderabad", 5),
-  p("villa-residence-at-oorjita-istana", "Villa Residence at Oorjita Istana", "ongoing", "Hyderabad", 6),
+  p("atri-consultancy", "Atri Consultancy: Corporate Office", "commercial", "Hyderabad", 4, { status: "Completed" }),
+  p("dsr-the-first", "DSR: The First", "residential", "Hyderabad", 5, { status: "Completed" }),
+  p("villa-residence-at-oorjita-istana", "Villa Residence at Oorjita Istana", "residential", "Hyderabad", 6, { status: "Completed" }),
   // CLIENT TO CONFIRM: the old site spells it "Jabel Ali". Spelling kept until approved.
-  p("villa-at-jabel-ali", "Villa at Jabel Ali", "ongoing", "Dubai", 7),
+  p("villa-at-jabel-ali", "Villa at Jabel Ali", "residential", "Dubai", 7, { status: "Completed" }),
   p("e-thames-business-school", "E-THAMES Business School", "ongoing", "Hyderabad", 0),
   p("woxsen-curated-dining", "Woxsen Fine Dining & Curated Dining Experience", "ongoing", "Hyderabad", 1, {
     // Facts and credits: build spec 8.4. Implementation/Woxsen sections arrive with the content spec.
@@ -114,7 +114,7 @@ export const projects: Project[] = [
       { role: "Quantity surveyors", name: "Siva Prakash and Manidhar" },
     ],
   }),
-  p("hillridge-springs-apartment", "Apartment at Hillridge Springs", "ongoing", "Hyderabad", 2),
+  p("hillridge-springs-apartment", "Apartment at Hillridge Springs", "residential", "Hyderabad", 2, { status: "Completed" }),
 ];
 
 export const projectBySlug = (slug: string) => projects.find((x) => x.slug === slug);
