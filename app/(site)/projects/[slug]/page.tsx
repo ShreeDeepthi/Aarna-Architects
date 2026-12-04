@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import type { CSSProperties } from "react";
 import ProjectsBrowser from "@/components/projects/ProjectsBrowser";
-import { FilmButton, ProjectGallery } from "@/components/projects/LightboxLauncher";
+import { FilmButton, HeroImage, ProjectGallery } from "@/components/projects/LightboxLauncher";
 import JsonLd from "@/components/seo/JsonLd";
 import TrackView from "@/components/seo/TrackView";
 import TransitionLink from "@/components/motion/TransitionLink";
@@ -89,7 +89,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       {hasPhotos && (
         <section className="wrap mt-12">
           <div className="relative aspect-[16/8]" data-reveal>
-            <Media media={p.hero} className="absolute inset-0" priority sizes="(min-width:1180px) 1140px, 100vw" />
+            <HeroImage hero={p.hero} items={photos} />
           </div>
           <div className="mt-6 text-center">
             <FilmButton media={p.hero} />

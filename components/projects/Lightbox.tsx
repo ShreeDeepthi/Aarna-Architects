@@ -97,7 +97,7 @@ export default function Lightbox({ items, start, onClose }: { items: LightboxIte
                   />
                 )
               ) : (
-                <Media media={it.media} className="h-full w-full !bg-transparent" sizes="100vw" />
+                <Media media={it.media} className="h-full w-full !bg-transparent" sizes="100vw" contain />
               )}
             </div>
           );
@@ -119,7 +119,7 @@ export default function Lightbox({ items, start, onClose }: { items: LightboxIte
 
       <div className="absolute inset-x-4 bottom-6 flex items-end justify-between gap-6 md:inset-x-24">
         <p className="max-w-[60ch] text-[15px] text-gray-300">{cur?.caption ?? cur?.media.alt}</p>
-        <p className="font-heading text-[14px] tabular-nums">
+        <p className="shrink-0 whitespace-nowrap font-heading text-[14px] tabular-nums">
           <span aria-hidden="true">
             {String(i + 1).padStart(2, "0")} / {String(n).padStart(2, "0")}
           </span>

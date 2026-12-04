@@ -10,6 +10,8 @@ type Props = {
   gray?: boolean;
   /** Show the small "photograph to come" label on placeholders. */
   label?: boolean;
+  /** Show the whole photograph, never cropped (the lightbox). Default: fill the box and crop. */
+  contain?: boolean;
 };
 
 /**
@@ -17,7 +19,7 @@ type Props = {
  * generated architectural placeholder (an <img>, so LCP behaves like a real poster will).
  * Video clips are mounted by the components that own playback (HeroSlider, HoverVideo, Lightbox).
  */
-export default function Media({ media, className = "", sizes = "100vw", priority, gray, label = false }: Props) {
+export default function Media({ media, className = "", sizes = "100vw", priority, gray, label = false, contain = false }: Props) {
   const tone = (media.tone ?? 0) % 8;
   const isPlaceholder = !media.poster;
   const filter = gray ? "grayscale transition-[filter] duration-500" : "";
@@ -39,7 +41,8 @@ export default function Media({ media, className = "", sizes = "100vw", priority
           priority={priority}
           placeholder={media.poster!.blurDataURL ? "blur" : "empty"}
           blurDataURL={media.poster!.blurDataURL}
-          className={`object-cover ${filter}`}
+          style={contain ? { objectFit: "contain" } : undefined} // inline, so the blur preview matches
+          className={`${contain ? "object-contain" : "object-cover"} ${filter}`}
         />
       )}
       {isPlaceholder && label && (

@@ -80,6 +80,26 @@ export function ProjectGallery({ items }: { items: GalleryItem[] }) {
   );
 }
 
+/** The wide picture at the top of a project page is cropped to its frame: clicking it shows it whole, followed by the gallery. */
+export function HeroImage({ hero, items }: { hero: GalleryItem["media"]; items: GalleryItem[] }) {
+  const [open, setOpen] = useState(false);
+  const close = useCallback(() => setOpen(false), []);
+  const lb: LightboxItem[] = [{ media: hero }, ...items.map((g) => ({ media: g.media, caption: g.caption }))];
+  return (
+    <>
+      <button type="button" onClick={() => setOpen(true)} className="hover-tile h-full w-full text-left">
+        <div className="zoom absolute inset-0">
+          <Media media={hero} className="absolute inset-0" priority sizes="(min-width:1180px) 1140px, 100vw" />
+        </div>
+        <span className="ov on-dark">
+          <span className="font-heading text-[13px] font-semibold uppercase tracking-[0.1em]">View full image</span>
+        </span>
+      </button>
+      {open && <Lightbox items={lb} start={0} onClose={close} />}
+    </>
+  );
+}
+
 /** Opens a single film in the lightbox. Renders nothing unless the hero has a Mux playback ID. */
 export function FilmButton({ media }: { media: GalleryItem["media"] }) {
   const [open, setOpen] = useState(false);
