@@ -62,7 +62,7 @@ export const projects: Project[] = [
   p("home-in-a-mango-orchard", "Home in a Mango Orchard", "residential", "Shankarpalli, Hyderabad", 5, {
     placeholder: false,
     brief:
-      "A home set among mango trees. A roof planted with creepers, a perforated block screen and a courtyard with a pool and lawn tie the house to its garden, while timber-framed windows with louvred shutters frame views of the orchard from inside.",
+      "A home set among mango trees. A roof planted with creepers, a perforated block screen and a courtyard with a pool and lawn tie the house to its garden, while timber-framed windows with louvred shutters frame views of the orchard from inside.\n\nThe house is low and spread out, so that rooms open to the veranda and the garden at ground level. Brick, tile, stone and timber are left to show their own texture, and the planted roof softens the building into its setting, giving shade over the walkways around the pool.",
     designIntent:
       "Inside, pale walls, warm timber and woven cane keep the rooms calm and bright. Hand-painted art, brass figures, carved timber furniture and a hanging swing add character, bathrooms pair dark and patterned stone with plants, and a small tiled-roof cabin in the garden echoes the house.",
   }),
@@ -81,12 +81,12 @@ export const projects: Project[] = [
   p("sthree-shakthi-hastakala", "Sthree Shakthi Hastakala", "commercial", "Hyderabad", 6, {
     placeholder: false,
     brief:
-      "A handicraft and textile space (Hastakala) in Hyderabad, designed around carved teak columns, old timber doors and a timber-clad ceiling. Red display shelves and counters with white kolam-style inlay patterns hold pots, bags and sarees against white walls, and a clay-tiled front opens onto a courtyard floor painted with kolam designs.",
+      "A handicraft and textile space (Hastakala) in Hyderabad, designed around carved teak columns, old timber doors and a timber-clad ceiling. Red display shelves and counters with white kolam-style inlay patterns hold pots, bags and sarees against white walls, and a clay-tiled front opens onto a courtyard floor painted with kolam designs.\n\nInside, products are given room to be seen. Pots are arranged on stepped red shelves, textiles hang and fold across counters, and the carved timber pieces frame openings from one area to the next. The painted floor of the courtyard and the tiled front carry the same crafted character outdoors.",
   }),
   p("sai-green-mobility-office", "Office of Sai Green Mobility", "commercial", "Hyderabad", 7, {
     placeholder: false,
     brief:
-      "An office in Hyderabad where timber, cane and planting soften a working interior. A sunlit lounge with tall windows, grey sofas and cane-backed chairs opens off corridors lined with a green mosaic wall; the cabins and the meeting room use warm timber and a row of V-shaped pendant lamps, while planted light-courts, painted folk-art plates and a small pooja niche with brass idols bring the garden and the home inside.",
+      "An office in Hyderabad where timber, cane and planting soften a working interior. A sunlit lounge with tall windows, grey sofas and cane-backed chairs opens off corridors lined with a green mosaic wall; the cabins and the meeting room use warm timber and a row of V-shaped pendant lamps, while planted light-courts, painted folk-art plates and a small pooja niche with brass idols bring the garden and the home inside.\n\nThe planning moves between open and enclosed spaces. Glass and timber let light travel from the cabins to the corridors, planting appears at the turns, and the lounge offers a relaxed place to wait or meet away from the desks.",
   }),
   // Ongoing (the old site's "Upcoming")
   p("guest-house-at-tirumala", "Guest House at Tirumala", "residential", "Andhra Pradesh", 0, { status: "Completed" }),
