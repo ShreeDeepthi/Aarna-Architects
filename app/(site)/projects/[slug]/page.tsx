@@ -109,31 +109,28 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       </section>
 
       {/* Brief and design intent: shown only when the client's text exists. Long texts keep their paragraphs. */}
-      <section className={`wrap grid gap-14 pb-12 pt-16 ${p.brief && p.designIntent ? "md:grid-cols-2" : "mx-auto max-w-[900px]"}`}>
-        {!p.brief && !p.designIntent && (
-          <p className="text-center text-[#6b6b6b]" data-reveal>
-            The project description will be added soon.
-          </p>
-        )}
-        {p.brief && (
-          <div data-reveal>
-            <h2 className="title">{p.designIntent ? "Brief" : <>Design <span className="accent">scope</span></>}</h2>
-            <div className="mt-5 space-y-4 text-justify">
-              {paragraphs(p.brief).map((para, i) => <p key={i}>{para}</p>)}
+      {(p.brief || p.designIntent) && (
+        <section className={`wrap grid gap-14 pb-12 pt-16 ${p.brief && p.designIntent ? "md:grid-cols-2" : "mx-auto max-w-[900px]"}`}>
+          {p.brief && (
+            <div data-reveal>
+              <h2 className="title">{p.designIntent ? "Brief" : <>Design <span className="accent">scope</span></>}</h2>
+              <div className="mt-5 space-y-4 text-justify">
+                {paragraphs(p.brief).map((para, i) => <p key={i}>{para}</p>)}
+              </div>
             </div>
-          </div>
-        )}
-        {p.designIntent && (
-          <div data-reveal style={{ "--d": "0.1s" } as CSSProperties}>
-            <h2 className="title">
-              Design <span className="accent">intent</span>
-            </h2>
-            <div className="mt-5 space-y-4 text-justify">
-              {paragraphs(p.designIntent).map((para, i) => <p key={i}>{para}</p>)}
+          )}
+          {p.designIntent && (
+            <div data-reveal style={{ "--d": "0.1s" } as CSSProperties}>
+              <h2 className="title">
+                Design <span className="accent">intent</span>
+              </h2>
+              <div className="mt-5 space-y-4 text-justify">
+                {paragraphs(p.designIntent).map((para, i) => <p key={i}>{para}</p>)}
+              </div>
             </div>
-          </div>
-        )}
-      </section>
+          )}
+        </section>
+      )}
 
       {p.sections?.length ? (
         <div className="wrap pb-12">

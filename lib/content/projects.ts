@@ -1,3 +1,4 @@
+import { draftedBriefs } from "./drafted-briefs";
 import { newProjectMedia } from "./new-project-media";
 import { oldProjectContent } from "./old-projects";
 import type { Category, GalleryItem, MediaData, Project } from "./types";
@@ -37,6 +38,8 @@ const p = (
   placeholder: !oldProjectContent[slug]?.brief && !newProjectMedia[slug],
   ...oldProjectContent[slug],
   ...newProjectMedia[slug],
+  // CLIENT TO APPROVE: a drafted description, only where the client has written none.
+  ...(!oldProjectContent[slug]?.brief && draftedBriefs[slug] ? { brief: draftedBriefs[slug] } : {}),
   ...extra,
 });
 

@@ -104,3 +104,5 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [x] Photos added to 12 existing projects (see D-065). Projects with photos but no written description still show only the photos.
 - [x] The four remaining folders were added as **new project pages**: Apartment at Kondapur, Farmhouse at Gopanpalli, Apartment at Powai (Mumbai) and Villa at Tellapur (its testimonial now links to it).
 - [ ] **Confirm:** all four are assumed residential; Powai's city (Mumbai) is assumed. (Kondapur = Hitech City and Gopanpalli = Farmhouse at Hyderabad were confirmed as duplicates, see D-069.)
+
+- [ ] **Approve drafted descriptions:** 22 project descriptions were written from the pictures alone (`lib/content/drafted-briefs.ts`, D-072). Please check each, and send text for Kushi, Rose School, DSR: The First and Hillridge Springs.

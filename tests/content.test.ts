@@ -135,3 +135,9 @@ describe("redirects (spec 11)", () => {
     expect(map["/our-team"]).toBe("/about/team");
   });
 });
+
+describe("project descriptions", () => {
+  it("gives every project that has pictures a description", () => {
+    expect(projects.filter((p) => p.hero.poster && !p.brief).map((p) => p.slug)).toEqual([]);
+  });
+});
