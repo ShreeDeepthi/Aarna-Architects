@@ -42,7 +42,7 @@ export default function Contact() {
                 <circle cx="12" cy="10" r="2.5" />
               </svg>
               <div>
-                <p className="font-heading text-[20px] font-medium text-white">Aarna Architects</p>
+                <p className="font-brand text-[20px] font-normal text-white">Aarna Architects</p>
                 <address className="not-italic text-[15px] leading-7 text-gray-300">
                   {site.address.map((l) => (
                     <span key={l} className="block">

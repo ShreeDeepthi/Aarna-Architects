@@ -14,7 +14,7 @@ export default async function AdminLogin() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-[#f3f3f3] px-5 py-12">
       <div className="w-full max-w-[420px] border border-line bg-white p-8 shadow-[1px_1px_3px_rgba(0,0,0,0.08)]">
-        <p className="text-center font-heading text-[13px] font-semibold tracking-[0.3em] text-ink">AARNA ARCHITECTS</p>
+        <p className="text-center font-brand text-[13px] font-normal tracking-[0.3em] text-ink">AARNA ARCHITECTS</p>
         <h1 className="mt-2 text-center font-heading text-[26px] font-medium text-ink">Admin sign-in</h1>
         <div className="mt-8">
           {configured ? (

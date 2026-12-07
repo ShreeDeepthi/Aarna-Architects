@@ -31,6 +31,14 @@ const mulish = localFont({
   fallback: ["system-ui", "sans-serif"],
 });
 
+// Stand-in for Century Gothic (the studio's own lettering) on devices without it, D-078.
+const questrial = localFont({
+  src: [{ path: "./fonts/questrial.woff2", weight: "400", style: "normal" }],
+  variable: "--font-questrial",
+  display: "swap",
+  fallback: ["system-ui", "sans-serif"],
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://aarna-architects.com"),
   title: { default: "Aarna Architects | Divine through Design", template: "%s | Aarna Architects" },
@@ -44,7 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
-      className={`${raleway.variable} ${openSans.variable} ${openSansItalic.variable} ${mulish.variable}`}
+      className={`${raleway.variable} ${openSans.variable} ${openSansItalic.variable} ${mulish.variable} ${questrial.variable}`}
       suppressHydrationWarning
     >
       <head>

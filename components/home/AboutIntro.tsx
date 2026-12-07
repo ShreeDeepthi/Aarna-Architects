@@ -37,7 +37,7 @@ export default function AboutIntro() {
         <div className="relative mx-auto aspect-[555/590] w-full max-w-[555px]" data-reveal style={{ "--d": "0.15s" } as CSSProperties}>
           <div className="absolute left-0 top-[37%] h-[61%] w-[65%] bg-charcoal">
             <Media media={{ ...photo("/projects/apartment-at-the-peak/04.jpg"), alt: "" }} className="absolute inset-0 opacity-60 [&_img]:grayscale" sizes="360px" />
-            <span aria-hidden="true" className="absolute inset-y-0 left-0 flex w-[16%] rotate-180 items-center justify-center font-heading text-[clamp(0.8rem,2.2vw,1.5rem)] font-semibold tracking-[0.22em] text-white [writing-mode:vertical-rl]">AARNA</span>
+            <span aria-hidden="true" className="absolute inset-y-0 left-0 flex w-[16%] rotate-180 items-center justify-center font-brand text-[clamp(0.8rem,2.2vw,1.5rem)] font-normal tracking-[0.22em] text-white [writing-mode:vertical-rl]">AARNA</span>
           </div>
           <div className="absolute right-0 top-0 h-[80%] w-[84%] bg-charcoal">
             <Media media={photo("/projects/aikyam/02.jpg")} className="absolute inset-0 [&_img]:grayscale" sizes="468px" />

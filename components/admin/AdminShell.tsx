@@ -12,7 +12,7 @@ export default function AdminShell({ title, active, children, actions }: { title
     <div className="min-h-screen bg-[#f3f3f3] text-body">
       <header className="on-dark bg-slate text-white">
         <div className="mx-auto flex max-w-[1100px] flex-wrap items-center gap-x-8 gap-y-2 px-5 py-3">
-          <span className="font-heading text-[16px] font-semibold tracking-[0.3em]">AARNA ADMIN</span>
+          <span className="font-brand text-[16px] font-normal tracking-[0.3em]">AARNA ADMIN</span>
           <nav aria-label="Admin" className="flex flex-1 flex-wrap items-center gap-x-1">
             {links.map((l) => (
               <a
