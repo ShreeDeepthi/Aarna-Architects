@@ -17,7 +17,7 @@ export default async function Team() {
 
   return (
     <>
-      <PageTitle ghost="AARNA" title="Aarna" accent="Team" />
+      <PageTitle ghost="AARNA" title="Team @ Aarna" accent="Architects" />
 
       <section className="wrap space-y-20 pb-[90px] pt-14">
         {lead.map((m, i) => (
