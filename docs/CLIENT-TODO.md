@@ -112,3 +112,5 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [x] North Star villas confirmed: Villa A = **Villa 14**, Villa B = **Villa 29** (D-075).
 
 - [ ] **Confirm:** DSR: The First was filed under Residential when marked completed (D-076). Is that right?
+
+- Team: send Venkatesh K's photo (or say if they have left); say whether Anuradha should be added, and with what role; larger originals of the team portraits (about 600 px wide or more).
