@@ -136,3 +136,5 @@ The client asked to replace the whole look and the transitions with those of dip
 - **D-078 Studio name in Century Gothic (2026-12-07).** The client asked for their usual lettering. "Aarna Architects" (header, footer, side panel, home square, contact card, admin) now uses Century Gothic where the device has it and Questrial (free, OFL, self-hosted) otherwise, e.g. most phones. Century Gothic is a licensed Monotype font and its file is not shipped; for an identical look everywhere the client would need a web licence. Headings and body text are unchanged. The link-preview image still uses its previous lettering.
 
 - **D-079 Team portraits (2026-12-08).** Nine portraits from `assets/Team`, cropped to the card shape and shown in black and white like other thumbnails, in `public/team`. On instruction, Disha (Junior Architect) replaces Anjani Varma. Open: Venkatesh K has no portrait; `Anuradha.png` matches nobody on the page and was not used; the small originals look soft on large screens.
+
+- **D-080 Team changes (2026-12-08).** On instruction, Anuradha joins as Junior Architect (with portrait) and Venkatesh K is removed.
