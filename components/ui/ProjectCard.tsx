@@ -5,7 +5,7 @@ import Media from "./Media";
 
 /**
  * Project thumbnail as on the reference's list pages: a black-and-white image (colour on hover) with a
- * small caption plate beneath. Title, location, year and status are always visible.
+ * small caption plate beneath. Only title and location show on the card; status and year stay on the project page.
  */
 export default function ProjectCard({
   project,
@@ -14,7 +14,7 @@ export default function ProjectCard({
   project: Pick<Project, "slug" | "title" | "location" | "year" | "status" | "category" | "hero">;
   priority?: boolean;
 }) {
-  const meta = [project.location, project.year, project.status].filter(Boolean).join(" · ");
+  const meta = project.location;
   const hasPhoto = Boolean(project.hero.poster || project.hero.mp4);
   return (
     <TransitionLink href={`/projects/${project.slug}`} className="card group block overflow-hidden bg-white">
