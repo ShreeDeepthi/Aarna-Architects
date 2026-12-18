@@ -4,7 +4,7 @@ import { getAwards } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Awards & Honours",
-  description: "Awards and honours received by Ar. Manasa Devabhaktuni and Aarna Architects, 2022 and 2023.",
+  description: "Awards and honours received by Ar. Manasa Devabhaktuni and Aarna Architects, 2022 to 2025.",
   alternates: { canonical: "/recognitions/awards" },
 };
 

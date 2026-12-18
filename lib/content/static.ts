@@ -76,6 +76,24 @@ export const awards: Award[] = [
     detail: "Most futuristic and innovative Architecture and Interior firm in Telangana.",
   },
   {
+    year: 2022,
+    person: "Manasa Devabhaktuni",
+    body: "Global Young Leaders Conference",
+    detail: "Represented India. Travelled to the US with a small team and attended sessions at the UN headquarters, the International Monetary Fund and a few other global institutions.",
+  },
+  {
+    year: 2022,
+    person: "Manasa Devabhaktuni",
+    body: "Interact Club, District 3150 (Rotary Club)",
+    detail: "President.",
+  },
+  {
+    year: 2022,
+    person: "Manasa Devabhaktuni",
+    body: "Interact Club, District 3150 (Rotary Club)",
+    detail: "District Interact Club representative.",
+  },
+  {
     year: 2023,
     person: "Manasa Devabhaktuni",
     body: "IGEN",
@@ -91,7 +109,62 @@ export const awards: Award[] = [
     year: 2023,
     person: "Manasa Devabhaktuni",
     body: "CREDAI – MCHI SPACIUX Design Awards 2023",
-    detail: "Shopping Spaces.",
+    detail: "Gold Award, Shopping Spaces.",
+  },
+  {
+    year: 2023,
+    person: "Manasa Devabhaktuni",
+    body: "THE NEPTUNE GLITZ: Design honour 2023",
+    detail: "Finalist.",
+  },
+  // 2024 and 2025: from the client's recognitions list (Dec 2026). CLIENT TO CONFIRM who each award is credited to.
+  {
+    year: 2024,
+    person: "Manasa Devabhaktuni",
+    body: "IIID-HRC Design Awards 2024",
+    detail: "Commercial Spaces.",
+  },
+  {
+    year: 2024,
+    person: "Manasa Devabhaktuni",
+    body: "IIID-HRC Design Awards 2024",
+    detail: "Residential Bungalow / Villa.",
+  },
+  {
+    year: 2024,
+    person: "Manasa Devabhaktuni",
+    body: "IIID-HRC Design Awards 2024",
+    detail: "Public Spaces.",
+  },
+  {
+    year: 2024,
+    person: "Manasa Devabhaktuni",
+    body: "Commercial Design Awards 2024",
+    detail: "Best Sustainable Work Place Design.",
+  },
+  {
+    year: 2024,
+    person: "Manasa Devabhaktuni",
+    body: "IDAC Infinity Awards 2024",
+    detail: "Finalist, Commercial Interiors.",
+  },
+  {
+    year: 2024,
+    person: "Manasa Devabhaktuni",
+    body: "SPACIUX Silver Awards 2024",
+    detail: "Large Work Spaces.",
+  },
+  {
+    year: 2025,
+    person: "Manasa Devabhaktuni",
+    body: "Good Homes: TIMES DESIGN IKONS 2025",
+    detail: "Innovation in Use of Materials.",
+  },
+  {
+    year: 2025,
+    person: "Manasa Devabhaktuni",
+    body: "The Architectural Digest (AD)",
+    detail: "AD List / AD Pro Recognized Architect, 2025.",
   },
 ];
 
@@ -103,6 +176,9 @@ export const awardNames = [
   "Excellence Awards 2022 Global Edition",
   "FOAID Finalist",
   "CREDAI-MCHI SPACIUX",
+  "IIID-HRC Design Awards",
+  "Times Design Ikons",
+  "AD Pro Recognized Architect",
 ];
 
 // ---- Publications ----
