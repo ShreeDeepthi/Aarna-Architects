@@ -174,9 +174,6 @@ export default function HeroSlider({ slides }: { slides: Slide[] }) {
       >
         {userPaused ? "Play" : "Pause"}
       </button>
-
-      {/* The thin tan line that hangs below the slider, centred */}
-      <span aria-hidden="true" className="pointer-events-none absolute -bottom-[96px] left-1/2 z-10 hidden h-[150px] w-px bg-gold-400 md:block" />
     </section>
   );
 }
