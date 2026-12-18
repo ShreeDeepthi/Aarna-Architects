@@ -114,3 +114,7 @@ The contact form returns "temporarily unavailable" until at least the database *
 - [ ] **Confirm:** DSR: The First was filed under Residential when marked completed (D-076). Is that right?
 
 - Team: send larger originals of the team portraits (about 600 px wide or more).
+- [ ] **Recognitions list (D-081):** (a) items 1 to 3 of the list were cut off in the screenshot; (b) items 4 to 6 (Global Young Leaders Conference, Interact Club District 3150 president and representative) are filed under 2022 without a stated year: confirm; (c) confirm each 2024/2025 award is credited to Ar. Manasa Devabhaktuni and not to the firm; (d) items 9 and 10 are the same iGen award, shown once.
+- [ ] **Green category (D-083):** needs an intro paragraph (and optionally a quote) for the Projects > Green page; it currently shows the tabs and projects only.
+- [ ] **Award pictures:** the old Awards page had four photographs (file names IMG_9827, IMG_1265, PHOTO-2023-06-27-08-56-25 and IMG_0178, in the 2023/11 uploads) that we could not recover: the Internet Archive kept the page but not the pictures, and the old site blocks automated access. Please send those four photos (or the award photos you want shown) and say which award each belongs to; the Studio award type already has an image field.
+- [ ] **Eight new projects (D-084)** have no photographs, descriptions, area or year (except the two 2026 completions). Send them per project.

@@ -138,3 +138,26 @@ The client asked to replace the whole look and the transitions with those of dip
 - **D-079 Team portraits (2026-12-08).** Nine portraits from `assets/Team`, cropped to the card shape and shown in black and white like other thumbnails, in `public/team`. On instruction, Disha (Junior Architect) replaces Anjani Varma. Open: Venkatesh K has no portrait; `Anuradha.png` matches nobody on the page and was not used; the small originals look soft on large screens.
 
 - **D-080 Team changes (2026-12-08).** On instruction, Anuradha joins as Junior Architect (with portrait) and Venkatesh K is removed.
+
+- **D-081 Recognitions list, 2024 and 2025 (2026-12-18).** From the client's recognitions list (items 4 to 20; items 1 to 3 were cut off in the screenshot): added Glitz Design honour 2023 (finalist), IIID-HRC 2024 (commercial, residential bungalow/villa, public spaces), Commercial Design Awards 2024, IDAC Infinity 2024 (finalist), SPACIUX Silver 2024, Times Design Ikons 2025 and AD Pro Recognized Architect 2025 to `awards` in `lib/content/static.ts`. Items already on the page were not duplicated (Glitz 2022, FOAID 2023, iGen 2023, listed twice as items 9 and 10); the SPACIUX 2023 entry now says Gold. New entries are credited to Manasa Devabhaktuni, to be confirmed. Items 4 to 6 (Global Young Leaders Conference, Interact Club president and district representative) had no year; on instruction they are filed under 2022.
+
+- **D-082 Hanging line removed (2026-12-18).** On the client's instruction, the thin tan vertical line that hung below the home hero slider is gone (`HeroSlider.tsx`).
+
+- **D-083 Green category (2026-12-18).** On the client's instruction a fourth category, **Green**, sits between Commercial and Ongoing (filter tab, Projects menu, `/projects/green`, admin and Studio category lists, sitemap). Jenugudu, Kushi and Rose School moved into it (from Residential, Residential and Commercial). Green has no intro or quote yet: CLIENT TO SUPPLY.
+
+- **D-084 Eight projects added (2026-12-18).** Six to **Ongoing** (Apartment at Sunshine Developers, Elemmentz Showroom, Villa 34 at Indu Fortune Fields Orchids Villas, Apartment at Aditya Hill Top, Myscape MEA, Courtyard Farmhouse at Chevalla) and two completed in 2026 (Apartment at Bollineni Bion in Residential, Orum Salon in Commercial). There is no "Completed" category: as with the earlier completed projects, they sit in Residential or Commercial with status Completed and year 2026. Ongoing projects keep category Ongoing, so their Residential/Commercial type is shown as a "Use" fact on the project page. No photographs or text yet, so they show generated placeholders.
+
+
+- **D-085 Cards show title and location only (2026-12-18).** Project cards showed "· Ongoing" / "· Completed" for some projects and nothing for others. On the client's instruction the status (and year) are no longer on any card; they remain on each project page.
+
+- **D-086 Cosmos, Hitech City main picture (2026-12-18).** On instruction the project's main picture is now the full-quality sitting-area photo (`03.jpg`, 2200 px, from `DSC00789.jpg`); the low-resolution bedroom picture it replaced moved to the gallery in its place.
+
+- **D-087 Atri Consultancy main picture (2026-12-18).** On instruction the main picture is now the seating area with the cane bench and pink armchairs (`08.jpg`); the meeting-room picture it replaced moved to the gallery in its place.
+
+- **D-088 Dream Ville main picture (2026-12-18).** On instruction the main picture is now the entrance-hall lounge with the painted mural wall (`01.jpg`); the lounge-with-snowy-peaks picture it replaced moved to the gallery in its place.
+
+- **D-089 ELEMMENTZ main picture (2026-12-18).** On instruction the main picture is now the reception photograph (blue logo wall, origami bird, mirror), supplied at full size as `Elelmmentz ED-5.jpg` (kept in `assets/Ellementz`, resized to 2200 px as `public/projects/elemmentz/07.jpg`). The red-wardrobe bedroom picture it replaced is now the first gallery picture.
+
+- **D-090 Office of Sai Green Mobility main picture (2026-12-18).** On instruction the main picture is now the glazed courtyard with the grass floor and woven chairs, supplied at full size (kept as `assets/sai green mobility/courtyard-main.jpg`, resized to 2200 px as `public/projects/sai-green-mobility-office/12.jpg`). The sunlit lounge picture it replaced is now the first gallery picture.
+
+- **D-091 Tile Box picture removed (2026-12-18).** On instruction the blue-tiled pool courtyard picture (`tile-box/11.jpg`) is no longer in the Tile Box gallery. The file is still in `public/projects/tile-box`.
