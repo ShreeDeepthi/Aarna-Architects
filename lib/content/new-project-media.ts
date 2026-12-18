@@ -527,15 +527,28 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
  "sai-green-mobility-office": {
   "hero": {
    "kind": "image",
-   "alt": "Sunlit lounge with tall windows, grey sofas, cane-backed chairs and a low timber table",
+   "alt": "Glazed courtyard with a grass floor, two woven chairs and a planted corner beside a timber slatted screen",
+     "poster": {
+      "src": "/projects/sai-green-mobility-office/12.jpg",
+      "width": 2200,
+      "height": 1469,
+      "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAALABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwBttIsiK7Roz7W3KBx94DOKk1M20VqP9H2syHB24z7iprJEVwiooVkOQBjPIrI8ZklbTk/LkDBx6VhreyNXuf/Z"
+     }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Sunlit lounge with tall windows, grey sofas, cane-backed chairs and a low timber table",
    "poster": {
     "src": "/projects/sai-green-mobility-office/01.jpg",
     "width": 2200,
     "height": 1469,
     "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIEBf/EACEQAAIBBAICAwAAAAAAAAAAAAECAwAEESEFEiIxQYGR/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwDRnntLh4RNGXY6wDsD6pFgtF7SwKI86y2fzdCCNHtSGUESEdte6l5YmLjekZKqh8QPj3RhP//Z"
    }
-  },
-  "gallery": [
+    },
+    "layout": "full"
+   },
    {
     "media": {
      "kind": "image",
@@ -1744,19 +1757,6 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
    {
     "media": {
      "kind": "image",
-     "alt": "Courtyard with a blue-tiled pool and stepping stones, seen from the staircase",
-     "poster": {
-      "src": "/projects/tile-box/11.jpg",
-      "width": 2048,
-      "height": 1364,
-      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgQF/8QAIRAAAgEDBQADAAAAAAAAAAAAAQIDAAQRBRIhMUFRUnH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABgRAQEAAwAAAAAAAAAAAAAAAAIAERJx/9oADAMBAAIRAxEAPwDVF5JHEki2piDybCGbBVftz2KhuNSupgqyXACNw0ax7Rj4z751SMKsi4kUMD4RRfX7eKGYiNAoBBGP2knNDevL/9k="
-     }
-    },
-    "layout": "full"
-   },
-   {
-    "media": {
-     "kind": "image",
      "alt": "Blue-tiled counter within a black steel frame on a patterned floor",
      "poster": {
       "src": "/projects/tile-box/12.jpg",
@@ -2309,13 +2309,13 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
  "apartment-at-cosmos-hitech-city": {
   "hero": {
    "kind": "image",
-   "alt": "Bedroom with a navy bed, timber wall panels and tall curtains",
-   "poster": {
-    "src": "/projects/apartment-at-cosmos-hitech-city/06.jpg",
-    "width": 1280,
-    "height": 853,
-    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQSBhEhMRMUsf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAGBEBAQADAAAAAAAAAAAAAAAAAQARIUH/2gAMAwEAAhEDEQA/AJWFpbRyYytG7llOPRA35+0lcX8MdnDCCqyZAgDvEE0ZpaNHHkdQz5EbkVq1HDH6yShAJFOwYcEDmpBya53f/9k="
-   }
+   "alt": "Sitting area with blue armchairs, a marble-topped table and a carved relief wall",
+     "poster": {
+      "src": "/projects/apartment-at-cosmos-hitech-city/03.jpg",
+      "width": 2200,
+      "height": 3298,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAfEAADAAIBBQEAAAAAAAAAAAABAgMABBEhIjFhkUH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAERL/2gAMAwEAAhEDEQA/ALC7wsnIZWHo85zeg6EEfcl1Wc4yekqcqFXtB9+cY2H19q6wnNlaQ7mVfmFklZV9zbZBZS0/zjwR7x5tRZkNOfBI6kYYZir/2Q=="
+     }
   },
   "gallery": [
    {
@@ -2347,13 +2347,13 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
    {
     "media": {
      "kind": "image",
-     "alt": "Sitting area with blue armchairs, a marble-topped table and a carved relief wall",
-     "poster": {
-      "src": "/projects/apartment-at-cosmos-hitech-city/03.jpg",
-      "width": 2200,
-      "height": 3298,
-      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAfEAADAAIBBQEAAAAAAAAAAAABAgMABBEhIjFhkUH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAERL/2gAMAwEAAhEDEQA/ALC7wsnIZWHo85zeg6EEfcl1Wc4yekqcqFXtB9+cY2H19q6wnNlaQ7mVfmFklZV9zbZBZS0/zjwR7x5tRZkNOfBI6kYYZir/2Q=="
-     }
+     "alt": "Bedroom with a navy bed, timber wall panels and tall curtains",
+   "poster": {
+    "src": "/projects/apartment-at-cosmos-hitech-city/06.jpg",
+    "width": 1280,
+    "height": 853,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQSBhEhMRMUsf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAGBEBAQADAAAAAAAAAAAAAAAAAQARIUH/2gAMAwEAAhEDEQA/AJWFpbRyYytG7llOPRA35+0lcX8MdnDCCqyZAgDvEE0ZpaNHHkdQz5EbkVq1HDH6yShAJFOwYcEDmpBya53f/9k="
+   }
     },
     "layout": "full"
    },
@@ -2781,13 +2781,13 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
  "atri-consultancy": {
   "hero": {
    "kind": "image",
-   "alt": "Meeting room with a long patterned-tile table, a wall screen and glass partitions",
-   "poster": {
-    "src": "/projects/atri-consultancy/03.jpg",
-    "width": 2200,
-    "height": 1466,
-    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAUG/8QAHRAAAwACAwEBAAAAAAAAAAAAAQIDABEEEiExwf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8Aa9uQa2nMDsoLIu/rfmDve6x3ZSrlNsF9G/fMqchQFkRsFn0x39zPcWtLV5KVo7qpPUFj5hDX/9k="
-   }
+   "alt": "Seating area with a cane sofa, round tables and pendant lights beside glass partitions",
+     "poster": {
+      "src": "/projects/atri-consultancy/08.jpg",
+      "width": 2200,
+      "height": 1468,
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAHhAAAQQDAAMAAAAAAAAAAAAAAQIDERIABCEFMVH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFREBAQAAAAAAAAAAAAAAAAAAEQD/2gAMAwEAAhEDEQA/AN2s/rJcsVCFCQKzOVc2Wkb7QvVsosQR74cD8cyhwKCwSPknH9NltLZQEipkwe4FmF//2Q=="
+     }
   },
   "gallery": [
    {
@@ -2871,13 +2871,13 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
    {
     "media": {
      "kind": "image",
-     "alt": "Seating area with a cane sofa, round tables and pendant lights beside glass partitions",
-     "poster": {
-      "src": "/projects/atri-consultancy/08.jpg",
-      "width": 2200,
-      "height": 1468,
-      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQME/8QAHhAAAQQDAAMAAAAAAAAAAAAAAQIDERIABCEFMVH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFREBAQAAAAAAAAAAAAAAAAAAEQD/2gAMAwEAAhEDEQA/AN2s/rJcsVCFCQKzOVc2Wkb7QvVsosQR74cD8cyhwKCwSPknH9NltLZQEipkwe4FmF//2Q=="
-     }
+     "alt": "Meeting room with a long patterned-tile table, a wall screen and glass partitions",
+   "poster": {
+    "src": "/projects/atri-consultancy/03.jpg",
+    "width": 2200,
+    "height": 1466,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABAUG/8QAHRAAAwACAwEBAAAAAAAAAAAAAQIDABEEEiExwf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8Aa9uQa2nMDsoLIu/rfmDve6x3ZSrlNsF9G/fMqchQFkRsFn0x39zPcWtLV5KVo7qpPUFj5hDX/9k="
+   }
     },
     "layout": "full"
    },
@@ -3003,25 +3003,25 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
  "dream-ville": {
   "hero": {
    "kind": "image",
-   "alt": "Lounge with a yellow chair, a grey sofa and a mural of snowy peaks",
-   "poster": {
-    "src": "/projects/dream-ville/03.jpg",
-    "width": 2200,
-    "height": 1467,
-    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQT/xAAfEAACAQQCAwAAAAAAAAAAAAABAgMABBESITFRUnH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFxEBAAMAAAAAAAAAAAAAAAAAABIhQf/aAAwDAQACEQMRAD8ASmkgjUEoE4HBfqi73WdSrOSPVWwKOluJYkUo5U7EZ+dVJcSPLl3Ys3mhcix//9k="
-   }
-  },
-  "gallery": [
-   {
-    "media": {
-     "kind": "image",
-     "alt": "Entrance hall with a painted fluted mural wall and a lounge of blue and yellow seats",
+   "alt": "Entrance hall with a painted fluted mural wall and a lounge of blue and yellow seats",
      "poster": {
       "src": "/projects/dream-ville/01.jpg",
       "width": 2200,
       "height": 1467,
       "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQMFBv/EACEQAQEAAgECBwAAAAAAAAAAAAIBAAMhBAUREhMiMUFh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAXEQADAQAAAAAAAAAAAAAAAAAAARFB/9oADAMBAAIRAxEAPwBXbKDqjthps92Uer7hdWtvp2NhJt8379cZnC1NkMth8PjD6jCpCpN4snGBXSjmH//Z"
      }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Lounge with a yellow chair, a grey sofa and a mural of snowy peaks",
+   "poster": {
+    "src": "/projects/dream-ville/03.jpg",
+    "width": 2200,
+    "height": 1467,
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQT/xAAfEAACAQQCAwAAAAAAAAAAAAABAgMABBESITFRUnH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFxEBAAMAAAAAAAAAAAAAAAAAABIhQf/aAAwDAQACEQMRAD8ASmkgjUEoE4HBfqi73WdSrOSPVWwKOluJYkUo5U7EZ+dVJcSPLl3Ys3mhcix//9k="
+   }
     },
     "layout": "full"
    },
@@ -3238,15 +3238,28 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
  "elemmentz": {
   "hero": {
    "kind": "image",
-   "alt": "Bedroom display with a red lacquered wardrobe wall, a timber headboard and a desk",
+   "alt": "Reception with a blue wall carrying the elemmentz logo, an origami bird below the desk and a mirror with a perforated chair",
+     "poster": {
+      "src": "/projects/elemmentz/07.jpg",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAALABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDkYY9ymPczM3HK8citFrCzWyg8q6w4+8ncnHSug0uKNLKORVG/A5pNbt4X06SZo18xfmDAYIP4VDdy0rH/2Q=="
+     }
+  },
+  "gallery": [
+   {
+    "media": {
+     "kind": "image",
+     "alt": "Bedroom display with a red lacquered wardrobe wall, a timber headboard and a desk",
    "poster": {
     "src": "/projects/elemmentz/03.jpg",
     "width": 2200,
     "height": 1467,
     "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQID/8QAIBAAAQMEAgMAAAAAAAAAAAAAAQIDEQAEEjEUISJRYf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAYEQEBAAMAAAAAAAAAAAAAAAABAAIhQf/aAAwDAQACEQMRAD8AJbu3FQgt7MEx1UcEOFOOIyVEJE9e6QtG0uvFLgyASSB9rYKNuohnwncDdE3PNOF//9k="
    }
-  },
-  "gallery": [
+    },
+    "layout": "full"
+   },
    {
     "media": {
      "kind": "image",
