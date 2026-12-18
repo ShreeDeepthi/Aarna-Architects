@@ -13,6 +13,7 @@ const TABS: { id: Filter; label: string }[] = [
   { id: "all", label: "All" },
   { id: "residential", label: "Residential" },
   { id: "commercial", label: "Commercial" },
+  { id: "green", label: "Green" },
   { id: "ongoing", label: "Ongoing" },
 ];
 

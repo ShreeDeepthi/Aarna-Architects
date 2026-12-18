@@ -108,6 +108,7 @@ export default function ProjectEditor({ itemKey, initial }: { itemKey: string | 
           <select id="cat" className={inputCls} value={f.category} onChange={(e) => set("category", e.target.value as Form["category"])}>
             <option value="residential">Residential</option>
             <option value="commercial">Commercial</option>
+            <option value="green">Green</option>
             <option value="ongoing">Ongoing</option>
           </select>
         </div>

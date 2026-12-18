@@ -34,6 +34,7 @@ export const nav: NavItem[] = [
     children: [
       { label: "Residential", href: "/projects/residential" },
       { label: "Commercial", href: "/projects/commercial" },
+      { label: "Green", href: "/projects/green" },
       { label: "Ongoing", href: "/projects/ongoing" },
       { label: "Details", href: "/details" },
     ],

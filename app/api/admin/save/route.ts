@@ -8,7 +8,7 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 const str = (v: unknown, max: number) => (typeof v === "string" ? v.replace(/\u0000/g, "").slice(0, max) : "");
-const CATEGORIES = ["residential", "commercial", "ongoing"];
+const CATEGORIES = ["residential", "commercial", "green", "ongoing"];
 
 function cleanProject(d: Record<string, unknown>) {
   const images = Array.isArray(d.images) ? d.images.slice(0, 80) : [];

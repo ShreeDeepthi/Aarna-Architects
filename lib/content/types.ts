@@ -13,7 +13,7 @@ export type MediaData = {
   tone?: number;
 };
 
-export type Category = "residential" | "commercial" | "ongoing";
+export type Category = "residential" | "commercial" | "green" | "ongoing";
 
 export type GalleryItem = { media: MediaData; caption?: string; layout: "full" | "pair" | "wide-tall" };
 

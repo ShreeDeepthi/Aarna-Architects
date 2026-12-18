@@ -55,8 +55,8 @@ export const projects: Project[] = [
   p("villa-at-madinaguda", "Villa at Madinaguda", "residential", "Hyderabad", 0),
   p("dream-ville", "Dream Ville", "residential", "Apartment at Hyderabad", 2),
   // Found on the old site (Internet Archive) but not in the client's project list. CLIENT TO CONFIRM.
-  p("jenugudu", "Jenugudu: Independent Multi-user Residence", "residential", "Mysore", 3),
-  p("kushi", "Kushi: Independent Single Family Residence", "residential", "Bangalore", 4),
+  p("jenugudu", "Jenugudu: Independent Multi-user Residence", "green", "Mysore", 3),
+  p("kushi", "Kushi: Independent Single Family Residence", "green", "Bangalore", 4),
   // New projects supplied 2026-11-15 (photos from the client's Drive folders). Category, year, area and status are not
   // known yet: CLIENT TO CONFIRM. The descriptions are drafted ONLY from what the photographs show: CLIENT TO APPROVE.
   p("home-in-a-mango-orchard", "Home in a Mango Orchard", "residential", "Shankarpalli, Hyderabad", 5, {
@@ -77,7 +77,7 @@ export const projects: Project[] = [
   p("elemmentz", "ELEMMENTZ", "commercial", "Hyderabad", 5),
   p("tile-box", "TILE BOX", "commercial", "Hyderabad", 6),
   // Title taken from the old site's page address only; category (institution) is a guess. CLIENT TO CONFIRM.
-  p("rose-school", "Rose School: Rotary Own School Education Program", "commercial", "Hyderabad", 0),
+  p("rose-school", "Rose School: Rotary Own School Education Program", "green", "Hyderabad", 0),
   p("sthree-shakthi-hastakala", "Sthree Shakthi Hastakala", "commercial", "Hyderabad", 6, {
     placeholder: false,
     brief:
@@ -114,7 +114,45 @@ export const projects: Project[] = [
       { role: "Quantity surveyors", name: "Siva Prakash and Manidhar" },
     ],
   }),
-  p("hillridge-springs-apartment", "Apartment at Hillridge Springs", "residential", "Hyderabad", 2, { status: "Completed" }),
+  p("hillridge-springs-apartment", "Apartment at Hillridge Springs", "residential", "Hyderabad", 2, { status: "Completed" }),  // Supplied 2026-12-18. No photographs or descriptions yet (placeholders): CLIENT TO SEND.
+  p("apartment-at-sunshine-developers", "Apartment at Sunshine Developers", "ongoing", "Financial District, Nanakramguda, Hyderabad", 1, {
+    facts: [
+      { label: "Use", value: "Residential" },
+      { label: "Status", value: "Ongoing" },
+    ],
+  }),
+  p("elemmentz-showroom", "Elemmentz Showroom", "ongoing", "Road No. 36, Jubilee Hills, Hyderabad", 2, {
+    facts: [
+      { label: "Use", value: "Commercial" },
+      { label: "Status", value: "Ongoing" },
+    ],
+  }),
+  p("villa-34-indu-fortune-fields-orchids", "Villa 34 at Indu Fortune Fields Orchids Villas", "ongoing", "Kukatpally, Hyderabad", 3, {
+    facts: [
+      { label: "Use", value: "Residential" },
+      { label: "Status", value: "Ongoing" },
+    ],
+  }),
+  p("apartment-at-aditya-hill-top", "Apartment at Aditya Hill Top", "ongoing", "Senore Colony, Shaikpet, Hyderabad", 4, {
+    facts: [
+      { label: "Use", value: "Residential" },
+      { label: "Status", value: "Ongoing" },
+    ],
+  }),
+  p("myscape-mea", "Myscape MEA", "ongoing", "Financial District, Nanakramguda, Hyderabad", 5, {
+    facts: [
+      { label: "Use", value: "Residential" },
+      { label: "Status", value: "Ongoing" },
+    ],
+  }),
+  p("courtyard-farmhouse-at-chevalla", "Courtyard Farmhouse at Chevalla", "ongoing", "Chevalla, Telangana", 6, {
+    facts: [
+      { label: "Use", value: "Residential" },
+      { label: "Status", value: "Ongoing" },
+    ],
+  }),
+  p("apartment-at-bollineni-bion", "Apartment at Bollineni Bion", "residential", "Kondapur, Hyderabad", 7, { status: "Completed", year: "2026" }),
+  p("orum-salon", "Orum Salon", "commercial", "Kokapet, Hyderabad", 0, { status: "Completed", year: "2026" }),
 ];
 
 export const projectBySlug = (slug: string) => projects.find((x) => x.slug === slug);
@@ -149,6 +187,11 @@ export const categoryMeta: Record<Category, { title: string; quote?: string; quo
       "As the name suggests, a commercial space is one that works and lasts only when it is most productive and efficient.",
       "At Aarna, our design interventions for commercial and retail spaces focus on the products and services, ensuring an immersive, educative, interactive, sensorial and holistic experience of what our patron is promoting. Our objective is that the customer's curiosity stays on the product or service while experiencing the ambience, while our patron or their staff make the sale. Adequate care is taken to ensure that the spaces breed positivity, maintaining and enhancing the energy and comfort of the team. Optimal spatial planning, efficient lighting design and an ambient indoor micro-climate, coupled with functionally aesthetic spaces, sum up our definition of a productive and appealing commercial project.",
     ],
+  },
+  // No intro yet: the client has not supplied one for Green. CLIENT TO SUPPLY.
+  green: {
+    title: "Green",
+    intro: [],
   },
   ongoing: {
     title: "Ongoing",

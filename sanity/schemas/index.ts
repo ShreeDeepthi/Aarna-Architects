@@ -60,7 +60,7 @@ export const project = defineType({
     defineField({
       name: "category",
       type: "string",
-      options: { list: ["residential", "commercial", "ongoing"] },
+      options: { list: ["residential", "commercial", "green", "ongoing"] },
       validation: (r) => r.required(),
     }),
     defineField({ name: "status", type: "string" }),
