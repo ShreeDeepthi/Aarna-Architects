@@ -2,6 +2,7 @@ import testimonialData from "@/content/testimonials.json";
 import type { Award, Detail, MediaData, Publication, TeamMember, Testimonial } from "./types";
 import { newProjectMedia } from "./new-project-media";
 import { projects } from "./projects";
+import { awardPhotos } from "./award-photos";
 
 /** A real project photograph by its web path (`/projects/<slug>/NN.jpg`), taken from the project photo sets. */
 export const photo = (src: string): MediaData => {
@@ -56,12 +57,14 @@ export const awards: Award[] = [
     person: "Manasa Devabhaktuni",
     body: "Begin up research intelligence private Limited presents: Architecture & Interior Design Excellence Awards 2022 Global Edition",
     detail: "40 under 40 best and trendsetter Architect and Designer India.",
+    image: awardPhotos["excellence-2022"],
   },
   {
     year: 2022,
     person: "Manasa Devabhaktuni",
     body: "ELDROK: India Architecture Awards 2022",
     detail: "Best in class office turn key interiors.",
+    image: awardPhotos["eldrok-2022"],
   },
   {
     year: 2022,
@@ -98,18 +101,21 @@ export const awards: Award[] = [
     person: "Manasa Devabhaktuni",
     body: "IGEN",
     detail: "Top 50 Under 40 Architects and Interiors, India.",
+    image: awardPhotos["igen-2023"],
   },
   {
     year: 2023,
     person: "Manasa Devabhaktuni",
     body: "FOAID geevees 2023",
     detail: "Finalist, Small work spaces: “Atelier”.",
+    image: awardPhotos["foaid-2023"],
   },
   {
     year: 2023,
     person: "Manasa Devabhaktuni",
     body: "CREDAI – MCHI SPACIUX Design Awards 2023",
     detail: "Gold Award, Shopping Spaces.",
+    image: awardPhotos["spaciux-2023"],
   },
   {
     year: 2023,
@@ -141,6 +147,7 @@ export const awards: Award[] = [
     person: "Manasa Devabhaktuni",
     body: "Commercial Design Awards 2024",
     detail: "Best Sustainable Work Place Design.",
+    image: awardPhotos["commercial-design-2024"],
   },
   {
     year: 2024,
@@ -165,6 +172,14 @@ export const awards: Award[] = [
     person: "Manasa Devabhaktuni",
     body: "The Architectural Digest (AD)",
     detail: "AD List / AD Pro Recognized Architect, 2025.",
+  },
+  // 2026: only the award name and year are known (from the photograph's file name). CLIENT TO CONFIRM the category.
+  {
+    year: 2026,
+    person: "Manasa Devabhaktuni",
+    body: "IIID Design Excellence Awards 2026",
+    detail: "",
+    image: awardPhotos["iiid-2026"],
   },
 ];
 

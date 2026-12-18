@@ -51,7 +51,14 @@ export type Testimonial = {
   thumb?: MediaData;
 };
 
-export type Award = { year: number; person: string; body: string; detail: string };
+export type Award = {
+  year: number;
+  person: string;
+  body: string;
+  detail: string;
+  /** Photograph of the award being received, when the client has supplied one. */
+  image?: MediaData;
+};
 
 export type Publication = {
   /** The article headline (online) or the publication name (print). */
