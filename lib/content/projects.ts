@@ -43,7 +43,7 @@ const p = (
   ...extra,
 });
 
-export const projects: Project[] = [
+const baseProjects: Project[] = [
   // Residential
   p("aikyam", "AIKYAM", "residential", "My Home Ankura, Hyderabad", 0),
   p("villa-at-myspace-courtyard", "Villa at Myspace Courtyard", "residential", "Hyderabad", 1),
@@ -89,7 +89,7 @@ export const projects: Project[] = [
       "An office in Hyderabad where timber, cane and planting soften a working interior. A sunlit lounge with tall windows, grey sofas and cane-backed chairs opens off corridors lined with a green mosaic wall; the cabins and the meeting room use warm timber and a row of V-shaped pendant lamps, while planted light-courts, painted folk-art plates and a small pooja niche with brass idols bring the garden and the home inside.\n\nThe planning moves between open and enclosed spaces. Glass and timber let light travel from the cabins to the corridors, planting appears at the turns, and the lounge offers a relaxed place to wait or meet away from the desks.",
   }),
   // Ongoing (the old site's "Upcoming")
-  p("guest-house-at-tirumala", "Guest House at Tirumala", "residential", "Andhra Pradesh", 0, { status: "Completed" }),
+  p("guest-house-at-tirumala", "VIP Guest House: Sri Gayatri Nilayam", "residential", "Tirumala", 0, { status: "Completed" }),
   p("villa-14-north-star-allura", "Villa 14 at North Star Allura", "ongoing", "Kokapet, Hyderabad", 2),
   p("villa-29-north-star-allura", "Villa 29 at North Star Allura", "ongoing", "Kokapet, Hyderabad", 3),
   p("atri-consultancy", "Atri Consultancy: Corporate Office", "commercial", "Hyderabad", 4, { status: "Completed" }),
@@ -152,8 +152,69 @@ export const projects: Project[] = [
     ],
   }),
   p("apartment-at-bollineni-bion", "Apartment at Bollineni Bion", "residential", "Kondapur, Hyderabad", 7, { status: "Completed", year: "2026" }),
-  p("orum-salon", "Orum Salon", "commercial", "Kokapet, Hyderabad", 0, { status: "Completed", year: "2026" }),
+  p("orum-salon", "Orum Salon", "commercial", "Kokapet, Hyderabad", 0),
+  // Added 2026-12-19 from the client's year-of-completion list. No photographs yet: CLIENT TO SUPPLY pictures (or renders
+  // until the photoshoot). Location of JVN Residence and D1202 not given.
+  p("tavasya-office", "Tavasya Office", "commercial", "Bhubaneswar", 1),
+  p("jvn-residence", "JVN Residence", "residential", "", 2),
+  p("d1202-aparna-one", "D1202: Aparna One", "ongoing", "", 3, {
+    facts: [
+      { label: "Use", value: "Residential" },
+      { label: "Status", value: "Ongoing" },
+    ],
+  }),
 ];
+
+/**
+ * Year of completion (client list, 2026-12-19). 2027 = still under way: shown in the Ongoing tab, with no photographs
+ * until the shoot. Projects not in the list have no year and sit last. Villa 14 / Villa 29 / Woxsen were "ongoing" on
+ * the old site, but the client now gives completion years, so they are completed. CLIENT TO CONFIRM D1202's year (none given; placed in 2027).
+ */
+const yearInfo: Record<string, { year: string; category?: Category; status?: string }> = {
+  "aikyam": { year: "2024" },
+  "apartment-at-cosmos-hitech-city": { year: "2021" },
+  "hillridge-springs-apartment": { year: "2024" },
+  "apartment-at-madhapur": { year: "2022" },
+  "apartment-at-my-home-vihanga": { year: "2021" },
+  "apartment-at-powai": { year: "2024" },
+  "apartment-at-the-peak": { year: "2020" },
+  "atri-consultancy": { year: "2024" },
+  "dream-ville": { year: "2023" },
+  "dsr-the-first": { year: "2023" },
+  "elemmentz": { year: "2022" },
+  "farmhouse-at-gopanpalli": { year: "2011" },
+  "home-in-a-mango-orchard": { year: "2026" },
+  "kurage": { year: "2020" },
+  "sai-green-mobility-office": { year: "2025" },
+  "sthree-shakthi-hastakala": { year: "2025" },
+  "the-atelier": { year: "2022" },
+  "tile-box": { year: "2023" },
+  "villa-14-north-star-allura": { year: "2023", category: "residential", status: "Completed" },
+  "villa-29-north-star-allura": { year: "2023", category: "residential", status: "Completed" },
+  "villa-at-jabel-ali": { year: "2024" },
+  "villa-at-jubilee-hills": { year: "2018" },
+  "villa-at-madinaguda": { year: "2017" },
+  "villa-at-myspace-courtyard": { year: "2021" },
+  "villa-at-sainikpuri": { year: "2017" },
+  "villa-at-tellapur": { year: "2014" },
+  "villa-residence-at-oorjita-istana": { year: "2024" },
+  "woxsen-curated-dining": { year: "2024", category: "commercial", status: "Completed" },
+  "tavasya-office": { year: "2025", status: "Completed" },
+  "guest-house-at-tirumala": { year: "2025" },
+  "jvn-residence": { year: "2024", status: "Completed" },
+  "courtyard-farmhouse-at-chevalla": { year: "2027" },
+  "myscape-mea": { year: "2027" },
+  "apartment-at-aditya-hill-top": { year: "2027" },
+  "d1202-aparna-one": { year: "2027" },
+  "orum-salon": { year: "2027", category: "ongoing", status: "Ongoing" },
+  "apartment-at-sunshine-developers": { year: "2027" },
+  "elemmentz-showroom": { year: "2027" },
+};
+
+export const projects: Project[] = baseProjects.map((x) => {
+  const y = yearInfo[x.slug];
+  return y ? { ...x, year: y.year, ...(y.category ? { category: y.category } : {}), ...(y.status ? { status: y.status } : {}) } : x;
+});
 
 export const projectBySlug = (slug: string) => projects.find((x) => x.slug === slug);
 

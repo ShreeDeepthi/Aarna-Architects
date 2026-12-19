@@ -41,6 +41,10 @@ export default function ProjectsBrowser({ projects, initial, meta }: { projects:
   const m = filter === "all" ? undefined : meta[filter];
   const list = filter === "all" ? projects : projects.filter((p) => p.category === filter);
 
+  // Sections by year of completion, newest first; projects without a year come last, under no heading.
+  const years = [...new Set(list.map((p) => p.year ?? ""))].sort((a, b) => (a === "" ? 1 : b === "" ? -1 : Number(b) - Number(a)));
+  const groups = years.map((year) => ({ year, items: list.filter((p) => (p.year ?? "") === year) }));
+
   return (
     <>
       <div className="transition-opacity duration-[250ms]" style={{ opacity: fading ? 0 : 1 }}>
@@ -72,13 +76,22 @@ export default function ProjectsBrowser({ projects, initial, meta }: { projects:
       </div>
 
       <section className="wrap pb-[100px] pt-10">
-        <ul className="grid gap-6 transition-opacity duration-[250ms] sm:grid-cols-2 lg:grid-cols-3" style={{ opacity: fading ? 0 : 1 }} data-reveal="list">
-          {list.map((p, i) => (
-            <li key={p.slug} style={{ "--i": i % 3 } as CSSProperties}>
-              <ProjectCard project={p} priority={i < 3} />
-            </li>
-          ))}
-        </ul>
+        {groups.map((g, gi) => (
+          <div key={g.year || "none"} className={gi > 0 ? "mt-14" : ""}>
+            {g.year && (
+              <h2 className="mb-6 border-b border-gold-400 pb-2 font-heading text-[26px] font-medium text-ink" data-reveal>
+                {g.year}
+              </h2>
+            )}
+            <ul className="grid gap-6 transition-opacity duration-[250ms] sm:grid-cols-2 lg:grid-cols-3" style={{ opacity: fading ? 0 : 1 }} data-reveal="list">
+              {g.items.map((p, i) => (
+                <li key={p.slug} style={{ "--i": i % 3 } as CSSProperties}>
+                  <ProjectCard project={p} priority={gi === 0 && i < 3} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
         {list.length === 0 && <p className="text-center">No projects in this category yet.</p>}
       </section>
     </>
