@@ -301,6 +301,13 @@ export const details: Detail[] = [
   d("Stepped window bench", "wide", "/projects/atri-consultancy/06.jpg"),
   d("Courtyard shadow pattern", "square", "/projects/atri-consultancy/02.jpg"),
   d("Cane and rattan", "tall", "/projects/apartment-at-my-home-vihanga/01.jpg"),
+  // Added 2026-12-19 (D-099). Captions drafted from the pictures: CLIENT TO APPROVE.
+  d("Carved teak door and kolam wall", "tall", "/projects/sthree-shakthi-hastakala/07.jpg"),
+  d("Carved bracket and timber pillar", "tall", "/projects/sthree-shakthi-hastakala/08.jpg"),
+  d("Green stone wall and cane lamp", "tall", "/projects/sai-green-mobility-office/08.jpg"),
+  d("Kolam panels and turned-wood lamps", "tall", "/projects/home-in-a-mango-orchard/12.jpg"),
+  d("Painted plates in afternoon light", "tall", "/projects/home-in-a-mango-orchard/18.jpg"),
+  d("Turned-wood desk legs", "tall", "/projects/home-in-a-mango-orchard/03.jpg"),
 ];
 
 export const heroSlides: { caption: string; media: MediaData }[] = [
