@@ -202,3 +202,6 @@ Removed from the site at the client's request (2026-12-20): its entry in the pro
 
 ## D-104 — Six more pictures for Office of Sai Green Mobility
 Seven photographs sent 2026-12-20, checked against every picture on the site (perceptual hash and a visual comparison with the project's 22 existing pictures). The first one sent (the meeting room, long table, striped chairs) is the same as the existing gallery picture 19, so it was not added. The other six are new: the bird-painting console (two views), the bookshelf lounge, the sofa lounge and two terracotta-wall lounge views. Added at the end of the gallery as 23 to 28, resized to 2200 px wide; full-size originals in `assets/sai green mobility/`; resized copies made with `scripts/make-image-variants.py`. Alt text drafted from the pictures.
+
+## D-105 — Home slider, slide 04
+Slide 04 ("We design the spaces that choose us.") showed the Tile Box picture. Replaced with the lounge picture the client uploaded (cane bench, pink armchairs, terracotta wall beyond), 2026-12-20. It is the same photograph as the main picture of Atri Consultancy (perceptual-hash distance 0), so the slide uses that file and no new image was added. The hero list `selectedSlugs` and the Tile Box page are unchanged.

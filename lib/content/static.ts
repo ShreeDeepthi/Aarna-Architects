@@ -318,7 +318,7 @@ export const heroSlides: { caption: string; media: MediaData }[] = [
     media: heroOf("villa-residence-at-oorjita-istana")!,
   },
   { caption: "Usefulness. Beauty. Delight.", media: heroOf("aikyam")! },
-  { caption: "We design the spaces that choose us.", media: heroOf("tile-box")! },
+  { caption: "We design the spaces that choose us.", media: heroOf("atri-consultancy")! }, // slide 04: Atri lounge picture (client choice, 2026-12-20); was Tile Box
   { caption: "Small, steady steps build a lasting forest.", media: heroOf("the-atelier")! },
 ];
 
