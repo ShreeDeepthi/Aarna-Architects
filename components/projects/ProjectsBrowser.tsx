@@ -41,7 +41,7 @@ export default function ProjectsBrowser({ projects, initial, meta }: { projects:
   const m = filter === "all" ? undefined : meta[filter];
   const list = filter === "all" ? projects : projects.filter((p) => p.category === filter);
 
-  // Sections by year of completion, newest first; projects without a year come last, under no heading.
+  // Sections by year of completion, newest first; projects without a year come last, under a plain divider line.
   const years = [...new Set(list.map((p) => p.year ?? ""))].sort((a, b) => (a === "" ? 1 : b === "" ? -1 : Number(b) - Number(a)));
   const groups = years.map((year) => ({ year, items: list.filter((p) => (p.year ?? "") === year) }));
 
@@ -78,10 +78,12 @@ export default function ProjectsBrowser({ projects, initial, meta }: { projects:
       <section className="wrap pb-[100px] pt-10">
         {groups.map((g, gi) => (
           <div key={g.year || "none"} className={gi > 0 ? "mt-14" : ""}>
-            {g.year && (
+            {g.year ? (
               <h2 className="mb-6 border-b border-gold-400 pb-2 font-heading text-[26px] font-medium text-ink" data-reveal>
                 {g.year}
               </h2>
+            ) : (
+              <hr aria-hidden="true" className="mb-6 border-0 border-b border-gold-400" data-reveal />
             )}
             <ul className="grid gap-6 transition-opacity duration-[250ms] sm:grid-cols-2 lg:grid-cols-3" style={{ opacity: fading ? 0 : 1 }} data-reveal="list">
               {g.items.map((p, i) => (

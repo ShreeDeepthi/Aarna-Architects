@@ -177,7 +177,7 @@ Live site showed broken pictures: new image sizes returned `402 OPTIMIZED_IMAGE_
 **When adding photos:** run `python scripts/make-image-variants.py` and commit `public/_w`. Trade-off: no AVIF, and 1200 px is the largest size (slightly soft on very wide screens). Upgrading the Vercel plan would allow going back to the built-in optimiser.
 
 ## D-098 — Projects grouped by year of completion
-Client list of 38 completion years (2026-12-19). `lib/content/projects.ts` gets a `yearInfo` map (slug → year, plus category/status where the year changes them); `ProjectsBrowser` shows one section per year, newest first, in every tab; projects with no year come last without a heading.
+Client list of 38 completion years (2026-12-19). `lib/content/projects.ts` gets a `yearInfo` map (slug → year, plus category/status where the year changes them); `ProjectsBrowser` shows one section per year, newest first, in every tab; projects with no year come last under a plain divider line (no heading).
 - 2027 = under way: Chevalla, Myscape MEA, Aditya Hilltop, D1202 Aparna One, Orum Salon (was "Completed 2026"), Sunshine, Elemmentz Experience Center (the Road 36 project). They have no photographs, so their cards are text-only until renders or photos arrive.
 - Villa 14 / Villa 29 at North Star Allura and Woxsen were "ongoing"; with completion years 2023/2024 they are now completed (residential, residential, commercial).
 - Added: Tavasya Office (Bhubaneswar, 2025), JVN Residence (2024). Renamed Guest House at Tirumala to "VIP Guest House: Sri Gayatri Nilayam" (2025).
