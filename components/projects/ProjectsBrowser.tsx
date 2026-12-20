@@ -41,9 +41,29 @@ export default function ProjectsBrowser({ projects, initial, meta }: { projects:
   const m = filter === "all" ? undefined : meta[filter];
   const list = filter === "all" ? projects : projects.filter((p) => p.category === filter);
 
-  // Sections by year of completion, newest first; projects without a year come last, under a plain divider line.
-  const years = [...new Set(list.map((p) => p.year ?? ""))].sort((a, b) => (a === "" ? 1 : b === "" ? -1 : Number(b) - Number(a)));
-  const groups = years.map((year) => ({ year, items: list.filter((p) => (p.year ?? "") === year) }));
+  // Sections by year of completion, newest first. Projects that have no picture yet come last: in "All" they
+  // sit together in one final block under a plain divider line (newest year first); inside a category tab they
+  // stay in their year but after the ones with pictures. Projects without a year come last of all.
+  const hasPic = (p: Card) => Boolean(p.hero.poster || p.hero.mp4);
+  const yearOf = (p: Card) => p.year ?? "";
+  const byYearDesc = (a: string, b: string) => (a === "" ? 1 : b === "" ? -1 : Number(b) - Number(a));
+  const group = (items: Card[]) => {
+    const ys = [...new Set(items.map(yearOf))].sort(byYearDesc);
+    return ys.map((year) => {
+      const inYear = items.filter((p) => yearOf(p) === year);
+      return { year, items: [...inYear.filter(hasPic), ...inYear.filter((p) => !hasPic(p))] };
+    });
+  };
+  const groups =
+    filter === "all"
+      ? [
+          ...group(list.filter(hasPic)).filter((g) => g.year !== ""),
+          ...(() => {
+            const rest = [...list.filter((p) => !hasPic(p)), ...list.filter((p) => hasPic(p) && yearOf(p) === "")].sort((a, b) => byYearDesc(yearOf(a), yearOf(b)));
+            return rest.length ? [{ year: "", items: rest }] : [];
+          })(),
+        ]
+      : group(list);
 
   return (
     <>

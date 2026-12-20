@@ -208,3 +208,6 @@ Slide 04 ("We design the spaces that choose us.") showed the Tile Box picture. R
 
 ## D-106 — Home slider, slide 05
 Slide 05 ("Small, steady steps build a lasting forest.") showed The Atelier's reception. Replaced with the corridor picture the client sent (green ribbed stone wall, open office door, timber-framed glass), 2026-12-20. It is the same photograph as Sai Green Mobility gallery picture 03 (perceptual-hash distance 0), so the slide uses that file and no new image was added.
+
+## D-107 — Projects without pictures come last
+Client note (2026-12-19/20): the 2027 projects belong in the Ongoing category, and projects that have no pictures yet should come last. They already were in the Ongoing category (all seven 2027 projects), so that tab is unchanged. In the **All** view, year sections now hold only projects that have a picture; every project without one (the seven 2027 projects, JVN Residence, Jenugudu, Kushi, Rose School, Villa 34) sits in one final block under the plain divider line, newest year first. In a category tab, projects keep their year heading but the ones without pictures come after the ones with pictures. If the client meant the 2027 projects should be left out of "All" altogether, say so: it is a one-line change.
