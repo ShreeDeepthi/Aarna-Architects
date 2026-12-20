@@ -22,6 +22,7 @@ export default function Motion() {
     const html = document.documentElement;
     let cancelled = false;
     let io: IntersectionObserver | undefined;
+    let mo: MutationObserver | undefined;
     const raf: number[] = [];
 
     const count = (el: HTMLElement) => {
@@ -71,6 +72,21 @@ export default function Motion() {
         { threshold: 0.12, rootMargin: "0px 0px -6% 0px" },
       );
       targets.forEach((t) => io!.observe(t));
+      // Elements added after this scan (a filter tab re-rendering the project grid, late client rendering) would
+      // stay at opacity 0 until a refresh, so watch for them and observe them too.
+      const SEL = "[data-reveal], [data-ghost], [data-count-to]";
+      mo = new MutationObserver((muts) => {
+        for (const m of muts)
+          m.addedNodes.forEach((n) => {
+            if (!(n instanceof HTMLElement)) return;
+            const found = [...(n.matches(SEL) ? [n] : []), ...Array.from(n.querySelectorAll<HTMLElement>(SEL))];
+            found.forEach((el) => {
+              if (el.dataset.reveal === "list") Array.from(el.children).forEach((c, i) => (c as HTMLElement).style.setProperty("--i", String(i)));
+              if (!el.classList.contains("is-in")) io?.observe(el);
+            });
+          });
+      });
+      mo.observe(root, { childList: true, subtree: true });
       signalReady(pathname);
     };
 
@@ -88,6 +104,7 @@ export default function Motion() {
       cancelled = true;
       window.clearTimeout(safety);
       io?.disconnect();
+      mo?.disconnect();
       raf.forEach(cancelAnimationFrame);
     };
   }, [pathname]);
