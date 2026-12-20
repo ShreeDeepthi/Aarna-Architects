@@ -217,3 +217,6 @@ The two overlapping squares beside "Divine through Design" now show two pictures
 
 ## D-109 — Home "Residential" tile picture
 The Residential tile (second block of the home page) showed Aikyam 01 (the atrium with glass pendants). Replaced on 2026-12-20 with the living-room picture the client sent (purple-bead and cane pendants, orange armchairs, framed painting), which is already on the site as Mango Orchard 10 (hash distance 1), so no new file. The tile is tall on desktop, which suits this portrait picture.
+
+## D-110 — Home "Commercial" tile picture
+The Commercial tile showed The Atelier 01 (the arched door and leaf-print tile). Replaced on 2026-12-20 with the hall picture the client sent (woven ceiling, turned timber columns, green dress on a mannequin), already on the site as Sthree Shakthi Hastakala 01 (hash distance 1), so no new file.
