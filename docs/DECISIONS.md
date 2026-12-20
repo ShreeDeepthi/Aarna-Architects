@@ -182,7 +182,8 @@ Client list of 38 completion years (2026-12-19). `lib/content/projects.ts` gets 
 - Villa 14 / Villa 29 at North Star Allura and Woxsen were "ongoing"; with completion years 2023/2024 they are now completed (residential, residential, commercial).
 - Added: Tavasya Office (Bhubaneswar, 2025), JVN Residence (2024). Renamed Guest House at Tirumala to "VIP Guest House: Sri Gayatri Nilayam" (2025).
 - Villa 34 at Indu Fortune Fields: 2027 (client, 2026-12-20).
-- Not in the client's list, so no year: E-THAMES Business School, Jenugudu, Kushi, Rose School. Apartment at Bollineni Bion keeps 2026.
+- E-THAMES Business School: 2022 (client, 2026-12-20), so it is completed and moved from Ongoing to Commercial.
+- Not in the client's list, so no year: Jenugudu, Kushi, Rose School. Apartment at Bollineni Bion keeps 2026.
 
 ## D-099 — Six more pictures in Project Details
 The six photographs sent on 2026-12-19 are the same as pictures already in the project galleries (Sthree Shakthi Hastakala 07 and 08, Sai Green Mobility 08, Mango Orchard 12, 18 and 03; perceptual-hash distance 0 to 7), so the Details page reuses those files: no new image files and no resizing needed. None was already in Details. The Mango Orchard plates picture sent was only 853 px wide, so the existing larger copy is used. Captions drafted from the pictures: CLIENT TO APPROVE.
