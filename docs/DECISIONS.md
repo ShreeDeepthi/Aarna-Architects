@@ -205,3 +205,6 @@ Seven photographs sent 2026-12-20, checked against every picture on the site (pe
 
 ## D-105 — Home slider, slide 04
 Slide 04 ("We design the spaces that choose us.") showed the Tile Box picture. Replaced with the lounge picture the client uploaded (cane bench, pink armchairs, terracotta wall beyond), 2026-12-20. It is the same photograph as the main picture of Atri Consultancy (perceptual-hash distance 0), so the slide uses that file and no new image was added. The hero list `selectedSlugs` and the Tile Box page are unchanged.
+
+## D-106 — Home slider, slide 05
+Slide 05 ("Small, steady steps build a lasting forest.") showed The Atelier's reception. Replaced with the corridor picture the client sent (green ribbed stone wall, open office door, timber-framed glass), 2026-12-20. It is the same photograph as Sai Green Mobility gallery picture 03 (perceptual-hash distance 0), so the slide uses that file and no new image was added.
