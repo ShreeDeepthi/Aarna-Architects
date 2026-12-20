@@ -90,7 +90,6 @@ const nextConfig: NextConfig = {
       "villa-b-at-north-star-allura-kokapet-hyderabad": "villa-29-north-star-allura",
       "villa-at-jabel-ali-dubai": "villa-at-jabel-ali",
       "villa-at-jubilee-hills-hyderabad": "villa-at-jubilee-hills",
-      "villa-at-madinaguda-hyderabad": "villa-at-madinaguda",
       "villa-at-myspace-courtyard-hyderabad": "villa-at-myspace-courtyard",
       "villa-at-sainikpuri-secunderabad": "villa-at-sainikpuri",
       "villa-residence-at-oorjita-istana-hyderabad": "villa-residence-at-oorjita-istana",
@@ -106,6 +105,9 @@ const nextConfig: NextConfig = {
     return [
       ...Object.entries(oldProjects).map(([from, to]) => r(`/projects/${from}{/}?`, `/projects/${to}`)),
       ...oldSections.map(([from, to]) => r(`${from}{/}?`, to)),
+      // Villa at Madinaguda was removed from the site (D-103): its old addresses go to the project list.
+      r("/projects/villa-at-madinaguda-hyderabad{/}?", "/projects"),
+      r("/projects/villa-at-madinaguda{/}?", "/projects"),
       r("/projects/dream-ville-apartment-at-hyderabad{/}?", "/projects/dream-ville"),
       // Renamed 2026-12-04: the addresses these two pages had on this site.
       r("/projects/apartment-at-cosmos-madhapur{/}?", "/projects/apartment-at-madhapur"),

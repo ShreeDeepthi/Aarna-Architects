@@ -196,3 +196,6 @@ Thirteen design renders sent 2026-12-20 (1176 px wide, not enlarged; they carry 
 
 ## D-102 — DSR The First pictures
 Sixteen design renders sent 2026-12-20 (1507 to 1920 px wide, not enlarged). No duplicates among themselves or against any picture on the site (perceptual hash). Main picture: the formal sitting room with two tan sofas and the glass chandelier (client choice, 2026-12-20); the blue bedroom render took its place in the gallery, the rest follow in the order sent. Originals in `assets/DSR The First/`; resized copies made with `scripts/make-image-variants.py`. Renders, not photographs. Alt text drafted from the pictures.
+
+## D-103 — Villa at Madinaguda removed
+Removed from the site at the client's request (2026-12-20): its entry in the project list, its year (2017), its picture data and the recovered old-site text. The old addresses `/projects/villa-at-madinaguda` and `/projects/villa-at-madinaguda-hyderabad` now 301 to `/projects`. Its picture files stay in `public/projects/villa-at-madinaguda/` (and their resized copies in `public/_w/`), unused, so the page can be brought back from git history; the test that checked its area figure was removed. If the admin has a saved record for this project it would still show: check the admin project list.

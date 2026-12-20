@@ -52,7 +52,6 @@ const baseProjects: Project[] = [
   p("apartment-at-madhapur", "Apartment at Madhapur", "residential", "Hyderabad", 5),
   p("villa-at-sainikpuri", "Villa at Sainikpuri", "residential", "Secunderabad", 6),
   p("villa-at-jubilee-hills", "Villa at Jubilee Hills", "residential", "Hyderabad", 7),
-  p("villa-at-madinaguda", "Villa at Madinaguda", "residential", "Hyderabad", 0),
   p("dream-ville", "Dream Ville", "residential", "Apartment at Hyderabad", 2),
   // Found on the old site (Internet Archive) but not in the client's project list. CLIENT TO CONFIRM.
   p("jenugudu", "Jenugudu: Independent Multi-user Residence", "green", "Mysore", 3),
@@ -193,7 +192,6 @@ const yearInfo: Record<string, { year: string; category?: Category; status?: str
   "villa-29-north-star-allura": { year: "2023", category: "residential", status: "Completed" },
   "villa-at-jabel-ali": { year: "2024" },
   "villa-at-jubilee-hills": { year: "2018" },
-  "villa-at-madinaguda": { year: "2017" },
   "villa-at-myspace-courtyard": { year: "2021" },
   "villa-at-sainikpuri": { year: "2017" },
   "villa-at-tellapur": { year: "2014" },

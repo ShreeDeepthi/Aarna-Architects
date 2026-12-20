@@ -2081,46 +2081,6 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
    }
   ]
  },
- "villa-at-madinaguda": {
-  "hero": {
-   "kind": "image",
-   "alt": "Bedroom wrapped in green timber with a floating white bed and a sliding wardrobe",
-   "poster": {
-    "src": "/projects/villa-at-madinaguda/02.jpg",
-    "width": 2048,
-    "height": 1424,
-    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAwQF/8QAIhAAAwACAAUFAAAAAAAAAAAAAQIDAAQSExQhIjFRYXGB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAXEQEAAwAAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwBX19+t6OLU6fmMBwv3Cj2GBs6aifOndmAb0Y9/rL9eMqbycU08D4gKAB+DNrcjKmq4easPkZEaaf/Z"
-   }
-  },
-  "gallery": [
-   {
-    "media": {
-     "kind": "image",
-     "alt": "Courtyard seen through carved timber columns, with a red and yellow floral floor",
-     "poster": {
-      "src": "/projects/villa-at-madinaguda/01.jpg",
-      "width": 514,
-      "height": 768,
-      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAYCBAX/xAAhEAACAQQCAgMAAAAAAAAAAAABAgMABAURITESQSIycf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAGBEAAgMAAAAAAAAAAAAAAAAAAAEREzH/2gAMAwEAAhEDEQA/AFBIWf6q7fik0NA6AFkcA+ypFOeLurmK1uWhaIRiSVgSo2zb6791QzGXvZbZEcp8XDcRgaIbg0ZFBn4+a5VXZJggLNsEd7qF/JIU2z+WiKKKrWtBY8P/2Q=="
-     }
-    },
-    "layout": "full"
-   },
-   {
-    "media": {
-     "kind": "image",
-     "alt": "Light well with beams of daylight falling on a stone wall and a small brass figure",
-     "poster": {
-      "src": "/projects/villa-at-madinaguda/03.jpg",
-      "width": 2048,
-      "height": 1363,
-      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAgQF/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQRBRIhMRNBcf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AMTSLqS0u/JFgttIAI4NLXbp7q5geTGWiBIHXZqGB2RiVJBx6o3Ts0sZYknYOT9NSD//2Q=="
-     }
-    },
-    "layout": "full"
-   }
-  ]
- },
  "villa-at-myspace-courtyard": {
   "hero": {
    "kind": "image",
