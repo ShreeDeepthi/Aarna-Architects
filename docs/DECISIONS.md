@@ -190,3 +190,6 @@ The six photographs sent on 2026-12-19 are the same as pictures already in the p
 
 ## D-100 — Tavasya Office pictures
 Four design renders sent 2026-12-19 (1920 px wide, not enlarged). Main picture is the reception view (client confirmed 2026-12-20, replacing the first guess of the brighter meeting room); the gallery is the meeting room (bright), the meeting room (evening) and the open office. Originals in `assets/Tavasya Office/`; web copies in `public/projects/tavasya-office/`; resized copies made with `scripts/make-image-variants.py`. They are renders, not photographs: replace after the photoshoot. Alt text drafted from the pictures.
+
+## D-101 — Apartment at Hillridge Springs pictures
+Thirteen design renders sent 2026-12-20 (1176 px wide, not enlarged; they carry the AARNA watermark). No duplicates among themselves or against any picture already on the site (perceptual hash). Main picture: the first one sent (bedroom with the lit cove and television wall), no choice was given: CLIENT TO CONFIRM. The rest follow in the order sent. Originals in `assets/Hillridge Springs Apartment/`; resized copies made with `scripts/make-image-variants.py`. Renders, not photographs. Alt text drafted from the pictures.
