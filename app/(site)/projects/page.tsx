@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ProjectsBrowser from "@/components/projects/ProjectsBrowser";
 import { getProjects } from "@/lib/content";
-import { categoryMeta } from "@/lib/content/projects";
+import { categoryMeta, displayOrder } from "@/lib/content/projects";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -11,5 +11,5 @@ export const metadata: Metadata = {
 
 export default async function Projects() {
   const projects = await getProjects();
-  return <ProjectsBrowser projects={projects} initial="all" meta={categoryMeta} />;
+  return <ProjectsBrowser projects={projects} initial="all" meta={categoryMeta} order={displayOrder} />;
 }

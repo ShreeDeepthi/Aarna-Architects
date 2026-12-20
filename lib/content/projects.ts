@@ -262,3 +262,62 @@ export const categoryMeta: Record<Category, { title: string; quote?: string; quo
 };
 
 export const categoryLabel = (c: Category) => categoryMeta[c].title;
+
+/**
+ * Display order chosen by the client (2026-12-19) for the All, Residential and Commercial tabs, as project slugs.
+ * Projects not named here follow the listed ones. CLIENT TO CONFIRM whether unlisted projects should be hidden.
+ */
+export const displayOrder: { all: string[]; residential: string[]; commercial: string[] } = {
+  all: [
+    "home-in-a-mango-orchard",
+    "aikyam",
+    "villa-residence-at-oorjita-istana",
+    "atri-consultancy",
+    "sthree-shakthi-hastakala",
+    "apartment-at-powai",
+    "sai-green-mobility-office",
+    "elemmentz",
+    "tile-box",
+    "the-atelier",
+    "dream-ville",
+    "villa-29-north-star-allura",
+    "villa-14-north-star-allura",
+    "apartment-at-cosmos-hitech-city",
+    "villa-at-myspace-courtyard",
+    "apartment-at-my-home-vihanga",
+    "villa-at-jubilee-hills",
+    "villa-at-sainikpuri",
+    "villa-at-tellapur",
+    "apartment-at-the-peak",
+    "farmhouse-at-gopanpalli",
+    "kurage",
+    "tavasya-office",
+  ],
+  residential: [
+    "home-in-a-mango-orchard",
+    "aikyam",
+    "villa-residence-at-oorjita-istana",
+    "apartment-at-powai",
+    "villa-29-north-star-allura",
+    "dream-ville",
+    "villa-14-north-star-allura",
+    "apartment-at-cosmos-hitech-city",
+    "villa-at-myspace-courtyard",
+    "apartment-at-my-home-vihanga",
+    "villa-at-jubilee-hills",
+    "villa-at-sainikpuri",
+    "villa-at-tellapur",
+    "apartment-at-the-peak",
+    "farmhouse-at-gopanpalli",
+  ],
+  commercial: [
+    "sthree-shakthi-hastakala",
+    "atri-consultancy",
+    "sai-green-mobility-office",
+    "elemmentz",
+    "tile-box",
+    "the-atelier",
+    "kurage",
+    "tavasya-office",
+  ],
+};

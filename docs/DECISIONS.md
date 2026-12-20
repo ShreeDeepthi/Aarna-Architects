@@ -220,3 +220,6 @@ The Residential tile (second block of the home page) showed Aikyam 01 (the atriu
 
 ## D-110 — Home "Commercial" tile picture
 The Commercial tile showed The Atelier 01 (the arched door and leaf-print tile). Replaced on 2026-12-20 with the hall picture the client sent (woven ceiling, turned timber columns, green dress on a mannequin), already on the site as Sthree Shakthi Hastakala 01 (hash distance 1), so no new file.
+
+## D-111 — Chosen project order in All, Residential and Commercial
+Client lists (2026-12-19) give the order of the projects in the All (23), Residential (15) and Commercial (8) tabs. `displayOrder` in `lib/content/projects.ts` holds them as slugs; `ProjectsBrowser` shows the listed projects first, exactly in that order and **without year headings** (the All order is not strictly by year, so headings would contradict it). Projects not named in a list follow after a divider line, newest year first, instead of being hidden: CLIENT TO CONFIRM whether they should be hidden for now. Green and Ongoing keep the year sections. The list names map to slugs as: Elemmentz = `elemmentz`, Tavasya = `tavasya-office`, Kurage = `kurage`.

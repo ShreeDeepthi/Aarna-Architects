@@ -22,7 +22,7 @@ const TABS: { id: Filter; label: string }[] = [
  * client's quote, intro text, then a grid of black-and-white thumbnails. Filter tabs cross-fade the grid
  * (0.5s) in place.
  */
-export default function ProjectsBrowser({ projects, initial, meta }: { projects: Card[]; initial: Filter; meta: Record<Category, Meta> }) {
+export default function ProjectsBrowser({ projects, initial, meta, order }: { projects: Card[]; initial: Filter; meta: Record<Category, Meta>; order: Partial<Record<Filter, string[]>> }) {
   const [filter, setFilter] = useState<Filter>(initial);
   const [fading, setFading] = useState(false);
   const t = useRef<number | undefined>(undefined);
@@ -54,7 +54,7 @@ export default function ProjectsBrowser({ projects, initial, meta }: { projects:
       return { year, items: [...inYear.filter(hasPic), ...inYear.filter((p) => !hasPic(p))] };
     });
   };
-  const groups =
+  const yearGroups =
     filter === "all"
       ? [
           ...group(list.filter(hasPic)).filter((g) => g.year !== ""),
@@ -64,6 +64,17 @@ export default function ProjectsBrowser({ projects, initial, meta }: { projects:
           })(),
         ]
       : group(list);
+
+  // Chosen order (client lists, D-111): the listed projects first, exactly in the listed order and without year
+  // headings; any project not on the list follows under a divider line. Other tabs keep the year sections.
+  const chosen = order[filter];
+  const groups: { year: string; curated?: boolean; items: Card[] }[] = (() => {
+    if (!chosen) return yearGroups;
+    const rank = new Map(chosen.map((slug, i) => [slug, i]));
+    const listed = list.filter((p) => rank.has(p.slug)).sort((a, b) => rank.get(a.slug)! - rank.get(b.slug)!);
+    const rest = list.filter((p) => !rank.has(p.slug)).sort((a, b) => byYearDesc(yearOf(a), yearOf(b)));
+    return [...(listed.length ? [{ year: "", curated: true, items: listed }] : []), ...(rest.length ? [{ year: "", items: rest }] : [])];
+  })();
 
   return (
     <>
@@ -97,8 +108,8 @@ export default function ProjectsBrowser({ projects, initial, meta }: { projects:
 
       <section className="wrap pb-[100px] pt-10">
         {groups.map((g, gi) => (
-          <div key={g.year || "none"} className={gi > 0 ? "mt-14" : ""}>
-            {g.year ? (
+          <div key={`${g.year}-${g.curated ? "c" : "n"}`} className={gi > 0 ? "mt-14" : ""}>
+            {g.curated ? null : g.year ? (
               <h2 className="mb-6 border-b border-gold-400 pb-2 font-heading text-[26px] font-medium text-ink" data-reveal>
                 {g.year}
               </h2>

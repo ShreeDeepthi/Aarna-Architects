@@ -10,7 +10,7 @@ import Expander from "@/components/ui/Expander";
 import Media from "@/components/ui/Media";
 import PageTitle from "@/components/ui/PageTitle";
 import { getProject, getProjects } from "@/lib/content";
-import { categoryLabel, categoryMeta } from "@/lib/content/projects";
+import { categoryLabel, categoryMeta, displayOrder } from "@/lib/content/projects";
 import type { Category } from "@/lib/content/types";
 import { site } from "@/lib/site";
 
@@ -53,7 +53,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
 
   if (isCategory(slug)) {
     const projects = await getProjects();
-    return <ProjectsBrowser projects={projects} initial={slug} meta={categoryMeta} />;
+    return <ProjectsBrowser projects={projects} initial={slug} meta={categoryMeta} order={displayOrder} />;
   }
 
   const [p, all] = await Promise.all([getProject(slug), getProjects()]);
