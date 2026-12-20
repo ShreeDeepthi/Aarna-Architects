@@ -209,6 +209,7 @@ const yearInfo: Record<string, { year: string; category?: Category; status?: str
   "orum-salon": { year: "2027", category: "ongoing", status: "Ongoing" },
   "apartment-at-sunshine-developers": { year: "2027" },
   "elemmentz-showroom": { year: "2027" },
+  "villa-34-indu-fortune-fields-orchids": { year: "2027" },
 };
 
 export const projects: Project[] = baseProjects.map((x) => {
