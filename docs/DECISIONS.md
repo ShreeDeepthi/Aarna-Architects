@@ -187,3 +187,6 @@ Client list of 38 completion years (2026-12-19). `lib/content/projects.ts` gets 
 
 ## D-099 — Six more pictures in Project Details
 The six photographs sent on 2026-12-19 are the same as pictures already in the project galleries (Sthree Shakthi Hastakala 07 and 08, Sai Green Mobility 08, Mango Orchard 12, 18 and 03; perceptual-hash distance 0 to 7), so the Details page reuses those files: no new image files and no resizing needed. None was already in Details. The Mango Orchard plates picture sent was only 853 px wide, so the existing larger copy is used. Captions drafted from the pictures: CLIENT TO APPROVE.
+
+## D-100 — Tavasya Office pictures
+Four design renders sent 2026-12-19 (1920 px wide, not enlarged). Main picture is the second one sent (the brighter meeting-room view, taken as the "a(2)" the client named: CLIENT TO CONFIRM); the other three follow in the order sent (evening meeting room, reception, open office). Originals in `assets/Tavasya Office/`; web copies in `public/projects/tavasya-office/`; resized copies made with `scripts/make-image-variants.py`. They are renders, not photographs: replace after the photoshoot. Alt text drafted from the pictures.
