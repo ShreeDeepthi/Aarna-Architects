@@ -214,3 +214,6 @@ Client note (2026-12-19/20): the 2027 projects belong in the Ongoing category, a
 
 ## D-108 — Home intro pictures
 The two overlapping squares beside "Divine through Design" now show two pictures the client sent (2026-12-20), both already on the site as Mango Orchard pictures (hash distance 0): the pool with the dog (Mango Orchard 41) in the smaller back square, the entrance hall with the curved bench (Mango Orchard 09) in the large front square. Placement is my choice (the client did not say which goes where): the hall has its subject in the middle, so it survives the square crop; the pool picture is cropped from the left so the dog stays visible beside the AARNA strip. Replaced Apartment at The Peak 04 and Aikyam 02.
+
+## D-109 — Home "Residential" tile picture
+The Residential tile (second block of the home page) showed Aikyam 01 (the atrium with glass pendants). Replaced on 2026-12-20 with the living-room picture the client sent (purple-bead and cane pendants, orange armchairs, framed painting), which is already on the site as Mango Orchard 10 (hash distance 1), so no new file. The tile is tall on desktop, which suits this portrait picture.
