@@ -292,8 +292,8 @@ export const team: TeamMember[] = [
 // ---- Details gallery: placeholder subjects from spec 1 and 6.3 (no project attribution yet) ----
 const d = (caption: string, aspect: Detail["aspect"], src: string): Detail => ({ caption, aspect, media: photo(src) });
 export const details: Detail[] = [
-  d("Rattan drawer front", "tall", "/projects/atri-consultancy/15.jpg"),
   d("Mandala partition", "square", "/projects/atri-consultancy/09.jpg"),
+  d("Rattan drawer front", "tall", "/projects/atri-consultancy/15.jpg"),
   d("Botanical wallpaper", "tall", "/projects/guest-house-at-tirumala/05.jpg"),
   d("Terracotta brick wall", "wide", "/projects/atri-consultancy/12.jpg"),
   d("Teak slat screen", "square", "/projects/aikyam/04.jpg"),

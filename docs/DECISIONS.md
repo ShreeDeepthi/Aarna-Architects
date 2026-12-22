@@ -226,3 +226,6 @@ Client lists (2026-12-19) give the order of the projects in the All (23), Reside
 
 ## D-112 — Projects sometimes not showing until a refresh
 Reported 2026-12-20. Cards sit in `data-reveal` lists that CSS keeps at opacity 0 until `Motion.tsx` marks them `is-in`; `Motion` scanned the page once per route and never saw elements added later, such as the grid re-rendered by a filter tab on the Projects page. Those cards stayed invisible until a refresh. `Motion` now also runs a `MutationObserver` on `#main` and observes any new `data-reveal`, `data-ghost` or `data-count-to` element. This is the most likely cause from reading the code; it was not reproduced in a browser (none could be run here), so it needs checking on the live site: switch the Projects tabs several times, and navigate in and out of the Projects page.
+
+## D-113 — Mandala partition is the main Details picture
+Client request (2026-12-22). The mandala partition (Atri Consultancy 09) now leads the Project Details page (it was second) and is the picture on the "Details" tile of the home page (was Tile Box 20). No new file.

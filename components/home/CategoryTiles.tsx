@@ -6,7 +6,7 @@ import type { MediaData } from "@/lib/content/types";
 const tiles: { label: string; href: string; media: MediaData }[] = [
   { label: "Residential", href: "/projects/residential", media: photo("/projects/home-in-a-mango-orchard/10.jpg") },
   { label: "Commercial", href: "/projects/commercial", media: photo("/projects/sthree-shakthi-hastakala/01.jpg") },
-  { label: "Details", href: "/details", media: photo("/projects/tile-box/20.jpg") },
+  { label: "Details", href: "/details", media: photo("/projects/atri-consultancy/09.jpg") },
 ];
 
 /** Three tall tiles (reference). On desktop the hovered tile widens while its neighbours narrow. */
