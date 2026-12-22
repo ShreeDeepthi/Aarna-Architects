@@ -319,7 +319,7 @@ export const heroSlides: { caption: string; media: MediaData }[] = [
   },
   { caption: "Usefulness. Beauty. Delight.", media: heroOf("aikyam")! },
   { caption: "We design the spaces that choose us.", media: heroOf("atri-consultancy")! }, // slide 04: Atri lounge picture (client choice, 2026-12-20); was Tile Box
-  { caption: "Small, steady steps build a lasting forest.", media: photo("/projects/sai-green-mobility-office/03.jpg") }, // slide 05: Sai Green Mobility corridor (client choice, 2026-12-20); was The Atelier
+  { caption: "Small, steady steps build a lasting forest.", media: photo("/projects/sthree-shakthi-hastakala/06.jpg") }, // slide 05: Sthree Shakthi Hastakala storefront (client choice, 2026-12-22); was Sai Green Mobility corridor
 ];
 
 export const projectCount = projects.length;

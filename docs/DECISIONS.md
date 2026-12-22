@@ -229,3 +229,7 @@ Reported 2026-12-20. Cards sit in `data-reveal` lists that CSS keeps at opacity 
 
 ## D-113 — Mandala partition is the main Details picture
 Client request (2026-12-22). The mandala partition (Atri Consultancy 09) now leads the Project Details page (it was second) and is the picture on the "Details" tile of the home page (was Tile Box 20). No new file.
+
+## D-114: Home slide 05 uses the Sthree Shakthi Hastakala storefront
+
+The client replaced the Sai Green Mobility corridor on slide 05 with the storefront picture (original `HD (6).jpg`, already on the site as `sthree-shakthi-hastakala/06.jpg`, so no new file). Undo: point slide 05 back at `sai-green-mobility-office/03.jpg` in `lib/content/static.ts`.
