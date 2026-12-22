@@ -1914,12 +1914,12 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
  "tile-box": {
   "hero": {
    "kind": "image",
-   "alt": "Showroom staircase with a seated figure, built-in tile display shelves and a timber floor",
+   "alt": "Pooja and lounge display cube with a magenta chair, black marble and brass details",
    "poster": {
-    "src": "/projects/tile-box/02.jpg",
+    "src": "/projects/tile-box/06.jpg",
     "width": 2200,
     "height": 1467,
-    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQP/xAAhEAACAQMDBQAAAAAAAAAAAAABAgMABBESIWEUMUFRsf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhEDEQA/AB+nQKjo7SZ3YFe1IxLGkJMEsglKnUNI++qlAxaNQTkAbcU7bKDYzEgZEZ8cUBWaGb//2Q=="
+    "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAD/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQREiExUQUiQf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEBAQEAAAAAAAAAAAAAAAABACEi/9oADAMBAAIRAxEAPwA+NIIywmCZU7KUPsKzhW3mulV41jjYncAHv5TUttCzozJk6eST3VB4611BxEAxOcgnmimyHm//2Q=="
    }
   },
   "gallery": [
@@ -1978,12 +1978,12 @@ export const newProjectMedia: Record<string, { hero: MediaData; gallery: Gallery
    {
     "media": {
      "kind": "image",
-     "alt": "Pooja and lounge display cube with a magenta chair, black marble and brass details",
+     "alt": "Showroom staircase with a seated figure, built-in tile display shelves and a timber floor",
      "poster": {
-      "src": "/projects/tile-box/06.jpg",
+      "src": "/projects/tile-box/02.jpg",
       "width": 2200,
       "height": 1467,
-      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAD/8QAIBAAAgEDBAMAAAAAAAAAAAAAAQIDAAQREiExUQUiQf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAXEQEBAQEAAAAAAAAAAAAAAAABACEi/9oADAMBAAIRAxEAPwA+NIIywmCZU7KUPsKzhW3mulV41jjYncAHv5TUttCzozJk6eST3VB4611BxEAxOcgnmimyHm//2Q=="
+      "blurDataURL": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABADASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAABQP/xAAhEAACAQMDBQAAAAAAAAAAAAABAgMABBESIWEUMUFRsf/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAWEQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhEDEQA/AB+nQKjo7SZ3YFe1IxLGkJMEsglKnUNI++qlAxaNQTkAbcU7bKDYzEgZEZ8cUBWaGb//2Q=="
      }
     },
     "layout": "full"

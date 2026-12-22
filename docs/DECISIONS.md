@@ -239,3 +239,7 @@ Slide 05 caption changed to "Rooted in craft, open to the street." (CLIENT TO AP
 ## D-115: No divider line in the All tab
 
 The client does not want the line between the listed projects and the rest in All. The two groups now flow as one grid (smaller gap). The line stays in Residential and Commercial; say if it should go there too.
+
+## D-116: Tile Box main picture is the pooja and lounge cube
+
+The client chose the magenta-chair pooja and lounge display cube (`tile-box/06.jpg`) as the main picture. It swapped places with the staircase picture (`02.jpg`), which now sits at position 5 in the gallery. Undo: swap them back in `lib/content/new-project-media.ts`.
