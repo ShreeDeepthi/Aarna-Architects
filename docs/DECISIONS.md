@@ -233,3 +233,5 @@ Client request (2026-12-22). The mandala partition (Atri Consultancy 09) now lea
 ## D-114: Home slide 05 uses the Sthree Shakthi Hastakala storefront
 
 The client replaced the Sai Green Mobility corridor on slide 05 with the storefront picture (original `HD (6).jpg`, already on the site as `sthree-shakthi-hastakala/06.jpg`, so no new file). Undo: point slide 05 back at `sai-green-mobility-office/03.jpg` in `lib/content/static.ts`.
+
+Slide 05 caption changed to "Rooted in craft, open to the street." (CLIENT TO APPROVE) to suit the storefront picture; the old line was "Small, steady steps build a lasting forest."
