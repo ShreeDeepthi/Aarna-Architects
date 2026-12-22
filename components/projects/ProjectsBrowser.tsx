@@ -108,12 +108,12 @@ export default function ProjectsBrowser({ projects, initial, meta, order }: { pr
 
       <section className="wrap pb-[100px] pt-10">
         {groups.map((g, gi) => (
-          <div key={`${g.year}-${g.curated ? "c" : "n"}`} className={gi > 0 ? "mt-14" : ""}>
+          <div key={`${g.year}-${g.curated ? "c" : "n"}`} className={gi > 0 ? (filter === "all" && !g.year ? "mt-6" : "mt-14") : ""}>
             {g.curated ? null : g.year ? (
               <h2 className="mb-6 border-b border-gold-400 pb-2 font-heading text-[26px] font-medium text-ink" data-reveal>
                 {g.year}
               </h2>
-            ) : (
+            ) : filter === "all" ? null : (
               <hr aria-hidden="true" className="mb-6 border-0 border-b border-gold-400" data-reveal />
             )}
             <ul className="grid gap-6 transition-opacity duration-[250ms] sm:grid-cols-2 lg:grid-cols-3" style={{ opacity: fading ? 0 : 1 }} data-reveal="list">
